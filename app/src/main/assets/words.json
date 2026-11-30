@@ -6838,6 +6838,3972 @@
   "img": "wheat harvest"
  },
  {
+  "w": "abrupt",
+  "ipa": "/əˈbrʌpt/",
+  "pos": "sıfat",
+  "tr": "ani, beklenmedik",
+  "syn": [
+   "sudden",
+   "unexpected",
+   "sharp"
+  ],
+  "ex": "The abrupt change in temperature killed the plants.",
+  "exTr": "Sıcaklıktaki ani değişim bitkileri öldürdü.",
+  "cat": "academic",
+  "f": 2,
+  "img": "storm clouds sudden"
+ },
+ {
+  "w": "absence",
+  "ipa": "/ˈæbsəns/",
+  "pos": "isim",
+  "tr": "yokluk, bulunmama",
+  "syn": [
+   "lack",
+   "nonexistence"
+  ],
+  "ex": "The absence of water makes life impossible.",
+  "exTr": "Suyun yokluğu yaşamı imkansız kılar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dry desert"
+ },
+ {
+  "w": "abstract",
+  "ipa": "/ˈæbstrækt/",
+  "pos": "sıfat",
+  "tr": "soyut",
+  "syn": [
+   "theoretical",
+   "conceptual"
+  ],
+  "ex": "Children find abstract ideas hard to grasp.",
+  "exTr": "Çocuklar soyut fikirleri kavramakta zorlanır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "abstract art"
+ },
+ {
+  "w": "access",
+  "ipa": "/ˈækses/",
+  "pos": "isim",
+  "tr": "erişim",
+  "syn": [
+   "entry",
+   "admission",
+   "availability"
+  ],
+  "ex": "Millions still lack access to clean water.",
+  "exTr": "Milyonlarca insan hâlâ temiz suya erişemiyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "water tap village"
+ },
+ {
+  "w": "accompany",
+  "ipa": "/əˈkʌmpəni/",
+  "pos": "fiil",
+  "tr": "eşlik etmek",
+  "syn": [
+   "escort",
+   "go with",
+   "attend"
+  ],
+  "ex": "Fever is often accompanied by headache.",
+  "exTr": "Ateşe sıklıkla baş ağrısı eşlik eder.",
+  "cat": "academic",
+  "f": 2,
+  "img": "walking together"
+ },
+ {
+  "w": "accordingly",
+  "ipa": "/əˈkɔːrdɪŋli/",
+  "pos": "zarf",
+  "tr": "buna göre, bu nedenle",
+  "syn": [
+   "therefore",
+   "consequently",
+   "correspondingly"
+  ],
+  "ex": "Prices rose and demand fell accordingly.",
+  "exTr": "Fiyatlar arttı ve buna bağlı olarak talep düştü.",
+  "cat": "academic",
+  "f": 3,
+  "img": "price chart"
+ },
+ {
+  "w": "acute",
+  "ipa": "/əˈkjuːt/",
+  "pos": "sıfat",
+  "tr": "şiddetli, akut; keskin",
+  "syn": [
+   "severe",
+   "intense",
+   "sharp"
+  ],
+  "ex": "He was taken to hospital with acute pain.",
+  "exTr": "Şiddetli ağrıyla hastaneye kaldırıldı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hospital emergency"
+ },
+ {
+  "w": "additionally",
+  "ipa": "/əˈdɪʃənəli/",
+  "pos": "zarf",
+  "tr": "ayrıca, buna ek olarak",
+  "syn": [
+   "furthermore",
+   "moreover",
+   "also"
+  ],
+  "ex": "Additionally, the drug reduces inflammation.",
+  "exTr": "Ayrıca ilaç iltihabı azaltır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "notes list"
+ },
+ {
+  "w": "administer",
+  "ipa": "/ədˈmɪnɪstər/",
+  "pos": "fiil",
+  "tr": "uygulamak (ilaç, test); yönetmek",
+  "syn": [
+   "give",
+   "apply; manage"
+  ],
+  "ex": "The vaccine is administered in two doses.",
+  "exTr": "Aşı iki doz halinde uygulanır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "nurse injection"
+ },
+ {
+  "w": "advantage",
+  "ipa": "/ədˈvæntɪdʒ/",
+  "pos": "isim",
+  "tr": "avantaj, üstünlük",
+  "syn": [
+   "benefit",
+   "asset",
+   "edge"
+  ],
+  "ex": "Bilingual children have a cognitive advantage.",
+  "exTr": "İki dilli çocukların bilişsel bir avantajı vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "children studying"
+ },
+ {
+  "w": "affect",
+  "ipa": "/əˈfekt/",
+  "pos": "fiil",
+  "tr": "etkilemek",
+  "syn": [
+   "influence",
+   "impact",
+   "alter"
+  ],
+  "ex": "Stress can affect your immune system.",
+  "exTr": "Stres bağışıklık sistemini etkileyebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stressed person"
+ },
+ {
+  "w": "agenda",
+  "ipa": "/əˈdʒendə/",
+  "pos": "isim",
+  "tr": "gündem",
+  "syn": [
+   "schedule",
+   "programme"
+  ],
+  "ex": "Climate change is high on the agenda.",
+  "exTr": "İklim değişikliği gündemin üst sıralarında.",
+  "cat": "academic",
+  "f": 2,
+  "img": "meeting agenda"
+ },
+ {
+  "w": "aid",
+  "ipa": "/eɪd/",
+  "pos": "isim",
+  "tr": "yardım",
+  "syn": [
+   "help",
+   "assistance",
+   "support"
+  ],
+  "ex": "The country received foreign aid after the flood.",
+  "exTr": "Ülke selin ardından dış yardım aldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "aid supplies boxes"
+ },
+ {
+  "w": "alert",
+  "ipa": "/əˈlɜːrt/",
+  "pos": "sıfat",
+  "tr": "tetikte, uyanık",
+  "syn": [
+   "attentive",
+   "watchful",
+   "vigilant"
+  ],
+  "ex": "Coffee keeps drivers alert.",
+  "exTr": "Kahve sürücüleri uyanık tutar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "coffee night drive"
+ },
+ {
+  "w": "alternative",
+  "ipa": "/ɔːlˈtɜːrnətɪv/",
+  "pos": "isim",
+  "tr": "alternatif, seçenek",
+  "syn": [
+   "option",
+   "choice",
+   "substitute"
+  ],
+  "ex": "Wind power is a clean alternative to coal.",
+  "exTr": "Rüzgar enerjisi kömüre temiz bir alternatiftir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "wind turbines"
+ },
+ {
+  "w": "ambition",
+  "ipa": "/æmˈbɪʃn/",
+  "pos": "isim",
+  "tr": "hırs, tutku, amaç",
+  "syn": [
+   "aspiration",
+   "goal",
+   "drive"
+  ],
+  "ex": "Her ambition is to become a surgeon.",
+  "exTr": "Hedefi cerrah olmak.",
+  "cat": "academic",
+  "f": 2,
+  "img": "mountain summit"
+ },
+ {
+  "w": "analyse",
+  "ipa": "/ˈænəlaɪz/",
+  "pos": "fiil",
+  "tr": "analiz etmek, çözümlemek",
+  "syn": [
+   "examine",
+   "study",
+   "investigate"
+  ],
+  "ex": "Researchers analysed data from 2,000 patients.",
+  "exTr": "Araştırmacılar 2.000 hastanın verilerini analiz etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "data analysis charts"
+ },
+ {
+  "w": "annual",
+  "ipa": "/ˈænjuəl/",
+  "pos": "sıfat",
+  "tr": "yıllık",
+  "syn": [
+   "yearly"
+  ],
+  "ex": "The annual rainfall is less than 200 mm.",
+  "exTr": "Yıllık yağış 200 mm'den az.",
+  "cat": "academic",
+  "f": 2,
+  "img": "calendar year"
+ },
+ {
+  "w": "apply",
+  "ipa": "/əˈplaɪ/",
+  "pos": "fiil",
+  "tr": "uygulamak; başvurmak",
+  "syn": [
+   "use",
+   "employ; request"
+  ],
+  "ex": "The same rules apply to everyone.",
+  "exTr": "Aynı kurallar herkes için geçerlidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "application form"
+ },
+ {
+  "w": "approach",
+  "ipa": "/əˈproʊtʃ/",
+  "pos": "isim",
+  "tr": "yaklaşım",
+  "syn": [
+   "method",
+   "way",
+   "strategy"
+  ],
+  "ex": "We need a new approach to the problem.",
+  "exTr": "Soruna yeni bir yaklaşıma ihtiyacımız var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "path forest"
+ },
+ {
+  "w": "appropriate",
+  "ipa": "/əˈproʊpriət/",
+  "pos": "sıfat",
+  "tr": "uygun",
+  "syn": [
+   "suitable",
+   "proper",
+   "fitting"
+  ],
+  "ex": "Wear appropriate clothing in the lab.",
+  "exTr": "Laboratuvarda uygun kıyafet giyin.",
+  "cat": "academic",
+  "f": 3,
+  "img": "lab coat"
+ },
+ {
+  "w": "approve",
+  "ipa": "/əˈpruːv/",
+  "pos": "fiil",
+  "tr": "onaylamak",
+  "syn": [
+   "accept",
+   "endorse",
+   "authorize"
+  ],
+  "ex": "The drug was approved for use in children.",
+  "exTr": "İlaç çocuklarda kullanım için onaylandı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "approved stamp"
+ },
+ {
+  "w": "assist",
+  "ipa": "/əˈsɪst/",
+  "pos": "fiil",
+  "tr": "yardım etmek",
+  "syn": [
+   "help",
+   "aid",
+   "support"
+  ],
+  "ex": "Robots assist surgeons during operations.",
+  "exTr": "Robotlar ameliyatlarda cerrahlara yardım eder.",
+  "cat": "academic",
+  "f": 2,
+  "img": "surgical robot"
+ },
+ {
+  "w": "associate",
+  "ipa": "/əˈsoʊʃieɪt/",
+  "pos": "fiil",
+  "tr": "ilişkilendirmek",
+  "syn": [
+   "link",
+   "connect",
+   "relate"
+  ],
+  "ex": "Smoking is associated with lung cancer.",
+  "exTr": "Sigara akciğer kanseriyle ilişkilendirilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "cigarette smoke"
+ },
+ {
+  "w": "assure",
+  "ipa": "/əˈʃʊr/",
+  "pos": "fiil",
+  "tr": "temin etmek, güvence vermek",
+  "syn": [
+   "guarantee",
+   "promise",
+   "convince"
+  ],
+  "ex": "The doctor assured us that the treatment was safe.",
+  "exTr": "Doktor tedavinin güvenli olduğunu temin etti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "doctor talking"
+ },
+ {
+  "w": "available",
+  "ipa": "/əˈveɪləbl/",
+  "pos": "sıfat",
+  "tr": "mevcut, elde edilebilir",
+  "syn": [
+   "accessible",
+   "obtainable"
+  ],
+  "ex": "The vaccine is now available in pharmacies.",
+  "exTr": "Aşı artık eczanelerde mevcut.",
+  "cat": "academic",
+  "f": 3,
+  "img": "pharmacy shelves"
+ },
+ {
+  "w": "aware",
+  "ipa": "/əˈwer/",
+  "pos": "sıfat",
+  "tr": "farkında, bilincinde",
+  "syn": [
+   "conscious",
+   "informed",
+   "mindful"
+  ],
+  "ex": "Few people are aware of the risks.",
+  "exTr": "Pek az kişi risklerin farkında.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thinking person"
+ },
+ {
+  "w": "behaviour",
+  "ipa": "/bɪˈheɪvjər/",
+  "pos": "isim",
+  "tr": "davranış",
+  "syn": [
+   "conduct",
+   "actions"
+  ],
+  "ex": "Sleep affects children's behaviour.",
+  "exTr": "Uyku çocukların davranışını etkiler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "child playing"
+ },
+ {
+  "w": "beneath",
+  "ipa": "/bɪˈniːθ/",
+  "pos": "edat",
+  "tr": "altında",
+  "syn": [
+   "below",
+   "under",
+   "underneath"
+  ],
+  "ex": "Oil lies deep beneath the sea floor.",
+  "exTr": "Petrol deniz tabanının çok altında bulunur.",
+  "cat": "academic",
+  "f": 2,
+  "img": "deep sea"
+ },
+ {
+  "w": "benefit",
+  "ipa": "/ˈbenɪfɪt/",
+  "pos": "isim",
+  "tr": "fayda, yarar",
+  "syn": [
+   "advantage",
+   "gain",
+   "profit"
+  ],
+  "ex": "Regular exercise has many health benefits.",
+  "exTr": "Düzenli egzersizin sağlığa pek çok faydası vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "jogging park"
+ },
+ {
+  "w": "besides",
+  "ipa": "/bɪˈsaɪdz/",
+  "pos": "zarf",
+  "tr": "ayrıca, -in yanı sıra",
+  "syn": [
+   "in addition",
+   "moreover",
+   "apart from"
+  ],
+  "ex": "Besides English, she speaks French.",
+  "exTr": "İngilizcenin yanı sıra Fransızca da konuşuyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "languages books"
+ },
+ {
+  "w": "breed",
+  "ipa": "/briːd/",
+  "pos": "fiil",
+  "tr": "üremek; yetiştirmek",
+  "syn": [
+   "reproduce",
+   "raise",
+   "rear"
+  ],
+  "ex": "Many birds breed in spring.",
+  "exTr": "Birçok kuş ilkbaharda ürer.",
+  "cat": "academic",
+  "f": 2,
+  "img": "bird nest"
+ },
+ {
+  "w": "brief",
+  "ipa": "/briːf/",
+  "pos": "sıfat",
+  "tr": "kısa, öz",
+  "syn": [
+   "short",
+   "concise",
+   "quick"
+  ],
+  "ex": "Give a brief summary of the article.",
+  "exTr": "Makalenin kısa bir özetini verin.",
+  "cat": "academic",
+  "f": 2,
+  "img": "short note"
+ },
+ {
+  "w": "broad",
+  "ipa": "/brɔːd/",
+  "pos": "sıfat",
+  "tr": "geniş, kapsamlı",
+  "syn": [
+   "wide",
+   "extensive",
+   "general"
+  ],
+  "ex": "The course covers a broad range of topics.",
+  "exTr": "Ders geniş bir konu yelpazesini kapsıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "wide river valley"
+ },
+ {
+  "w": "calculate",
+  "ipa": "/ˈkælkjuleɪt/",
+  "pos": "fiil",
+  "tr": "hesaplamak",
+  "syn": [
+   "compute",
+   "work out",
+   "estimate"
+  ],
+  "ex": "Scientists calculated the age of the universe.",
+  "exTr": "Bilim insanları evrenin yaşını hesapladı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "calculator math"
+ },
+ {
+  "w": "category",
+  "ipa": "/ˈkætəɡɔːri/",
+  "pos": "isim",
+  "tr": "kategori, sınıf",
+  "syn": [
+   "class",
+   "group",
+   "type"
+  ],
+  "ex": "Hurricanes are divided into five categories.",
+  "exTr": "Kasırgalar beş kategoriye ayrılır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hurricane satellite"
+ },
+ {
+  "w": "cause",
+  "ipa": "/kɔːz/",
+  "pos": "fiil",
+  "tr": "neden olmak",
+  "syn": [
+   "bring about",
+   "lead to",
+   "produce"
+  ],
+  "ex": "Viruses cause many common diseases.",
+  "exTr": "Virüsler birçok yaygın hastalığa neden olur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "virus illustration"
+ },
+ {
+  "w": "caution",
+  "ipa": "/ˈkɔːʃn/",
+  "pos": "isim",
+  "tr": "dikkat, ihtiyat",
+  "syn": [
+   "care",
+   "prudence",
+   "wariness"
+  ],
+  "ex": "These results should be treated with caution.",
+  "exTr": "Bu sonuçlara ihtiyatla yaklaşılmalı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "caution sign"
+ },
+ {
+  "w": "characteristic",
+  "ipa": "/ˌkærəktəˈrɪstɪk/",
+  "pos": "isim",
+  "tr": "özellik",
+  "syn": [
+   "feature",
+   "trait",
+   "quality"
+  ],
+  "ex": "Each species has unique characteristics.",
+  "exTr": "Her türün kendine özgü özellikleri vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "animals variety"
+ },
+ {
+  "w": "chiefly",
+  "ipa": "/ˈtʃiːfli/",
+  "pos": "zarf",
+  "tr": "başlıca, esas olarak",
+  "syn": [
+   "mainly",
+   "primarily",
+   "mostly"
+  ],
+  "ex": "The disease affects chiefly older people.",
+  "exTr": "Hastalık esas olarak yaşlıları etkiler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "elderly people"
+ },
+ {
+  "w": "claim",
+  "ipa": "/kleɪm/",
+  "pos": "fiil",
+  "tr": "iddia etmek",
+  "syn": [
+   "assert",
+   "maintain",
+   "argue"
+  ],
+  "ex": "Some scientists claim that the diet is harmful.",
+  "exTr": "Bazı bilim insanları diyetin zararlı olduğunu iddia ediyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "debate microphone"
+ },
+ {
+  "w": "combine",
+  "ipa": "/kəmˈbaɪn/",
+  "pos": "fiil",
+  "tr": "birleştirmek",
+  "syn": [
+   "merge",
+   "unite",
+   "mix"
+  ],
+  "ex": "Hydrogen combines with oxygen to form water.",
+  "exTr": "Hidrojen oksijenle birleşerek su oluşturur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "water drops"
+ },
+ {
+  "w": "commonly",
+  "ipa": "/ˈkɑːmənli/",
+  "pos": "zarf",
+  "tr": "yaygın olarak, genellikle",
+  "syn": [
+   "usually",
+   "generally",
+   "widely"
+  ],
+  "ex": "This plant is commonly used in medicine.",
+  "exTr": "Bu bitki tıpta yaygın olarak kullanılır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "herbal medicine"
+ },
+ {
+  "w": "communicate",
+  "ipa": "/kəˈmjuːnɪkeɪt/",
+  "pos": "fiil",
+  "tr": "iletişim kurmak",
+  "syn": [
+   "convey",
+   "interact",
+   "talk"
+  ],
+  "ex": "Dolphins communicate through sounds.",
+  "exTr": "Yunuslar seslerle iletişim kurar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "dolphins sea"
+ },
+ {
+  "w": "compare",
+  "ipa": "/kəmˈper/",
+  "pos": "fiil",
+  "tr": "karşılaştırmak",
+  "syn": [
+   "contrast",
+   "weigh",
+   "match"
+  ],
+  "ex": "The study compared two groups of patients.",
+  "exTr": "Çalışma iki hasta grubunu karşılaştırdı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "comparison charts"
+ },
+ {
+  "w": "compete",
+  "ipa": "/kəmˈpiːt/",
+  "pos": "fiil",
+  "tr": "rekabet etmek, yarışmak",
+  "syn": [
+   "contend",
+   "vie",
+   "rival"
+  ],
+  "ex": "Plants compete for light and water.",
+  "exTr": "Bitkiler ışık ve su için rekabet eder.",
+  "cat": "academic",
+  "f": 3,
+  "img": "forest canopy"
+ },
+ {
+  "w": "complex",
+  "ipa": "/kəmˈpleks/",
+  "pos": "sıfat",
+  "tr": "karmaşık",
+  "syn": [
+   "complicated",
+   "intricate"
+  ],
+  "ex": "The brain is the most complex organ.",
+  "exTr": "Beyin en karmaşık organdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "brain neurons"
+ },
+ {
+  "w": "complicated",
+  "ipa": "/ˈkɑːmplɪkeɪtɪd/",
+  "pos": "sıfat",
+  "tr": "karmaşık, çetrefil",
+  "syn": [
+   "complex",
+   "intricate",
+   "difficult"
+  ],
+  "ex": "The tax system is too complicated.",
+  "exTr": "Vergi sistemi çok karmaşık.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tangled wires"
+ },
+ {
+  "w": "comprehension",
+  "ipa": "/ˌkɑːmprɪˈhenʃn/",
+  "pos": "isim",
+  "tr": "kavrayış, anlama",
+  "syn": [
+   "understanding",
+   "grasp"
+  ],
+  "ex": "Reading comprehension improves with practice.",
+  "exTr": "Okuduğunu anlama pratikle gelişir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "reading book"
+ },
+ {
+  "w": "concept",
+  "ipa": "/ˈkɑːnsept/",
+  "pos": "isim",
+  "tr": "kavram",
+  "syn": [
+   "idea",
+   "notion",
+   "theory"
+  ],
+  "ex": "The concept of zero came from India.",
+  "exTr": "Sıfır kavramı Hindistan'dan geldi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "ancient numbers"
+ },
+ {
+  "w": "condition",
+  "ipa": "/kənˈdɪʃn/",
+  "pos": "isim",
+  "tr": "durum, koşul; hastalık",
+  "syn": [
+   "state",
+   "circumstance; illness"
+  ],
+  "ex": "Living conditions improved after the war.",
+  "exTr": "Savaştan sonra yaşam koşulları iyileşti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "city rebuilt"
+ },
+ {
+  "w": "confirm",
+  "ipa": "/kənˈfɜːrm/",
+  "pos": "fiil",
+  "tr": "doğrulamak, teyit etmek",
+  "syn": [
+   "verify",
+   "prove",
+   "validate"
+  ],
+  "ex": "Tests confirmed the presence of the virus.",
+  "exTr": "Testler virüsün varlığını doğruladı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "lab test tubes"
+ },
+ {
+  "w": "conflict",
+  "ipa": "/ˈkɑːnflɪkt/",
+  "pos": "isim",
+  "tr": "çatışma, anlaşmazlık",
+  "syn": [
+   "clash",
+   "dispute",
+   "struggle"
+  ],
+  "ex": "The conflict forced millions to flee.",
+  "exTr": "Çatışma milyonları kaçmaya zorladı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "refugees walking"
+ },
+ {
+  "w": "consider",
+  "ipa": "/kənˈsɪdər/",
+  "pos": "fiil",
+  "tr": "göz önünde bulundurmak; saymak",
+  "syn": [
+   "think about",
+   "regard",
+   "deem"
+  ],
+  "ex": "Antibiotics are considered safe for most people.",
+  "exTr": "Antibiyotikler çoğu insan için güvenli kabul edilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thinking desk"
+ },
+ {
+  "w": "consist of",
+  "ipa": "/kənˈsɪst əv/",
+  "pos": "fiil",
+  "tr": "-den oluşmak",
+  "syn": [
+   "comprise",
+   "be made up of"
+  ],
+  "ex": "The atmosphere consists of several gases.",
+  "exTr": "Atmosfer birkaç gazdan oluşur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sky atmosphere"
+ },
+ {
+  "w": "contain",
+  "ipa": "/kənˈteɪn/",
+  "pos": "fiil",
+  "tr": "içermek",
+  "syn": [
+   "include",
+   "hold",
+   "comprise"
+  ],
+  "ex": "Spinach contains a lot of iron.",
+  "exTr": "Ispanak bol miktarda demir içerir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "spinach leaves"
+ },
+ {
+  "w": "context",
+  "ipa": "/ˈkɑːntekst/",
+  "pos": "isim",
+  "tr": "bağlam",
+  "syn": [
+   "setting",
+   "background",
+   "framework"
+  ],
+  "ex": "Guess the meaning of a word from its context.",
+  "exTr": "Bir kelimenin anlamını bağlamından tahmin edin.",
+  "cat": "academic",
+  "f": 2,
+  "img": "open book reading"
+ },
+ {
+  "w": "continuous",
+  "ipa": "/kənˈtɪnjuəs/",
+  "pos": "sıfat",
+  "tr": "sürekli, kesintisiz",
+  "syn": [
+   "constant",
+   "uninterrupted",
+   "ongoing"
+  ],
+  "ex": "The patient needs continuous monitoring.",
+  "exTr": "Hastanın sürekli izlenmesi gerekiyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "heart monitor"
+ },
+ {
+  "w": "contract",
+  "ipa": "/kənˈtrækt/",
+  "pos": "fiil",
+  "tr": "büzülmek; (hastalığa) yakalanmak",
+  "syn": [
+   "shrink",
+   "tighten; catch"
+  ],
+  "ex": "Metals contract when they cool.",
+  "exTr": "Metaller soğuyunca büzülür.",
+  "cat": "academic",
+  "f": 2,
+  "img": "metal rails"
+ },
+ {
+  "w": "contrast",
+  "ipa": "/ˈkɑːntræst/",
+  "pos": "isim",
+  "tr": "zıtlık, karşıtlık",
+  "syn": [
+   "difference",
+   "opposition"
+  ],
+  "ex": "In contrast to cats, dogs are social animals.",
+  "exTr": "Kedilerin aksine köpekler sosyal hayvanlardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "cat and dog"
+ },
+ {
+  "w": "convert",
+  "ipa": "/kənˈvɜːrt/",
+  "pos": "fiil",
+  "tr": "dönüştürmek",
+  "syn": [
+   "change",
+   "transform",
+   "turn"
+  ],
+  "ex": "Solar panels convert sunlight into electricity.",
+  "exTr": "Güneş panelleri güneş ışığını elektriğe dönüştürür.",
+  "cat": "academic",
+  "f": 3,
+  "img": "solar panel sun"
+ },
+ {
+  "w": "crisis",
+  "ipa": "/ˈkraɪsɪs/",
+  "pos": "isim",
+  "tr": "kriz, bunalım",
+  "syn": [
+   "emergency",
+   "disaster"
+  ],
+  "ex": "The economic crisis led to high unemployment.",
+  "exTr": "Ekonomik kriz yüksek işsizliğe yol açtı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "empty street closed shops"
+ },
+ {
+  "w": "critical",
+  "ipa": "/ˈkrɪtɪkl/",
+  "pos": "sıfat",
+  "tr": "kritik, hayati; eleştirel",
+  "syn": [
+   "crucial",
+   "vital; disapproving"
+  ],
+  "ex": "The first hour after a stroke is critical.",
+  "exTr": "İnmeden sonraki ilk saat kritiktir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "ambulance night"
+ },
+ {
+  "w": "crop",
+  "ipa": "/krɑːp/",
+  "pos": "isim",
+  "tr": "ürün, mahsul",
+  "syn": [
+   "harvest",
+   "yield",
+   "produce"
+  ],
+  "ex": "Drought destroyed the wheat crop.",
+  "exTr": "Kuraklık buğday mahsulünü yok etti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "wheat field"
+ },
+ {
+  "w": "decade",
+  "ipa": "/ˈdekeɪd/",
+  "pos": "isim",
+  "tr": "on yıl",
+  "syn": [
+   "ten years"
+  ],
+  "ex": "Temperatures have risen over the past decade.",
+  "exTr": "Son on yılda sıcaklıklar yükseldi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "old clock"
+ },
+ {
+  "w": "decrease",
+  "ipa": "/dɪˈkriːs/",
+  "pos": "fiil",
+  "tr": "azalmak, azaltmak",
+  "syn": [
+   "reduce",
+   "decline",
+   "drop"
+  ],
+  "ex": "The number of bees has decreased sharply.",
+  "exTr": "Arıların sayısı keskin biçimde azaldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bees hive"
+ },
+ {
+  "w": "defect",
+  "ipa": "/ˈdiːfekt/",
+  "pos": "isim",
+  "tr": "kusur, bozukluk",
+  "syn": [
+   "flaw",
+   "fault",
+   "imperfection"
+  ],
+  "ex": "A genetic defect caused the disease.",
+  "exTr": "Hastalığa genetik bir kusur neden oldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "dna strand"
+ },
+ {
+  "w": "degrade",
+  "ipa": "/dɪˈɡreɪd/",
+  "pos": "fiil",
+  "tr": "bozulmak, ayrışmak; değerini düşürmek",
+  "syn": [
+   "decompose",
+   "break down; demean"
+  ],
+  "ex": "Plastic takes centuries to degrade.",
+  "exTr": "Plastiğin ayrışması yüzyıllar sürer.",
+  "cat": "academic",
+  "f": 2,
+  "img": "plastic waste beach"
+ },
+ {
+  "w": "demonstration",
+  "ipa": "/ˌdemənˈstreɪʃn/",
+  "pos": "isim",
+  "tr": "gösteri; kanıtlama",
+  "syn": [
+   "protest; proof",
+   "display"
+  ],
+  "ex": "Thousands joined the demonstration.",
+  "exTr": "Binlerce kişi gösteriye katıldı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "protest crowd"
+ },
+ {
+  "w": "dense",
+  "ipa": "/dens/",
+  "pos": "sıfat",
+  "tr": "yoğun, sık",
+  "syn": [
+   "thick",
+   "compact",
+   "crowded"
+  ],
+  "ex": "The city has a dense population.",
+  "exTr": "Şehrin nüfusu yoğun.",
+  "cat": "academic",
+  "f": 2,
+  "img": "dense city aerial"
+ },
+ {
+  "w": "depend",
+  "ipa": "/dɪˈpend/",
+  "pos": "fiil",
+  "tr": "bağlı olmak",
+  "syn": [
+   "rely",
+   "hinge",
+   "rest"
+  ],
+  "ex": "The result depends on the temperature.",
+  "exTr": "Sonuç sıcaklığa bağlıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thermometer"
+ },
+ {
+  "w": "deposit",
+  "ipa": "/dɪˈpɑːzɪt/",
+  "pos": "isim",
+  "tr": "yatak, tortu; depozito",
+  "syn": [
+   "layer",
+   "accumulation; payment"
+  ],
+  "ex": "Rich gold deposits were found in the region.",
+  "exTr": "Bölgede zengin altın yatakları bulundu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "gold nugget"
+ },
+ {
+  "w": "design",
+  "ipa": "/dɪˈzaɪn/",
+  "pos": "fiil",
+  "tr": "tasarlamak",
+  "syn": [
+   "plan",
+   "create",
+   "devise"
+  ],
+  "ex": "Engineers designed a car that runs on water.",
+  "exTr": "Mühendisler suyla çalışan bir araba tasarladı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "engineer drawing"
+ },
+ {
+  "w": "despite",
+  "ipa": "/dɪˈspaɪt/",
+  "pos": "edat",
+  "tr": "-e rağmen",
+  "syn": [
+   "in spite of",
+   "notwithstanding"
+  ],
+  "ex": "Despite the rain, the match went ahead.",
+  "exTr": "Yağmura rağmen maç oynandı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "rain football"
+ },
+ {
+  "w": "detail",
+  "ipa": "/ˈdiːteɪl/",
+  "pos": "isim",
+  "tr": "ayrıntı",
+  "syn": [
+   "particular",
+   "aspect",
+   "feature"
+  ],
+  "ex": "The report describes the accident in detail.",
+  "exTr": "Rapor kazayı ayrıntılı olarak anlatıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "magnifying glass"
+ },
+ {
+  "w": "develop",
+  "ipa": "/dɪˈveləp/",
+  "pos": "fiil",
+  "tr": "geliştirmek; gelişmek",
+  "syn": [
+   "evolve",
+   "grow",
+   "build"
+  ],
+  "ex": "Scientists developed a vaccine in record time.",
+  "exTr": "Bilim insanları rekor sürede bir aşı geliştirdi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "vaccine lab"
+ },
+ {
+  "w": "device",
+  "ipa": "/dɪˈvaɪs/",
+  "pos": "isim",
+  "tr": "cihaz, alet",
+  "syn": [
+   "gadget",
+   "instrument",
+   "tool"
+  ],
+  "ex": "Wearable devices track heart rate.",
+  "exTr": "Giyilebilir cihazlar kalp atışını takip eder.",
+  "cat": "academic",
+  "f": 2,
+  "img": "smartwatch"
+ },
+ {
+  "w": "differ",
+  "ipa": "/ˈdɪfər/",
+  "pos": "fiil",
+  "tr": "farklı olmak, ayrılmak",
+  "syn": [
+   "vary",
+   "diverge",
+   "contrast"
+  ],
+  "ex": "Languages differ in their grammar.",
+  "exTr": "Diller dilbilgisi bakımından farklılık gösterir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "world map languages"
+ },
+ {
+  "w": "dimension",
+  "ipa": "/daɪˈmenʃn/",
+  "pos": "isim",
+  "tr": "boyut",
+  "syn": [
+   "aspect",
+   "measurement",
+   "size"
+  ],
+  "ex": "The problem has a social dimension too.",
+  "exTr": "Sorunun toplumsal bir boyutu da var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "3d cube"
+ },
+ {
+  "w": "discipline",
+  "ipa": "/ˈdɪsəplɪn/",
+  "pos": "isim",
+  "tr": "disiplin; bilim dalı",
+  "syn": [
+   "control",
+   "order; field"
+  ],
+  "ex": "Biology is a broad scientific discipline.",
+  "exTr": "Biyoloji geniş bir bilim dalıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "science books"
+ },
+ {
+  "w": "discourage",
+  "ipa": "/dɪsˈkɜːrɪdʒ/",
+  "pos": "fiil",
+  "tr": "caydırmak, cesaretini kırmak",
+  "syn": [
+   "deter",
+   "dissuade",
+   "put off"
+  ],
+  "ex": "High taxes discourage smoking.",
+  "exTr": "Yüksek vergiler sigara içmeyi caydırır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "no smoking sign"
+ },
+ {
+  "w": "discovery",
+  "ipa": "/dɪˈskʌvəri/",
+  "pos": "isim",
+  "tr": "keşif",
+  "syn": [
+   "finding",
+   "breakthrough"
+  ],
+  "ex": "The discovery of penicillin saved millions.",
+  "exTr": "Penisilinin keşfi milyonlarca hayat kurtardı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "petri dish"
+ },
+ {
+  "w": "disease",
+  "ipa": "/dɪˈziːz/",
+  "pos": "isim",
+  "tr": "hastalık",
+  "syn": [
+   "illness",
+   "disorder",
+   "sickness"
+  ],
+  "ex": "Heart disease is the leading cause of death.",
+  "exTr": "Kalp hastalığı başlıca ölüm nedenidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "heart health"
+ },
+ {
+  "w": "display",
+  "ipa": "/dɪˈspleɪ/",
+  "pos": "fiil",
+  "tr": "sergilemek, göstermek",
+  "syn": [
+   "show",
+   "exhibit",
+   "present"
+  ],
+  "ex": "Patients displayed signs of improvement.",
+  "exTr": "Hastalar iyileşme belirtileri gösterdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "museum display"
+ },
+ {
+  "w": "distribute",
+  "ipa": "/dɪˈstrɪbjuːt/",
+  "pos": "fiil",
+  "tr": "dağıtmak",
+  "syn": [
+   "hand out",
+   "spread",
+   "allocate"
+  ],
+  "ex": "Wealth is not evenly distributed.",
+  "exTr": "Servet eşit olarak dağıtılmamış.",
+  "cat": "academic",
+  "f": 2,
+  "img": "coins piles"
+ },
+ {
+  "w": "domain",
+  "ipa": "/doʊˈmeɪn/",
+  "pos": "isim",
+  "tr": "alan, saha",
+  "syn": [
+   "field",
+   "area",
+   "sphere"
+  ],
+  "ex": "Medicine is no longer a male domain.",
+  "exTr": "Tıp artık bir erkek alanı değil.",
+  "cat": "academic",
+  "f": 2,
+  "img": "female doctor"
+ },
+ {
+  "w": "dominate",
+  "ipa": "/ˈdɑːmɪneɪt/",
+  "pos": "fiil",
+  "tr": "hakim olmak, egemen olmak",
+  "syn": [
+   "control",
+   "rule",
+   "prevail"
+  ],
+  "ex": "A few companies dominate the market.",
+  "exTr": "Birkaç şirket piyasaya hakim.",
+  "cat": "academic",
+  "f": 2,
+  "img": "skyscrapers corporate"
+ },
+ {
+  "w": "dramatic",
+  "ipa": "/drəˈmætɪk/",
+  "pos": "sıfat",
+  "tr": "çarpıcı, büyük",
+  "syn": [
+   "striking",
+   "sudden",
+   "significant"
+  ],
+  "ex": "There has been a dramatic rise in obesity.",
+  "exTr": "Obezitede çarpıcı bir artış oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "steep graph"
+ },
+ {
+  "w": "dynamic",
+  "ipa": "/daɪˈnæmɪk/",
+  "pos": "sıfat",
+  "tr": "dinamik, hareketli",
+  "syn": [
+   "active",
+   "energetic",
+   "changing"
+  ],
+  "ex": "Language is a dynamic system.",
+  "exTr": "Dil dinamik bir sistemdir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "motion lights"
+ },
+ {
+  "w": "economic",
+  "ipa": "/ˌekəˈnɑːmɪk/",
+  "pos": "sıfat",
+  "tr": "ekonomik",
+  "syn": [
+   "financial",
+   "fiscal"
+  ],
+  "ex": "Economic growth slowed last year.",
+  "exTr": "Ekonomik büyüme geçen yıl yavaşladı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "economy chart"
+ },
+ {
+  "w": "effective",
+  "ipa": "/ɪˈfektɪv/",
+  "pos": "sıfat",
+  "tr": "etkili",
+  "syn": [
+   "efficient",
+   "successful",
+   "useful"
+  ],
+  "ex": "The vaccine is 95% effective.",
+  "exTr": "Aşı %95 etkili.",
+  "cat": "academic",
+  "f": 3,
+  "img": "vaccine vial"
+ },
+ {
+  "w": "efficient",
+  "ipa": "/ɪˈfɪʃnt/",
+  "pos": "sıfat",
+  "tr": "verimli, etkin",
+  "syn": [
+   "effective",
+   "productive",
+   "economical"
+  ],
+  "ex": "LED bulbs are more efficient than old bulbs.",
+  "exTr": "LED ampuller eski ampullerden daha verimlidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "led light bulb"
+ },
+ {
+  "w": "effort",
+  "ipa": "/ˈefərt/",
+  "pos": "isim",
+  "tr": "çaba",
+  "syn": [
+   "attempt",
+   "endeavour",
+   "exertion"
+  ],
+  "ex": "Efforts to save the species have failed.",
+  "exTr": "Türü kurtarma çabaları başarısız oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "rescue animal"
+ },
+ {
+  "w": "enable",
+  "ipa": "/ɪˈneɪbl/",
+  "pos": "fiil",
+  "tr": "olanak sağlamak, mümkün kılmak",
+  "syn": [
+   "allow",
+   "permit",
+   "empower"
+  ],
+  "ex": "The internet enables people to work from home.",
+  "exTr": "İnternet insanların evden çalışmasını mümkün kılıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "working from home laptop"
+ },
+ {
+  "w": "encourage",
+  "ipa": "/ɪnˈkɜːrɪdʒ/",
+  "pos": "fiil",
+  "tr": "teşvik etmek, cesaretlendirmek",
+  "syn": [
+   "promote",
+   "support",
+   "motivate"
+  ],
+  "ex": "Teachers should encourage students to ask questions.",
+  "exTr": "Öğretmenler öğrencileri soru sormaya teşvik etmeli.",
+  "cat": "academic",
+  "f": 3,
+  "img": "teacher classroom"
+ },
+ {
+  "w": "environment",
+  "ipa": "/ɪnˈvaɪrənmənt/",
+  "pos": "isim",
+  "tr": "çevre, ortam",
+  "syn": [
+   "surroundings",
+   "habitat",
+   "setting"
+  ],
+  "ex": "Plastic waste harms the environment.",
+  "exTr": "Plastik atık çevreye zarar verir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "nature forest"
+ },
+ {
+  "w": "equipment",
+  "ipa": "/ɪˈkwɪpmənt/",
+  "pos": "isim",
+  "tr": "ekipman, donanım",
+  "syn": [
+   "apparatus",
+   "gear",
+   "tools"
+  ],
+  "ex": "The hospital lacks modern equipment.",
+  "exTr": "Hastanede modern ekipman eksik.",
+  "cat": "academic",
+  "f": 2,
+  "img": "medical equipment"
+ },
+ {
+  "w": "era",
+  "ipa": "/ˈɪrə/",
+  "pos": "isim",
+  "tr": "çağ, devir",
+  "syn": [
+   "age",
+   "period",
+   "epoch"
+  ],
+  "ex": "We live in the digital era.",
+  "exTr": "Dijital çağda yaşıyoruz.",
+  "cat": "academic",
+  "f": 2,
+  "img": "digital technology"
+ },
+ {
+  "w": "error",
+  "ipa": "/ˈerər/",
+  "pos": "isim",
+  "tr": "hata",
+  "syn": [
+   "mistake",
+   "fault",
+   "inaccuracy"
+  ],
+  "ex": "Human error caused the accident.",
+  "exTr": "Kazaya insan hatası neden oldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "error warning"
+ },
+ {
+  "w": "evidence",
+  "ipa": "/ˈevɪdəns/",
+  "pos": "isim",
+  "tr": "kanıt",
+  "syn": [
+   "proof",
+   "data",
+   "confirmation"
+  ],
+  "ex": "There is no evidence that the drug works.",
+  "exTr": "İlacın işe yaradığına dair bir kanıt yok.",
+  "cat": "academic",
+  "f": 3,
+  "img": "evidence folder"
+ },
+ {
+  "w": "evolve",
+  "ipa": "/iˈvɑːlv/",
+  "pos": "fiil",
+  "tr": "evrimleşmek, gelişmek",
+  "syn": [
+   "develop",
+   "progress",
+   "grow"
+  ],
+  "ex": "Whales evolved from land animals.",
+  "exTr": "Balinalar kara hayvanlarından evrimleşti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "whale ocean"
+ },
+ {
+  "w": "examine",
+  "ipa": "/ɪɡˈzæmɪn/",
+  "pos": "fiil",
+  "tr": "incelemek, muayene etmek",
+  "syn": [
+   "inspect",
+   "study",
+   "investigate"
+  ],
+  "ex": "The study examined the effects of sleep loss.",
+  "exTr": "Çalışma uykusuzluğun etkilerini inceledi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sleep bed"
+ },
+ {
+  "w": "exceptional",
+  "ipa": "/ɪkˈsepʃənl/",
+  "pos": "sıfat",
+  "tr": "olağanüstü, istisnai",
+  "syn": [
+   "outstanding",
+   "remarkable",
+   "rare"
+  ],
+  "ex": "She showed exceptional talent at an early age.",
+  "exTr": "Erken yaşta olağanüstü bir yetenek gösterdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "young pianist"
+ },
+ {
+  "w": "exist",
+  "ipa": "/ɪɡˈzɪst/",
+  "pos": "fiil",
+  "tr": "var olmak",
+  "syn": [
+   "be present",
+   "live",
+   "occur"
+  ],
+  "ex": "Life may exist on other planets.",
+  "exTr": "Başka gezegenlerde yaşam var olabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "planet stars"
+ },
+ {
+  "w": "expectancy",
+  "ipa": "/ɪkˈspektənsi/",
+  "pos": "isim",
+  "tr": "beklenti (ömür vb.)",
+  "syn": [
+   "anticipation",
+   "prospect"
+  ],
+  "ex": "Life expectancy has risen worldwide.",
+  "exTr": "Dünya genelinde ortalama yaşam süresi arttı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "elderly couple"
+ },
+ {
+  "w": "expense",
+  "ipa": "/ɪkˈspens/",
+  "pos": "isim",
+  "tr": "masraf, gider",
+  "syn": [
+   "cost",
+   "expenditure",
+   "price"
+  ],
+  "ex": "Health care is a major expense for families.",
+  "exTr": "Sağlık hizmetleri aileler için büyük bir masraftır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "bills receipts"
+ },
+ {
+  "w": "experience",
+  "ipa": "/ɪkˈspɪriəns/",
+  "pos": "fiil",
+  "tr": "yaşamak, deneyimlemek",
+  "syn": [
+   "undergo",
+   "encounter",
+   "feel"
+  ],
+  "ex": "Many patients experience side effects.",
+  "exTr": "Birçok hasta yan etkiler yaşıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "patient bed"
+ },
+ {
+  "w": "expert",
+  "ipa": "/ˈekspɜːrt/",
+  "pos": "isim",
+  "tr": "uzman",
+  "syn": [
+   "specialist",
+   "authority",
+   "professional"
+  ],
+  "ex": "Experts warn that the virus may return.",
+  "exTr": "Uzmanlar virüsün geri dönebileceği konusunda uyarıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "scientist speaking"
+ },
+ {
+  "w": "explore",
+  "ipa": "/ɪkˈsplɔːr/",
+  "pos": "fiil",
+  "tr": "keşfetmek, araştırmak",
+  "syn": [
+   "investigate",
+   "examine",
+   "discover"
+  ],
+  "ex": "Robots explore the surface of Mars.",
+  "exTr": "Robotlar Mars'ın yüzeyini keşfediyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "mars rover"
+ },
+ {
+  "w": "expose",
+  "ipa": "/ɪkˈspoʊz/",
+  "pos": "fiil",
+  "tr": "maruz bırakmak; ortaya çıkarmak",
+  "syn": [
+   "subject to; reveal",
+   "uncover"
+  ],
+  "ex": "Workers were exposed to toxic chemicals.",
+  "exTr": "İşçiler zehirli kimyasallara maruz kaldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "chemical warning"
+ },
+ {
+  "w": "external",
+  "ipa": "/ɪkˈstɜːrnl/",
+  "pos": "sıfat",
+  "tr": "dış, harici",
+  "syn": [
+   "outer",
+   "outside",
+   "exterior"
+  ],
+  "ex": "External factors also affect health.",
+  "exTr": "Dış etkenler de sağlığı etkiler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "building exterior"
+ },
+ {
+  "w": "factor",
+  "ipa": "/ˈfæktər/",
+  "pos": "isim",
+  "tr": "etken, faktör",
+  "syn": [
+   "element",
+   "cause",
+   "component"
+  ],
+  "ex": "Diet is an important factor in heart disease.",
+  "exTr": "Beslenme kalp hastalığında önemli bir etkendir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "healthy diet"
+ },
+ {
+  "w": "failure",
+  "ipa": "/ˈfeɪljər/",
+  "pos": "isim",
+  "tr": "başarısızlık; yetmezlik",
+  "syn": [
+   "defeat",
+   "collapse; breakdown"
+  ],
+  "ex": "Heart failure is common in older adults.",
+  "exTr": "Kalp yetmezliği yaşlılarda yaygındır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "hospital heart"
+ },
+ {
+  "w": "feature",
+  "ipa": "/ˈfiːtʃər/",
+  "pos": "isim",
+  "tr": "özellik",
+  "syn": [
+   "characteristic",
+   "trait",
+   "aspect"
+  ],
+  "ex": "The main feature of the desert is its dryness.",
+  "exTr": "Çölün başlıca özelliği kuruluğudur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "desert dunes"
+ },
+ {
+  "w": "finance",
+  "ipa": "/ˈfaɪnæns/",
+  "pos": "fiil",
+  "tr": "finanse etmek",
+  "syn": [
+   "fund",
+   "pay for",
+   "sponsor"
+  ],
+  "ex": "The project is financed by the EU.",
+  "exTr": "Proje AB tarafından finanse ediliyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "money finance"
+ },
+ {
+  "w": "focus",
+  "ipa": "/ˈfoʊkəs/",
+  "pos": "fiil",
+  "tr": "odaklanmak",
+  "syn": [
+   "concentrate",
+   "centre",
+   "target"
+  ],
+  "ex": "The study focuses on young adults.",
+  "exTr": "Çalışma genç yetişkinlere odaklanıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "camera focus"
+ },
+ {
+  "w": "former",
+  "ipa": "/ˈfɔːrmər/",
+  "pos": "sıfat",
+  "tr": "önceki, eski",
+  "syn": [
+   "previous",
+   "earlier",
+   "past"
+  ],
+  "ex": "The former president wrote a book.",
+  "exTr": "Eski cumhurbaşkanı bir kitap yazdı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "old books"
+ },
+ {
+  "w": "found",
+  "ipa": "/faʊnd/",
+  "pos": "fiil",
+  "tr": "kurmak",
+  "syn": [
+   "establish",
+   "set up",
+   "create"
+  ],
+  "ex": "The university was founded in 1453.",
+  "exTr": "Üniversite 1453'te kuruldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "old university building"
+ },
+ {
+  "w": "framework",
+  "ipa": "/ˈfreɪmwɜːrk/",
+  "pos": "isim",
+  "tr": "çerçeve",
+  "syn": [
+   "structure",
+   "system",
+   "basis"
+  ],
+  "ex": "The law provides a framework for research.",
+  "exTr": "Yasa araştırma için bir çerçeve sunuyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "building frame"
+ },
+ {
+  "w": "frequent",
+  "ipa": "/ˈfriːkwənt/",
+  "pos": "sıfat",
+  "tr": "sık, sık sık olan",
+  "syn": [
+   "common",
+   "regular",
+   "repeated"
+  ],
+  "ex": "Frequent hand washing prevents infection.",
+  "exTr": "Sık el yıkama enfeksiyonu önler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hand washing"
+ },
+ {
+  "w": "function",
+  "ipa": "/ˈfʌŋkʃn/",
+  "pos": "isim",
+  "tr": "işlev, görev",
+  "syn": [
+   "role",
+   "purpose",
+   "task"
+  ],
+  "ex": "The main function of the kidneys is to filter blood.",
+  "exTr": "Böbreklerin ana işlevi kanı süzmektir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "kidney anatomy"
+ },
+ {
+  "w": "fund",
+  "ipa": "/fʌnd/",
+  "pos": "fiil",
+  "tr": "fon sağlamak, finanse etmek",
+  "syn": [
+   "finance",
+   "sponsor",
+   "support"
+  ],
+  "ex": "The research was funded by the government.",
+  "exTr": "Araştırma hükümet tarafından finanse edildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "research funding"
+ },
+ {
+  "w": "gap",
+  "ipa": "/ɡæp/",
+  "pos": "isim",
+  "tr": "boşluk, açık, uçurum",
+  "syn": [
+   "difference",
+   "divide",
+   "space"
+  ],
+  "ex": "The gap between rich and poor is growing.",
+  "exTr": "Zengin ile yoksul arasındaki uçurum büyüyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "canyon gap"
+ },
+ {
+  "w": "global",
+  "ipa": "/ˈɡloʊbl/",
+  "pos": "sıfat",
+  "tr": "küresel",
+  "syn": [
+   "worldwide",
+   "international"
+  ],
+  "ex": "Obesity is a global problem.",
+  "exTr": "Obezite küresel bir sorundur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "globe earth"
+ },
+ {
+  "w": "goal",
+  "ipa": "/ɡoʊl/",
+  "pos": "isim",
+  "tr": "amaç, hedef",
+  "syn": [
+   "aim",
+   "objective",
+   "target"
+  ],
+  "ex": "The main goal is to reduce poverty.",
+  "exTr": "Ana hedef yoksulluğu azaltmak.",
+  "cat": "academic",
+  "f": 2,
+  "img": "target arrow"
+ },
+ {
+  "w": "grant",
+  "ipa": "/ɡrænt/",
+  "pos": "fiil",
+  "tr": "vermek, bahşetmek; kabul etmek",
+  "syn": [
+   "give",
+   "award; admit"
+  ],
+  "ex": "Women were granted the right to vote.",
+  "exTr": "Kadınlara oy hakkı verildi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "voting ballot"
+ },
+ {
+  "w": "growth",
+  "ipa": "/ɡroʊθ/",
+  "pos": "isim",
+  "tr": "büyüme, artış",
+  "syn": [
+   "increase",
+   "expansion",
+   "development"
+  ],
+  "ex": "Population growth puts pressure on resources.",
+  "exTr": "Nüfus artışı kaynaklar üzerinde baskı oluşturur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "crowded city"
+ },
+ {
+  "w": "harm",
+  "ipa": "/hɑːrm/",
+  "pos": "fiil",
+  "tr": "zarar vermek",
+  "syn": [
+   "damage",
+   "hurt",
+   "injure"
+  ],
+  "ex": "UV rays can harm your eyes.",
+  "exTr": "Morötesi ışınlar gözlerine zarar verebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sunglasses sun"
+ },
+ {
+  "w": "household",
+  "ipa": "/ˈhaʊshoʊld/",
+  "pos": "isim",
+  "tr": "hane, ev halkı",
+  "syn": [
+   "family",
+   "home"
+  ],
+  "ex": "The average household has two cars.",
+  "exTr": "Ortalama bir hanede iki araba var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "family home"
+ },
+ {
+  "w": "however",
+  "ipa": "/haʊˈevər/",
+  "pos": "zarf",
+  "tr": "ancak, bununla birlikte",
+  "syn": [
+   "nevertheless",
+   "yet",
+   "but"
+  ],
+  "ex": "The drug is effective; however, it is expensive.",
+  "exTr": "İlaç etkili; ancak pahalı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "pills money"
+ },
+ {
+  "w": "ignore",
+  "ipa": "/ɪɡˈnɔːr/",
+  "pos": "fiil",
+  "tr": "göz ardı etmek, görmezden gelmek",
+  "syn": [
+   "disregard",
+   "overlook",
+   "neglect"
+  ],
+  "ex": "We cannot ignore the warning signs.",
+  "exTr": "Uyarı işaretlerini görmezden gelemeyiz.",
+  "cat": "academic",
+  "f": 3,
+  "img": "warning sign"
+ },
+ {
+  "w": "illness",
+  "ipa": "/ˈɪlnəs/",
+  "pos": "isim",
+  "tr": "hastalık",
+  "syn": [
+   "disease",
+   "sickness",
+   "disorder"
+  ],
+  "ex": "Mental illness affects one in four people.",
+  "exTr": "Ruhsal hastalık dört kişiden birini etkiliyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "sad person window"
+ },
+ {
+  "w": "image",
+  "ipa": "/ˈɪmɪdʒ/",
+  "pos": "isim",
+  "tr": "görüntü, imaj",
+  "syn": [
+   "picture",
+   "photo; reputation"
+  ],
+  "ex": "The telescope sent back clear images.",
+  "exTr": "Teleskop net görüntüler gönderdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "space telescope"
+ },
+ {
+  "w": "immune",
+  "ipa": "/ɪˈmjuːn/",
+  "pos": "sıfat",
+  "tr": "bağışık, etkilenmeyen",
+  "syn": [
+   "resistant",
+   "protected",
+   "exempt"
+  ],
+  "ex": "Some people are immune to the disease.",
+  "exTr": "Bazı insanlar hastalığa karşı bağışıktır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "blood cells"
+ },
+ {
+  "w": "improve",
+  "ipa": "/ɪmˈpruːv/",
+  "pos": "fiil",
+  "tr": "iyileştirmek, geliştirmek",
+  "syn": [
+   "enhance",
+   "better",
+   "upgrade"
+  ],
+  "ex": "Sleep improves memory.",
+  "exTr": "Uyku hafızayı güçlendirir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sleeping peacefully"
+ },
+ {
+  "w": "include",
+  "ipa": "/ɪnˈkluːd/",
+  "pos": "fiil",
+  "tr": "içermek, kapsamak",
+  "syn": [
+   "contain",
+   "comprise",
+   "involve"
+  ],
+  "ex": "Symptoms include fever and cough.",
+  "exTr": "Belirtiler arasında ateş ve öksürük vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thermometer fever"
+ },
+ {
+  "w": "income",
+  "ipa": "/ˈɪnkʌm/",
+  "pos": "isim",
+  "tr": "gelir",
+  "syn": [
+   "earnings",
+   "salary",
+   "revenue"
+  ],
+  "ex": "Low income is linked to poor health.",
+  "exTr": "Düşük gelir kötü sağlıkla bağlantılıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "wallet coins"
+ },
+ {
+  "w": "increase",
+  "ipa": "/ɪnˈkriːs/",
+  "pos": "fiil",
+  "tr": "artırmak, artmak",
+  "syn": [
+   "raise",
+   "rise",
+   "grow"
+  ],
+  "ex": "Smoking increases the risk of cancer.",
+  "exTr": "Sigara kanser riskini artırır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "rising chart"
+ },
+ {
+  "w": "individual",
+  "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+  "pos": "isim",
+  "tr": "birey",
+  "syn": [
+   "person",
+   "human being"
+  ],
+  "ex": "Each individual responds differently to stress.",
+  "exTr": "Her birey strese farklı tepki verir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "person silhouette"
+ },
+ {
+  "w": "industry",
+  "ipa": "/ˈɪndəstri/",
+  "pos": "isim",
+  "tr": "sanayi, endüstri",
+  "syn": [
+   "manufacturing",
+   "business",
+   "sector"
+  ],
+  "ex": "The car industry employs millions.",
+  "exTr": "Otomotiv sektörü milyonlarca kişiyi istihdam ediyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "factory industry"
+ },
+ {
+  "w": "infant",
+  "ipa": "/ˈɪnfənt/",
+  "pos": "isim",
+  "tr": "bebek",
+  "syn": [
+   "baby",
+   "newborn"
+  ],
+  "ex": "Infant mortality has fallen sharply.",
+  "exTr": "Bebek ölümleri keskin biçimde azaldı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "newborn baby"
+ },
+ {
+  "w": "inform",
+  "ipa": "/ɪnˈfɔːrm/",
+  "pos": "fiil",
+  "tr": "bilgilendirmek",
+  "syn": [
+   "notify",
+   "tell",
+   "advise"
+  ],
+  "ex": "Patients must be informed about the risks.",
+  "exTr": "Hastalar riskler konusunda bilgilendirilmelidir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "doctor patient talk"
+ },
+ {
+  "w": "initial",
+  "ipa": "/ɪˈnɪʃl/",
+  "pos": "sıfat",
+  "tr": "ilk, başlangıçtaki",
+  "syn": [
+   "first",
+   "early",
+   "preliminary"
+  ],
+  "ex": "Initial results look promising.",
+  "exTr": "İlk sonuçlar umut verici görünüyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sunrise"
+ },
+ {
+  "w": "injury",
+  "ipa": "/ˈɪndʒəri/",
+  "pos": "isim",
+  "tr": "yaralanma",
+  "syn": [
+   "wound",
+   "harm",
+   "damage"
+  ],
+  "ex": "Head injuries are common in cycling.",
+  "exTr": "Bisiklette kafa yaralanmaları yaygındır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "cyclist helmet"
+ },
+ {
+  "w": "insufficient",
+  "ipa": "/ˌɪnsəˈfɪʃnt/",
+  "pos": "sıfat",
+  "tr": "yetersiz",
+  "syn": [
+   "inadequate",
+   "deficient",
+   "lacking"
+  ],
+  "ex": "Insufficient sleep harms concentration.",
+  "exTr": "Yetersiz uyku konsantrasyona zarar verir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tired student"
+ },
+ {
+  "w": "intelligence",
+  "ipa": "/ɪnˈtelɪdʒəns/",
+  "pos": "isim",
+  "tr": "zeka",
+  "syn": [
+   "intellect",
+   "wisdom; information"
+  ],
+  "ex": "Artificial intelligence is changing medicine.",
+  "exTr": "Yapay zeka tıbbı değiştiriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "artificial intelligence"
+ },
+ {
+  "w": "interact",
+  "ipa": "/ˌɪntərˈækt/",
+  "pos": "fiil",
+  "tr": "etkileşimde bulunmak",
+  "syn": [
+   "communicate",
+   "react",
+   "connect"
+  ],
+  "ex": "Some drugs interact with alcohol.",
+  "exTr": "Bazı ilaçlar alkolle etkileşime girer.",
+  "cat": "academic",
+  "f": 2,
+  "img": "pills glass"
+ },
+ {
+  "w": "internal",
+  "ipa": "/ɪnˈtɜːrnl/",
+  "pos": "sıfat",
+  "tr": "iç, dahili",
+  "syn": [
+   "inner",
+   "interior"
+  ],
+  "ex": "The accident caused internal bleeding.",
+  "exTr": "Kaza iç kanamaya neden oldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "x-ray scan"
+ },
+ {
+  "w": "interval",
+  "ipa": "/ˈɪntərvl/",
+  "pos": "isim",
+  "tr": "ara, aralık",
+  "syn": [
+   "gap",
+   "period",
+   "interlude"
+  ],
+  "ex": "Take the tablets at regular intervals.",
+  "exTr": "Tabletleri düzenli aralıklarla alın.",
+  "cat": "academic",
+  "f": 2,
+  "img": "clock pills"
+ },
+ {
+  "w": "invest",
+  "ipa": "/ɪnˈvest/",
+  "pos": "fiil",
+  "tr": "yatırım yapmak",
+  "syn": [
+   "put money into",
+   "fund"
+  ],
+  "ex": "Countries must invest in clean energy.",
+  "exTr": "Ülkeler temiz enerjiye yatırım yapmalı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "wind farm"
+ },
+ {
+  "w": "involve",
+  "ipa": "/ɪnˈvɑːlv/",
+  "pos": "fiil",
+  "tr": "içermek, gerektirmek; dahil etmek",
+  "syn": [
+   "include",
+   "entail; engage"
+  ],
+  "ex": "The treatment involves daily injections.",
+  "exTr": "Tedavi günlük enjeksiyonları içeriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "injection syringe"
+ },
+ {
+  "w": "issue",
+  "ipa": "/ˈɪʃuː/",
+  "pos": "isim",
+  "tr": "sorun, konu",
+  "syn": [
+   "problem",
+   "matter",
+   "topic"
+  ],
+  "ex": "Climate change is a global issue.",
+  "exTr": "İklim değişikliği küresel bir sorundur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "melting glacier"
+ },
+ {
+  "w": "label",
+  "ipa": "/ˈleɪbl/",
+  "pos": "isim",
+  "tr": "etiket",
+  "syn": [
+   "tag",
+   "sticker"
+  ],
+  "ex": "Read the label before taking the medicine.",
+  "exTr": "İlacı almadan önce etiketi okuyun.",
+  "cat": "academic",
+  "f": 2,
+  "img": "medicine label"
+ },
+ {
+  "w": "labour",
+  "ipa": "/ˈleɪbər/",
+  "pos": "isim",
+  "tr": "emek, işgücü",
+  "syn": [
+   "work",
+   "workforce",
+   "effort"
+  ],
+  "ex": "Child labour is still common in some regions.",
+  "exTr": "Çocuk işçiliği bazı bölgelerde hâlâ yaygın.",
+  "cat": "academic",
+  "f": 2,
+  "img": "workers field"
+ },
+ {
+  "w": "lack",
+  "ipa": "/læk/",
+  "pos": "isim",
+  "tr": "eksiklik, yokluk",
+  "syn": [
+   "shortage",
+   "absence",
+   "deficiency"
+  ],
+  "ex": "Lack of sleep affects memory.",
+  "exTr": "Uykusuzluk hafızayı etkiler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "tired eyes"
+ },
+ {
+  "w": "layer",
+  "ipa": "/ˈleɪər/",
+  "pos": "isim",
+  "tr": "katman, tabaka",
+  "syn": [
+   "level",
+   "coating",
+   "stratum"
+  ],
+  "ex": "A layer of ice covers the lake.",
+  "exTr": "Gölü bir buz tabakası kaplıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "frozen lake"
+ },
+ {
+  "w": "limit",
+  "ipa": "/ˈlɪmɪt/",
+  "pos": "fiil",
+  "tr": "sınırlamak",
+  "syn": [
+   "restrict",
+   "restrain",
+   "cap"
+  ],
+  "ex": "Doctors advise people to limit salt intake.",
+  "exTr": "Doktorlar tuz tüketimini sınırlamayı öneriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "salt shaker"
+ },
+ {
+  "w": "link",
+  "ipa": "/lɪŋk/",
+  "pos": "isim",
+  "tr": "bağlantı",
+  "syn": [
+   "connection",
+   "relationship",
+   "tie"
+  ],
+  "ex": "There is a clear link between diet and health.",
+  "exTr": "Beslenme ile sağlık arasında açık bir bağlantı var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "chain link"
+ },
+ {
+  "w": "locate",
+  "ipa": "/ˈloʊkeɪt/",
+  "pos": "fiil",
+  "tr": "yerini bulmak; konumlandırmak",
+  "syn": [
+   "find",
+   "pinpoint; place"
+  ],
+  "ex": "Bats locate insects using sound.",
+  "exTr": "Yarasalar sesi kullanarak böceklerin yerini bulur.",
+  "cat": "academic",
+  "f": 2,
+  "img": "bat night"
+ },
+ {
+  "w": "major",
+  "ipa": "/ˈmeɪdʒər/",
+  "pos": "sıfat",
+  "tr": "büyük, önemli, başlıca",
+  "syn": [
+   "main",
+   "key",
+   "significant"
+  ],
+  "ex": "Air pollution is a major cause of disease.",
+  "exTr": "Hava kirliliği başlıca hastalık nedenlerinden biridir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "smog city"
+ },
+ {
+  "w": "majority",
+  "ipa": "/məˈdʒɔːrəti/",
+  "pos": "isim",
+  "tr": "çoğunluk",
+  "syn": [
+   "most",
+   "bulk",
+   "greater part"
+  ],
+  "ex": "The majority of students passed the exam.",
+  "exTr": "Öğrencilerin çoğunluğu sınavı geçti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "students graduation"
+ },
+ {
+  "w": "measure",
+  "ipa": "/ˈmeʒər/",
+  "pos": "fiil",
+  "tr": "ölçmek",
+  "syn": [
+   "gauge",
+   "assess",
+   "quantify"
+  ],
+  "ex": "Scientists measure earthquakes on a scale.",
+  "exTr": "Bilim insanları depremleri bir ölçekle ölçer.",
+  "cat": "academic",
+  "f": 3,
+  "img": "seismograph"
+ },
+ {
+  "w": "method",
+  "ipa": "/ˈmeθəd/",
+  "pos": "isim",
+  "tr": "yöntem",
+  "syn": [
+   "technique",
+   "approach",
+   "procedure"
+  ],
+  "ex": "This method is cheaper and faster.",
+  "exTr": "Bu yöntem daha ucuz ve hızlı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "lab procedure"
+ },
+ {
+  "w": "minority",
+  "ipa": "/maɪˈnɔːrəti/",
+  "pos": "isim",
+  "tr": "azınlık",
+  "syn": [
+   "small group"
+  ],
+  "ex": "Only a minority of patients had side effects.",
+  "exTr": "Hastaların yalnızca küçük bir kısmında yan etki görüldü.",
+  "cat": "academic",
+  "f": 2,
+  "img": "one different"
+ },
+ {
+  "w": "modest",
+  "ipa": "/ˈmɑːdɪst/",
+  "pos": "sıfat",
+  "tr": "mütevazı; ılımlı, küçük",
+  "syn": [
+   "humble; moderate",
+   "small"
+  ],
+  "ex": "The drug had only a modest effect.",
+  "exTr": "İlacın yalnızca sınırlı bir etkisi oldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "small plant"
+ },
+ {
+  "w": "motivate",
+  "ipa": "/ˈmoʊtɪveɪt/",
+  "pos": "fiil",
+  "tr": "güdülemek, motive etmek",
+  "syn": [
+   "inspire",
+   "encourage",
+   "drive"
+  ],
+  "ex": "Rewards motivate children to learn.",
+  "exTr": "Ödüller çocukları öğrenmeye güdüler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "child trophy"
+ },
+ {
+  "w": "negative",
+  "ipa": "/ˈneɡətɪv/",
+  "pos": "sıfat",
+  "tr": "olumsuz",
+  "syn": [
+   "harmful",
+   "adverse",
+   "pessimistic"
+  ],
+  "ex": "Social media can have negative effects.",
+  "exTr": "Sosyal medyanın olumsuz etkileri olabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "phone social media"
+ },
+ {
+  "w": "network",
+  "ipa": "/ˈnetwɜːrk/",
+  "pos": "isim",
+  "tr": "ağ",
+  "syn": [
+   "system",
+   "web",
+   "grid"
+  ],
+  "ex": "The brain is a network of billions of cells.",
+  "exTr": "Beyin milyarlarca hücreden oluşan bir ağdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "network connections"
+ },
+ {
+  "w": "nonetheless",
+  "ipa": "/ˌnʌnðəˈles/",
+  "pos": "zarf",
+  "tr": "yine de, buna rağmen",
+  "syn": [
+   "nevertheless",
+   "however",
+   "still"
+  ],
+  "ex": "The task was hard; nonetheless, they finished it.",
+  "exTr": "Görev zordu; yine de bitirdiler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "finish line"
+ },
+ {
+  "w": "normally",
+  "ipa": "/ˈnɔːrməli/",
+  "pos": "zarf",
+  "tr": "normalde, genellikle",
+  "syn": [
+   "usually",
+   "generally",
+   "ordinarily"
+  ],
+  "ex": "Body temperature is normally around 37°C.",
+  "exTr": "Vücut sıcaklığı normalde 37°C civarındadır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "thermometer"
+ },
+ {
+  "w": "observe",
+  "ipa": "/əbˈzɜːrv/",
+  "pos": "fiil",
+  "tr": "gözlemlemek; uymak",
+  "syn": [
+   "watch",
+   "notice; comply with"
+  ],
+  "ex": "Astronomers observed a new comet.",
+  "exTr": "Gökbilimciler yeni bir kuyruklu yıldız gözlemledi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "observatory night"
+ },
+ {
+  "w": "obvious",
+  "ipa": "/ˈɑːbviəs/",
+  "pos": "sıfat",
+  "tr": "açık, belli",
+  "syn": [
+   "clear",
+   "evident",
+   "apparent"
+  ],
+  "ex": "The answer seems obvious now.",
+  "exTr": "Cevap artık açık görünüyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "light bulb idea"
+ },
+ {
+  "w": "occasionally",
+  "ipa": "/əˈkeɪʒnəli/",
+  "pos": "zarf",
+  "tr": "ara sıra",
+  "syn": [
+   "sometimes",
+   "now and then"
+  ],
+  "ex": "The volcano occasionally releases gas.",
+  "exTr": "Yanardağ ara sıra gaz salıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "volcano smoke"
+ },
+ {
+  "w": "operate",
+  "ipa": "/ˈɑːpəreɪt/",
+  "pos": "fiil",
+  "tr": "çalışmak, işletmek; ameliyat etmek",
+  "syn": [
+   "run",
+   "work; perform surgery"
+  ],
+  "ex": "The machine operates on solar power.",
+  "exTr": "Makine güneş enerjisiyle çalışıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "solar machine"
+ },
+ {
+  "w": "opportunity",
+  "ipa": "/ˌɑːpərˈtuːnəti/",
+  "pos": "isim",
+  "tr": "fırsat",
+  "syn": [
+   "chance",
+   "opening",
+   "possibility"
+  ],
+  "ex": "Education gives children new opportunities.",
+  "exTr": "Eğitim çocuklara yeni fırsatlar sunar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "open door"
+ },
+ {
+  "w": "option",
+  "ipa": "/ˈɑːpʃn/",
+  "pos": "isim",
+  "tr": "seçenek",
+  "syn": [
+   "choice",
+   "alternative",
+   "possibility"
+  ],
+  "ex": "Surgery is the only option left.",
+  "exTr": "Ameliyat kalan tek seçenek.",
+  "cat": "academic",
+  "f": 2,
+  "img": "crossroads"
+ },
+ {
+  "w": "origin",
+  "ipa": "/ˈɔːrɪdʒɪn/",
+  "pos": "isim",
+  "tr": "köken, kaynak",
+  "syn": [
+   "source",
+   "root",
+   "beginning"
+  ],
+  "ex": "The origin of the virus is still unclear.",
+  "exTr": "Virüsün kökeni hâlâ belirsiz.",
+  "cat": "academic",
+  "f": 3,
+  "img": "river source"
+ },
+ {
+  "w": "output",
+  "ipa": "/ˈaʊtpʊt/",
+  "pos": "isim",
+  "tr": "üretim, çıktı",
+  "syn": [
+   "production",
+   "yield"
+  ],
+  "ex": "Factory output fell by 5%.",
+  "exTr": "Fabrika üretimi %5 düştü.",
+  "cat": "academic",
+  "f": 2,
+  "img": "factory production line"
+ },
+ {
+  "w": "overall",
+  "ipa": "/ˌoʊvərˈɔːl/",
+  "pos": "sıfat",
+  "tr": "genel, toplam",
+  "syn": [
+   "general",
+   "total",
+   "comprehensive"
+  ],
+  "ex": "Overall health has improved in Turkey.",
+  "exTr": "Türkiye'de genel sağlık durumu iyileşti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "healthy people"
+ },
+ {
+  "w": "particular",
+  "ipa": "/pərˈtɪkjələr/",
+  "pos": "sıfat",
+  "tr": "belirli, özel",
+  "syn": [
+   "specific",
+   "certain",
+   "special"
+  ],
+  "ex": "This particular species lives only in Turkey.",
+  "exTr": "Bu belirli tür yalnızca Türkiye'de yaşar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "rare flower"
+ },
+ {
+  "w": "period",
+  "ipa": "/ˈpɪriəd/",
+  "pos": "isim",
+  "tr": "dönem, süre",
+  "syn": [
+   "time",
+   "era",
+   "stage"
+  ],
+  "ex": "The study covered a period of ten years.",
+  "exTr": "Çalışma on yıllık bir dönemi kapsıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "calendar pages"
+ },
+ {
+  "w": "permanent",
+  "ipa": "/ˈpɜːrmənənt/",
+  "pos": "sıfat",
+  "tr": "kalıcı, daimi",
+  "syn": [
+   "lasting",
+   "enduring",
+   "perpetual"
+  ],
+  "ex": "The injury caused permanent damage.",
+  "exTr": "Yaralanma kalıcı hasara yol açtı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stone monument"
+ },
+ {
+  "w": "permit",
+  "ipa": "/pərˈmɪt/",
+  "pos": "fiil",
+  "tr": "izin vermek",
+  "syn": [
+   "allow",
+   "enable",
+   "authorize"
+  ],
+  "ex": "Smoking is not permitted on the train.",
+  "exTr": "Trende sigara içmeye izin verilmez.",
+  "cat": "academic",
+  "f": 2,
+  "img": "no smoking train"
+ },
+ {
+  "w": "physical",
+  "ipa": "/ˈfɪzɪkl/",
+  "pos": "sıfat",
+  "tr": "fiziksel, bedensel",
+  "syn": [
+   "bodily",
+   "material"
+  ],
+  "ex": "Physical activity reduces stress.",
+  "exTr": "Fiziksel aktivite stresi azaltır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "yoga park"
+ },
+ {
+  "w": "policy",
+  "ipa": "/ˈpɑːləsi/",
+  "pos": "isim",
+  "tr": "politika",
+  "syn": [
+   "strategy",
+   "plan",
+   "rule"
+  ],
+  "ex": "The new policy aims to cut emissions.",
+  "exTr": "Yeni politika emisyonları azaltmayı amaçlıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "government building"
+ },
+ {
+  "w": "positive",
+  "ipa": "/ˈpɑːzətɪv/",
+  "pos": "sıfat",
+  "tr": "olumlu, pozitif",
+  "syn": [
+   "favourable",
+   "beneficial",
+   "good"
+  ],
+  "ex": "Music has a positive effect on mood.",
+  "exTr": "Müziğin ruh hali üzerinde olumlu bir etkisi var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "headphones smiling"
+ },
+ {
+  "w": "possess",
+  "ipa": "/pəˈzes/",
+  "pos": "fiil",
+  "tr": "sahip olmak",
+  "syn": [
+   "own",
+   "have",
+   "hold"
+  ],
+  "ex": "Few animals possess the ability to use tools.",
+  "exTr": "Çok az hayvan alet kullanma becerisine sahiptir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "chimpanzee tool"
+ },
+ {
+  "w": "practical",
+  "ipa": "/ˈpræktɪkl/",
+  "pos": "sıfat",
+  "tr": "pratik, uygulamalı",
+  "syn": [
+   "useful",
+   "realistic",
+   "applied"
+  ],
+  "ex": "We need practical solutions to the problem.",
+  "exTr": "Soruna pratik çözümlere ihtiyacımız var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tools workbench"
+ },
+ {
+  "w": "presence",
+  "ipa": "/ˈprezns/",
+  "pos": "isim",
+  "tr": "varlık, bulunma",
+  "syn": [
+   "existence",
+   "attendance"
+  ],
+  "ex": "Tests showed the presence of bacteria.",
+  "exTr": "Testler bakterilerin varlığını gösterdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "bacteria microscope"
+ },
+ {
+  "w": "previous",
+  "ipa": "/ˈpriːviəs/",
+  "pos": "sıfat",
+  "tr": "önceki",
+  "syn": [
+   "former",
+   "earlier",
+   "prior"
+  ],
+  "ex": "Previous studies found similar results.",
+  "exTr": "Önceki çalışmalar benzer sonuçlar buldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "old research papers"
+ },
+ {
+  "w": "primary",
+  "ipa": "/ˈpraɪmeri/",
+  "pos": "sıfat",
+  "tr": "birincil, temel",
+  "syn": [
+   "main",
+   "chief",
+   "principal"
+  ],
+  "ex": "The primary cause of the fire is unknown.",
+  "exTr": "Yangının asıl nedeni bilinmiyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "forest fire"
+ },
+ {
+  "w": "procedure",
+  "ipa": "/prəˈsiːdʒər/",
+  "pos": "isim",
+  "tr": "işlem, prosedür",
+  "syn": [
+   "process",
+   "method",
+   "operation"
+  ],
+  "ex": "The procedure takes about an hour.",
+  "exTr": "İşlem yaklaşık bir saat sürüyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "surgery room"
+ },
+ {
+  "w": "process",
+  "ipa": "/ˈprɑːses/",
+  "pos": "isim",
+  "tr": "süreç",
+  "syn": [
+   "procedure",
+   "operation",
+   "course"
+  ],
+  "ex": "Learning a language is a slow process.",
+  "exTr": "Dil öğrenmek yavaş bir süreçtir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "learning books"
+ },
+ {
+  "w": "produce",
+  "ipa": "/prəˈduːs/",
+  "pos": "fiil",
+  "tr": "üretmek",
+  "syn": [
+   "make",
+   "create",
+   "generate"
+  ],
+  "ex": "Bees produce honey.",
+  "exTr": "Arılar bal üretir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "honey bees"
+ },
+ {
+  "w": "progress",
+  "ipa": "/ˈprɑːɡres/",
+  "pos": "isim",
+  "tr": "ilerleme",
+  "syn": [
+   "advance",
+   "development",
+   "improvement"
+  ],
+  "ex": "Medicine has made great progress.",
+  "exTr": "Tıp büyük ilerleme kaydetti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "modern hospital"
+ },
+ {
+  "w": "project",
+  "ipa": "/prəˈdʒekt/",
+  "pos": "fiil",
+  "tr": "tahmin etmek, öngörmek",
+  "syn": [
+   "forecast",
+   "predict",
+   "estimate"
+  ],
+  "ex": "The population is projected to reach 10 billion.",
+  "exTr": "Nüfusun 10 milyara ulaşacağı tahmin ediliyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "world population"
+ },
+ {
+  "w": "property",
+  "ipa": "/ˈprɑːpərti/",
+  "pos": "isim",
+  "tr": "özellik; mülk",
+  "syn": [
+   "characteristic",
+   "quality; possession"
+  ],
+  "ex": "Some plants have healing properties.",
+  "exTr": "Bazı bitkilerin iyileştirici özellikleri vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "herbs healing"
+ },
+ {
+  "w": "propose",
+  "ipa": "/prəˈpoʊz/",
+  "pos": "fiil",
+  "tr": "önermek",
+  "syn": [
+   "suggest",
+   "put forward",
+   "recommend"
+  ],
+  "ex": "Scientists proposed a new theory.",
+  "exTr": "Bilim insanları yeni bir teori önerdi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "scientist board"
+ },
+ {
+  "w": "protect",
+  "ipa": "/prəˈtekt/",
+  "pos": "fiil",
+  "tr": "korumak",
+  "syn": [
+   "defend",
+   "guard",
+   "shield"
+  ],
+  "ex": "Sunscreen protects the skin from UV rays.",
+  "exTr": "Güneş kremi cildi morötesi ışınlardan korur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sunscreen beach"
+ },
+ {
+  "w": "prove",
+  "ipa": "/pruːv/",
+  "pos": "fiil",
+  "tr": "kanıtlamak; ... olduğu ortaya çıkmak",
+  "syn": [
+   "demonstrate",
+   "show; turn out"
+  ],
+  "ex": "The treatment proved effective.",
+  "exTr": "Tedavinin etkili olduğu kanıtlandı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "lab results"
+ },
+ {
+  "w": "provide",
+  "ipa": "/prəˈvaɪd/",
+  "pos": "fiil",
+  "tr": "sağlamak",
+  "syn": [
+   "supply",
+   "offer",
+   "give"
+  ],
+  "ex": "Forests provide oxygen and food.",
+  "exTr": "Ormanlar oksijen ve besin sağlar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "forest sunlight"
+ },
+ {
+  "w": "publish",
+  "ipa": "/ˈpʌblɪʃ/",
+  "pos": "fiil",
+  "tr": "yayımlamak",
+  "syn": [
+   "issue",
+   "release",
+   "print"
+  ],
+  "ex": "The results were published in a top journal.",
+  "exTr": "Sonuçlar önde gelen bir dergide yayımlandı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "scientific journal"
+ },
+ {
+  "w": "purpose",
+  "ipa": "/ˈpɜːrpəs/",
+  "pos": "isim",
+  "tr": "amaç",
+  "syn": [
+   "aim",
+   "goal",
+   "intention"
+  ],
+  "ex": "The purpose of the study was to test the drug.",
+  "exTr": "Çalışmanın amacı ilacı test etmekti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "target"
+ },
+ {
+  "w": "quantity",
+  "ipa": "/ˈkwɑːntəti/",
+  "pos": "isim",
+  "tr": "miktar",
+  "syn": [
+   "amount",
+   "volume",
+   "number"
+  ],
+  "ex": "Drink a large quantity of water daily.",
+  "exTr": "Günlük bol miktarda su için.",
+  "cat": "academic",
+  "f": 2,
+  "img": "water glass"
+ },
+ {
+  "w": "range",
+  "ipa": "/reɪndʒ/",
+  "pos": "isim",
+  "tr": "aralık, yelpaze, çeşit",
+  "syn": [
+   "variety",
+   "scope",
+   "spectrum"
+  ],
+  "ex": "The shop sells a wide range of products.",
+  "exTr": "Mağaza geniş bir ürün yelpazesi satıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "colorful products"
+ },
+ {
+  "w": "rate",
+  "ipa": "/reɪt/",
+  "pos": "isim",
+  "tr": "oran, hız",
+  "syn": [
+   "ratio",
+   "speed",
+   "level"
+  ],
+  "ex": "The unemployment rate rose to 10%.",
+  "exTr": "İşsizlik oranı %10'a yükseldi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "chart rising"
+ },
+ {
+  "w": "react",
+  "ipa": "/riˈækt/",
+  "pos": "fiil",
+  "tr": "tepki vermek",
+  "syn": [
+   "respond",
+   "answer"
+  ],
+  "ex": "Sodium reacts violently with water.",
+  "exTr": "Sodyum suyla şiddetli tepkimeye girer.",
+  "cat": "academic",
+  "f": 2,
+  "img": "chemical reaction"
+ },
+ {
+  "w": "recent",
+  "ipa": "/ˈriːsnt/",
+  "pos": "sıfat",
+  "tr": "son, yakın zamandaki",
+  "syn": [
+   "new",
+   "latest",
+   "current"
+  ],
+  "ex": "Recent research shows that coffee is healthy.",
+  "exTr": "Son araştırmalar kahvenin sağlıklı olduğunu gösteriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "coffee cup"
+ },
+ {
+  "w": "recognize",
+  "ipa": "/ˈrekəɡnaɪz/",
+  "pos": "fiil",
+  "tr": "tanımak; kabul etmek",
+  "syn": [
+   "identify",
+   "know; acknowledge"
+  ],
+  "ex": "Babies recognize their mother's voice.",
+  "exTr": "Bebekler annelerinin sesini tanır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "mother baby"
+ },
+ {
+  "w": "recommend",
+  "ipa": "/ˌrekəˈmend/",
+  "pos": "fiil",
+  "tr": "tavsiye etmek",
+  "syn": [
+   "suggest",
+   "advise",
+   "propose"
+  ],
+  "ex": "Doctors recommend eight hours of sleep.",
+  "exTr": "Doktorlar sekiz saat uyku tavsiye ediyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bed sleep"
+ },
+ {
+  "w": "reduce",
+  "ipa": "/rɪˈduːs/",
+  "pos": "fiil",
+  "tr": "azaltmak",
+  "syn": [
+   "decrease",
+   "cut",
+   "lower"
+  ],
+  "ex": "Trees reduce air pollution.",
+  "exTr": "Ağaçlar hava kirliliğini azaltır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "trees city"
+ },
+ {
+  "w": "refer to",
+  "ipa": "/rɪˈfɜːr tuː/",
+  "pos": "fiil",
+  "tr": "atıfta bulunmak, kastetmek",
+  "syn": [
+   "mention",
+   "cite",
+   "denote"
+  ],
+  "ex": "The term refers to a group of diseases.",
+  "exTr": "Terim bir grup hastalığı ifade ediyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dictionary"
+ },
+ {
+  "w": "region",
+  "ipa": "/ˈriːdʒən/",
+  "pos": "isim",
+  "tr": "bölge",
+  "syn": [
+   "area",
+   "zone",
+   "territory"
+  ],
+  "ex": "The region is famous for its hazelnuts.",
+  "exTr": "Bölge fındığıyla ünlüdür.",
+  "cat": "academic",
+  "f": 3,
+  "img": "hazelnut tree"
+ },
+ {
+  "w": "regulate",
+  "ipa": "/ˈreɡjuleɪt/",
+  "pos": "fiil",
+  "tr": "düzenlemek, denetlemek",
+  "syn": [
+   "control",
+   "adjust",
+   "govern"
+  ],
+  "ex": "Hormones regulate body temperature.",
+  "exTr": "Hormonlar vücut sıcaklığını düzenler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thermostat"
+ },
+ {
+  "w": "release",
+  "ipa": "/rɪˈliːs/",
+  "pos": "fiil",
+  "tr": "salmak, serbest bırakmak; yayımlamak",
+  "syn": [
+   "emit",
+   "free; publish"
+  ],
+  "ex": "Factories release toxic gases into the air.",
+  "exTr": "Fabrikalar havaya zehirli gazlar salıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "factory chimney"
+ },
+ {
+  "w": "remain",
+  "ipa": "/rɪˈmeɪn/",
+  "pos": "fiil",
+  "tr": "kalmak, olarak kalmak",
+  "syn": [
+   "stay",
+   "continue",
+   "persist"
+  ],
+  "ex": "The cause of the disease remains unknown.",
+  "exTr": "Hastalığın nedeni bilinmiyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "mystery fog"
+ },
+ {
+  "w": "remove",
+  "ipa": "/rɪˈmuːv/",
+  "pos": "fiil",
+  "tr": "çıkarmak, kaldırmak",
+  "syn": [
+   "eliminate",
+   "take away",
+   "extract"
+  ],
+  "ex": "Filters remove bacteria from water.",
+  "exTr": "Filtreler sudaki bakterileri giderir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "water filter"
+ },
+ {
+  "w": "research",
+  "ipa": "/rɪˈsɜːrtʃ/",
+  "pos": "isim",
+  "tr": "araştırma",
+  "syn": [
+   "study",
+   "investigation",
+   "inquiry"
+  ],
+  "ex": "Research shows that reading reduces stress.",
+  "exTr": "Araştırmalar okumanın stresi azalttığını gösteriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "reading relax"
+ },
+ {
+  "w": "respond",
+  "ipa": "/rɪˈspɑːnd/",
+  "pos": "fiil",
+  "tr": "yanıt vermek, tepki göstermek",
+  "syn": [
+   "react",
+   "reply",
+   "answer"
+  ],
+  "ex": "Most patients respond well to the treatment.",
+  "exTr": "Çoğu hasta tedaviye iyi yanıt veriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "patient recovery"
+ },
+ {
+  "w": "responsible",
+  "ipa": "/rɪˈspɑːnsəbl/",
+  "pos": "sıfat",
+  "tr": "sorumlu",
+  "syn": [
+   "accountable",
+   "liable",
+   "in charge"
+  ],
+  "ex": "Humans are responsible for climate change.",
+  "exTr": "İklim değişikliğinden insanlar sorumlu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "earth hands"
+ },
+ {
+  "w": "restrict",
+  "ipa": "/rɪˈstrɪkt/",
+  "pos": "fiil",
+  "tr": "kısıtlamak",
+  "syn": [
+   "limit",
+   "constrain",
+   "confine"
+  ],
+  "ex": "The law restricts the sale of alcohol.",
+  "exTr": "Yasa alkol satışını kısıtlıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "restricted sign"
+ },
+ {
+  "w": "rural",
+  "ipa": "/ˈrʊrəl/",
+  "pos": "sıfat",
+  "tr": "kırsal",
+  "syn": [
+   "country",
+   "rustic",
+   "agricultural"
+  ],
+  "ex": "Many rural areas lack doctors.",
+  "exTr": "Birçok kırsal bölgede doktor eksikliği var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "village countryside"
+ },
+ {
+  "w": "sample",
+  "ipa": "/ˈsæmpl/",
+  "pos": "isim",
+  "tr": "örnek, numune",
+  "syn": [
+   "specimen",
+   "example"
+  ],
+  "ex": "Blood samples were taken from each patient.",
+  "exTr": "Her hastadan kan örneği alındı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "blood sample tube"
+ },
+ {
+  "w": "secure",
+  "ipa": "/sɪˈkjʊr/",
+  "pos": "sıfat",
+  "tr": "güvenli, sağlam",
+  "syn": [
+   "safe",
+   "protected",
+   "stable"
+  ],
+  "ex": "Keep your passwords in a secure place.",
+  "exTr": "Şifrelerinizi güvenli bir yerde saklayın.",
+  "cat": "academic",
+  "f": 2,
+  "img": "padlock"
+ },
+ {
+  "w": "select",
+  "ipa": "/sɪˈlekt/",
+  "pos": "fiil",
+  "tr": "seçmek",
+  "syn": [
+   "choose",
+   "pick",
+   "opt for"
+  ],
+  "ex": "Participants were selected at random.",
+  "exTr": "Katılımcılar rastgele seçildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "choosing apples"
+ },
+ {
+  "w": "sequence",
+  "ipa": "/ˈsiːkwəns/",
+  "pos": "isim",
+  "tr": "dizi, sıra",
+  "syn": [
+   "order",
+   "series",
+   "succession"
+  ],
+  "ex": "Scientists mapped the DNA sequence of the virus.",
+  "exTr": "Bilim insanları virüsün DNA dizisini çıkardı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "dna sequence"
+ },
+ {
+  "w": "shift",
+  "ipa": "/ʃɪft/",
+  "pos": "isim",
+  "tr": "değişim, kayma; vardiya",
+  "syn": [
+   "change",
+   "move; turn"
+  ],
+  "ex": "There has been a shift towards online learning.",
+  "exTr": "Çevrimiçi eğitime doğru bir kayma oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "online class laptop"
+ },
+ {
+  "w": "site",
+  "ipa": "/saɪt/",
+  "pos": "isim",
+  "tr": "alan, yer",
+  "syn": [
+   "location",
+   "place",
+   "area"
+  ],
+  "ex": "The site was chosen for a new hospital.",
+  "exTr": "Bu alan yeni bir hastane için seçildi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "construction site"
+ },
+ {
+  "w": "source",
+  "ipa": "/sɔːrs/",
+  "pos": "isim",
+  "tr": "kaynak",
+  "syn": [
+   "origin",
+   "supply",
+   "root"
+  ],
+  "ex": "Fish is a good source of protein.",
+  "exTr": "Balık iyi bir protein kaynağıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "fresh fish"
+ },
+ {
+  "w": "status",
+  "ipa": "/ˈsteɪtəs/",
+  "pos": "isim",
+  "tr": "statü, durum",
+  "syn": [
+   "position",
+   "rank",
+   "state"
+  ],
+  "ex": "Education affects social status.",
+  "exTr": "Eğitim sosyal statüyü etkiler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "graduates"
+ },
+ {
+  "w": "structure",
+  "ipa": "/ˈstrʌktʃər/",
+  "pos": "isim",
+  "tr": "yapı",
+  "syn": [
+   "construction",
+   "framework",
+   "form"
+  ],
+  "ex": "The structure of DNA was discovered in 1953.",
+  "exTr": "DNA'nın yapısı 1953'te keşfedildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dna model"
+ },
+ {
+  "w": "sufficiently",
+  "ipa": "/səˈfɪʃntli/",
+  "pos": "zarf",
+  "tr": "yeterince",
+  "syn": [
+   "adequately",
+   "enough"
+  ],
+  "ex": "The patient has recovered sufficiently to go home.",
+  "exTr": "Hasta eve gidecek kadar iyileşti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hospital discharge"
+ },
+ {
+  "w": "suitable",
+  "ipa": "/ˈsuːtəbl/",
+  "pos": "sıfat",
+  "tr": "uygun",
+  "syn": [
+   "appropriate",
+   "fitting",
+   "proper"
+  ],
+  "ex": "This soil is suitable for growing grapes.",
+  "exTr": "Bu toprak üzüm yetiştirmeye uygun.",
+  "cat": "academic",
+  "f": 3,
+  "img": "vineyard"
+ },
+ {
+  "w": "survey",
+  "ipa": "/ˈsɜːrveɪ/",
+  "pos": "isim",
+  "tr": "anket, araştırma",
+  "syn": [
+   "poll",
+   "study",
+   "questionnaire"
+  ],
+  "ex": "A recent survey found that most people sleep too little.",
+  "exTr": "Yakın tarihli bir anket çoğu insanın çok az uyuduğunu ortaya koydu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "survey clipboard"
+ },
+ {
+  "w": "symbol",
+  "ipa": "/ˈsɪmbl/",
+  "pos": "isim",
+  "tr": "sembol, simge",
+  "syn": [
+   "sign",
+   "emblem",
+   "icon"
+  ],
+  "ex": "The olive branch is a symbol of peace.",
+  "exTr": "Zeytin dalı barışın sembolüdür.",
+  "cat": "academic",
+  "f": 2,
+  "img": "olive branch"
+ },
+ {
+  "w": "technique",
+  "ipa": "/tekˈniːk/",
+  "pos": "isim",
+  "tr": "teknik, yöntem",
+  "syn": [
+   "method",
+   "approach",
+   "procedure"
+  ],
+  "ex": "New techniques make surgery safer.",
+  "exTr": "Yeni teknikler ameliyatı daha güvenli kılıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "surgery tools"
+ },
+ {
+  "w": "theme",
+  "ipa": "/θiːm/",
+  "pos": "isim",
+  "tr": "tema, konu",
+  "syn": [
+   "topic",
+   "subject",
+   "idea"
+  ],
+  "ex": "Love is a common theme in poetry.",
+  "exTr": "Aşk şiirde yaygın bir temadır.",
+  "cat": "academic",
+  "f": 1,
+  "img": "poetry book"
+ },
+ {
+  "w": "threat",
+  "ipa": "/θret/",
+  "pos": "isim",
+  "tr": "tehdit",
+  "syn": [
+   "danger",
+   "risk",
+   "menace"
+  ],
+  "ex": "Rising seas are a threat to coastal cities.",
+  "exTr": "Yükselen denizler kıyı şehirleri için bir tehdittir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "coastal flood"
+ },
+ {
+  "w": "tolerate",
+  "ipa": "/ˈtɑːləreɪt/",
+  "pos": "fiil",
+  "tr": "hoş görmek, dayanmak",
+  "syn": [
+   "endure",
+   "bear",
+   "accept"
+  ],
+  "ex": "Cacti tolerate extreme heat.",
+  "exTr": "Kaktüsler aşırı sıcağa dayanır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "cactus desert"
+ },
+ {
+  "w": "tradition",
+  "ipa": "/trəˈdɪʃn/",
+  "pos": "isim",
+  "tr": "gelenek",
+  "syn": [
+   "custom",
+   "practice",
+   "convention"
+  ],
+  "ex": "Tea drinking is a strong tradition in Turkey.",
+  "exTr": "Çay içmek Türkiye'de güçlü bir gelenektir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "turkish tea"
+ },
+ {
+  "w": "transfer",
+  "ipa": "/trænsˈfɜːr/",
+  "pos": "fiil",
+  "tr": "aktarmak, transfer etmek",
+  "syn": [
+   "move",
+   "transmit",
+   "convey"
+  ],
+  "ex": "Mosquitoes transfer the virus to humans.",
+  "exTr": "Sivrisinekler virüsü insanlara aktarır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "mosquito"
+ },
+ {
+  "w": "transport",
+  "ipa": "/ˈtrænspɔːrt/",
+  "pos": "isim",
+  "tr": "ulaşım, taşıma",
+  "syn": [
+   "transportation",
+   "transit"
+  ],
+  "ex": "Public transport reduces traffic.",
+  "exTr": "Toplu taşıma trafiği azaltır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tram city"
+ },
+ {
+  "w": "treat",
+  "ipa": "/triːt/",
+  "pos": "fiil",
+  "tr": "tedavi etmek; davranmak",
+  "syn": [
+   "cure",
+   "heal; handle"
+  ],
+  "ex": "The infection was treated with antibiotics.",
+  "exTr": "Enfeksiyon antibiyotiklerle tedavi edildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "medicine pills"
+ },
+ {
+  "w": "typical",
+  "ipa": "/ˈtɪpɪkl/",
+  "pos": "sıfat",
+  "tr": "tipik",
+  "syn": [
+   "usual",
+   "normal",
+   "characteristic"
+  ],
+  "ex": "Fever is a typical symptom of flu.",
+  "exTr": "Ateş gribin tipik bir belirtisidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "flu sick"
+ },
+ {
+  "w": "unique",
+  "ipa": "/juˈniːk/",
+  "pos": "sıfat",
+  "tr": "eşsiz, benzersiz",
+  "syn": [
+   "distinctive",
+   "special",
+   "unparalleled"
+  ],
+  "ex": "Every fingerprint is unique.",
+  "exTr": "Her parmak izi benzersizdir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "fingerprint"
+ },
+ {
+  "w": "urban",
+  "ipa": "/ˈɜːrbən/",
+  "pos": "sıfat",
+  "tr": "kentsel",
+  "syn": [
+   "city",
+   "metropolitan"
+  ],
+  "ex": "Urban areas are growing rapidly.",
+  "exTr": "Kentsel alanlar hızla büyüyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "city skyline"
+ },
+ {
+  "w": "urgent",
+  "ipa": "/ˈɜːrdʒənt/",
+  "pos": "sıfat",
+  "tr": "acil",
+  "syn": [
+   "pressing",
+   "critical",
+   "immediate"
+  ],
+  "ex": "The patient needs urgent treatment.",
+  "exTr": "Hastanın acil tedaviye ihtiyacı var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "emergency room"
+ },
+ {
+  "w": "version",
+  "ipa": "/ˈvɜːrʒn/",
+  "pos": "isim",
+  "tr": "sürüm, versiyon",
+  "syn": [
+   "form",
+   "variant",
+   "edition"
+  ],
+  "ex": "A new version of the vaccine is being tested.",
+  "exTr": "Aşının yeni bir sürümü test ediliyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "vaccine lab"
+ },
+ {
+  "w": "volunteer",
+  "ipa": "/ˌvɑːlənˈtɪr/",
+  "pos": "isim",
+  "tr": "gönüllü",
+  "syn": [],
+  "ex": "Volunteers helped clean the beach.",
+  "exTr": "Gönüllüler plajı temizlemeye yardım etti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "beach cleanup"
+ },
+ {
+  "w": "welfare",
+  "ipa": "/ˈwelfer/",
+  "pos": "isim",
+  "tr": "refah, sosyal yardım",
+  "syn": [
+   "well-being",
+   "health",
+   "aid"
+  ],
+  "ex": "Animal welfare laws are getting stricter.",
+  "exTr": "Hayvan refahı yasaları sıkılaşıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "farm animals"
+ },
+ {
+  "w": "wealth",
+  "ipa": "/welθ/",
+  "pos": "isim",
+  "tr": "servet, zenginlik",
+  "syn": [
+   "riches",
+   "fortune",
+   "prosperity"
+  ],
+  "ex": "Wealth does not guarantee happiness.",
+  "exTr": "Zenginlik mutluluğu garanti etmez.",
+  "cat": "academic",
+  "f": 2,
+  "img": "gold coins"
+ },
+ {
+  "w": "worldwide",
+  "ipa": "/ˌwɜːrldˈwaɪd/",
+  "pos": "sıfat/zarf",
+  "tr": "dünya çapında",
+  "syn": [
+   "global",
+   "international"
+  ],
+  "ex": "The disease affects millions worldwide.",
+  "exTr": "Hastalık dünya çapında milyonları etkiliyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "world map lights"
+ },
+ {
   "w": "account for",
   "ipa": "/əˈkaʊnt fɔːr/",
   "pos": "fiil",
