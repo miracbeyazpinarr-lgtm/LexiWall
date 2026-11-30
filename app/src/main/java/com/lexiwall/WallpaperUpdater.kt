@@ -19,29 +19,45 @@ object WallpaperUpdater {
 
     private const val HISTORY_MAX = 200
 
-    /** Sonraki kelimeye geçer: geçmişte geri gidilmişse oradan ilerler, yoksa yeni kelime seçer. */
-    fun showNext(context: Context): Word = synchronized(lock) {
-        val prefs = Prefs(context)
+    /** Geçmişte bir adım ileri gider ya da yeni kelime seçer; duvar kağıdına dokunmaz. */
+    fun stepNext(context: Context, prefs: Prefs): Word {
         val history = prefs.history.toMutableList()
         var pos = prefs.historyPos.coerceIn(-1, history.size - 1)
-        val word: Word
         val known = prefs.known
-        // Geçmişte ileride, hâlâ bilinmeyen bir kelime varsa ona git
         var next: Word? = null
         while (pos < history.size - 1 && next == null) {
             pos++
             next = WordRepository.byId(context, history[pos])?.takeIf { it.id !in known }
         }
-        if (next != null) {
-            word = next
-        } else {
-            word = WordPicker.next(context, prefs)
-            history += word.id
+        val word = next ?: WordPicker.next(context, prefs).also {
+            history += it.id
             while (history.size > HISTORY_MAX) history.removeAt(0)
             pos = history.size - 1
             prefs.history = history
         }
         prefs.historyPos = pos
+        prefs.currentWordId = word.id
+        return word
+    }
+
+    /** Geçmişte bir adım geri gider; duvar kağıdına dokunmaz. */
+    fun stepPrevious(context: Context, prefs: Prefs): Word? {
+        val history = prefs.history
+        var pos = prefs.historyPos.coerceAtMost(history.size - 1)
+        while (pos > 0) {
+            pos--
+            val w = WordRepository.byId(context, history[pos]) ?: continue
+            prefs.historyPos = pos
+            prefs.currentWordId = w.id
+            return w
+        }
+        return null
+    }
+
+    /** Sonraki kelimeye geçer ve duvar kağıdını uygular. */
+    fun showNext(context: Context): Word = synchronized(lock) {
+        val prefs = Prefs(context)
+        val word = stepNext(context, prefs)
         apply(context, prefs, word, reusePhoto = false)
         word
     }
@@ -49,17 +65,22 @@ object WallpaperUpdater {
     /** Bir önceki kelimeye döner. Geçmişin başındaysa null döner. */
     fun showPrevious(context: Context): Word? = synchronized(lock) {
         val prefs = Prefs(context)
-        val history = prefs.history
-        var pos = prefs.historyPos.coerceAtMost(history.size - 1)
-        while (pos > 0) {
-            pos--
-            val w = WordRepository.byId(context, history[pos]) ?: continue
-            prefs.historyPos = pos
-            apply(context, prefs, w, reusePhoto = false)
-            return w
-        }
-        null
+        val w = stepPrevious(context, prefs) ?: return null
+        apply(context, prefs, w, reusePhoto = false)
+        w
     }
+
+    /** Şu anki kelimeyi yeni fotoğrafla duvar kağıdı yapar (kilit ekranı kartından çıkınca). */
+    fun applyCurrent(context: Context): Word? = synchronized(lock) {
+        val prefs = Prefs(context)
+        val word = WordRepository.byId(context, prefs.currentWordId) ?: return null
+        apply(context, prefs, word, reusePhoto = false)
+        word
+    }
+
+    /** Kayıtlı son fotoğraf (kilit ekranı kartının arka planı için). */
+    fun cachedPhoto(context: Context): Bitmap? =
+        photoFile(context).takeIf { it.exists() }?.let { BitmapFactory.decodeFile(it.path) }
 
     fun canGoBack(prefs: Prefs): Boolean = prefs.historyPos > 0
 

@@ -85,6 +85,7 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        LockService.sync(this)
         refresh()
     }
 
@@ -283,6 +284,39 @@ class MainActivity : Activity() {
             prefs.useOnlineImages = it
         }, look)
 
+        // Kilit ekranı modu
+        val lockSec = section("KİLİT EKRANI MODU", root)
+        lockSec.addView(text(
+            "Ekranı açtığında kilit ekranının önünde tam ekran kelime kartı çıkar. Sola/sağa kaydırarak kelime değiştir, yukarı kaydırarak kapat. Şifren ve parmak izin aynen çalışır.",
+            13f, textDim,
+        ).apply { setPadding(0, dp(6f), 0, dp(4f)) })
+        row("Kilit ekranı modu", null, switch(prefs.lockMode) {
+            prefs.lockMode = it
+            if (it && !Settings.canDrawOverlays(this)) {
+                toast("LexiWall'a 'Diğer uygulamaların üzerinde göster' iznini ver")
+                runCatching {
+                    startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")))
+                }
+            }
+            if (it && !CardNotifier.canPost(this) && Build.VERSION.SDK_INT >= 33) {
+                requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 42)
+            }
+            LockService.sync(this)
+        }, lockSec)
+        val every = intArrayOf(0, 10, 30, 60)
+        row("Ne sıklıkla", null, spinner(arrayOf("Her açılışta", "En fazla 10 dk'da bir", "En fazla 30 dk'da bir", "En fazla saatte bir"),
+            every.indexOf(prefs.lockEvery).coerceAtLeast(0)) { prefs.lockEvery = every[it] }, lockSec)
+        row("Saati göster", null, switch(prefs.lockShowClock) { prefs.lockShowClock = it }, lockSec)
+        lockSec.addView(button("Şimdi dene", false) {
+            startActivity(Intent(this, LockCardActivity::class.java))
+        }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
+        lockSec.addView(text(
+            "Xiaomi'de kartın kilit ekranında çıkması için LexiWall izinlerinden şunları aç: 'Kilit ekranında göster', 'Arka planda açılır pencereler', 'Diğer uygulamaların üzerinde göster', 'Otomatik başlatma'.",
+            12.5f, textDim,
+        ).apply { setPadding(0, dp(4f), 0, dp(4f)) })
+        lockSec.addView(button("İzin ayarlarını aç", false) { openPermissionSettings() },
+            LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
+
         // Kelimeler
         val words = section("KELİMELER", root)
         for (c in Category.entries) {
@@ -400,6 +434,16 @@ class MainActivity : Activity() {
                 refresh()
             }
         }
+    }
+
+    private fun openPermissionSettings() {
+        // Xiaomi (MIUI/HyperOS) özel izin ekranı; yoksa standart uygulama ayarları
+        val miui = Intent("miui.intent.action.APP_PERM_EDITOR").apply {
+            setClassName("com.miui.securitycenter", "com.miui.permcenter.permissions.PermissionsEditorActivity")
+            putExtra("extra_pkgname", packageName)
+        }
+        val std = Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName"))
+        try { startActivity(miui) } catch (e: Exception) { runCatching { startActivity(std) } }
     }
 
     @SuppressLint("BatteryLife")

@@ -20,7 +20,7 @@ import android.graphics.Typeface
  */
 object CardNotifier {
     private const val CHANNEL = "word_card"
-    private const val ID = 7
+    const val ID = 7
 
     fun ensureChannel(context: Context) {
         val nm = context.getSystemService(NotificationManager::class.java) ?: return
@@ -40,15 +40,32 @@ object CardNotifier {
             context.checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
 
     fun cancel(context: Context) {
+        if (Prefs(context).lockMode) return // ön plan servisi bildirimi; servis yönetir
         context.getSystemService(NotificationManager::class.java)?.cancel(ID)
     }
 
     fun show(context: Context, word: Word) {
         val prefs = Prefs(context)
-        if (!prefs.lockCard || !canPost(context)) {
+        if (!canPost(context) || (!prefs.lockCard && !prefs.lockMode)) {
             cancel(context); return
         }
+        context.getSystemService(NotificationManager::class.java)?.notify(ID, build(context, word))
+    }
+
+    /** Ön plan servisi için de kullanılan bildirim. Kart kapalıysa sade bir bildirim döner. */
+    fun build(context: Context, word: Word?): Notification {
         ensureChannel(context)
+        val prefs = Prefs(context)
+        if (word == null || !prefs.lockCard) {
+            return Notification.Builder(context, CHANNEL)
+                .setSmallIcon(R.drawable.ic_stat_word)
+                .setContentTitle("LexiWall kilit ekranı modu açık")
+                .setContentText("Ekranı açtığında kelime kartın seni bekliyor.")
+                .setOngoing(true)
+                .setShowWhen(false)
+                .setContentIntent(openIntent(context))
+                .build()
+        }
         val accent = WallpaperRenderer.styleFor(word.category).accent
 
         val title = SpannableStringBuilder(word.word).apply {
@@ -67,10 +84,7 @@ object CardNotifier {
         }
         if (prefs.showTranslation && word.exampleTr.isNotBlank()) body.append("\n").append(word.exampleTr)
 
-        val open = PendingIntent.getActivity(
-            context, 0, Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
-            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
-        )
+        val open = openIntent(context)
 
         val b = Notification.Builder(context, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_word)
@@ -92,8 +106,14 @@ object CardNotifier {
         b.addAction(action(context, ActionReceiver.KNOW, "✓ Biliyorum", 2))
         b.addAction(action(context, ActionReceiver.NEXT, "Sonraki ▶", 3))
 
-        context.getSystemService(NotificationManager::class.java)?.notify(ID, b.build())
+        return b.build()
     }
+
+    private fun openIntent(context: Context): PendingIntent = PendingIntent.getActivity(
+        context, 0, Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+        PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+    )
+
 
     private fun action(context: Context, act: String, label: String, req: Int): Notification.Action {
         val pi = PendingIntent.getBroadcast(

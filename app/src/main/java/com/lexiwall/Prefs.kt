@@ -92,6 +92,24 @@ class Prefs(context: Context) {
         get() = sp.getBoolean("lockCard", true)
         set(v) = sp.edit().putBoolean("lockCard", v).apply()
 
+    /** Kilit ekranı modu: ekran açılınca tam ekran kelime kartı. */
+    var lockMode: Boolean
+        get() = sp.getBoolean("lockMode", false)
+        set(v) = sp.edit().putBoolean("lockMode", v).apply()
+
+    /** Kilit ekranı kartı en fazla kaç dakikada bir gösterilsin (0 = her açılışta). */
+    var lockEvery: Int
+        get() = sp.getInt("lockEvery", 0)
+        set(v) = sp.edit().putInt("lockEvery", v).apply()
+
+    var lockShowClock: Boolean
+        get() = sp.getBoolean("lockClock", true)
+        set(v) = sp.edit().putBoolean("lockClock", v).apply()
+
+    var lastLockShown: Long
+        get() = sp.getLong("lastLock", 0L)
+        set(v) = sp.edit().putLong("lastLock", v).apply()
+
     var deck: List<Int>
         get() = decodeList(sp.getString("deck", ""))
         set(v) = sp.edit().putString("deck", v.joinToString(",")).apply()
