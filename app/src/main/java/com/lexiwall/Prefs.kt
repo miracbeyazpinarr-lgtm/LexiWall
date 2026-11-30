@@ -1,0 +1,89 @@
+package com.lexiwall
+
+import android.content.Context
+import android.content.SharedPreferences
+
+/** Uygulama ayarları ve ilerleme durumu. */
+class Prefs(context: Context) {
+    private val sp: SharedPreferences =
+        context.applicationContext.getSharedPreferences("lexiwall", Context.MODE_PRIVATE)
+
+    var autoEnabled: Boolean
+        get() = sp.getBoolean("auto", true)
+        set(v) = sp.edit().putBoolean("auto", v).apply()
+
+    /** Değişim aralığı (dakika). */
+    var intervalMinutes: Int
+        get() = sp.getInt("interval", 60)
+        set(v) = sp.edit().putInt("interval", v).apply()
+
+    /** 0 = ana + kilit, 1 = sadece ana ekran, 2 = sadece kilit ekranı */
+    var target: Int
+        get() = sp.getInt("target", 0)
+        set(v) = sp.edit().putInt("target", v).apply()
+
+    /** 0 = üst, 1 = orta, 2 = alt */
+    var position: Int
+        get() = sp.getInt("position", 1)
+        set(v) = sp.edit().putInt("position", v).apply()
+
+    var useOnlineImages: Boolean
+        get() = sp.getBoolean("online", true)
+        set(v) = sp.edit().putBoolean("online", v).apply()
+
+    var pexelsKey: String
+        get() = sp.getString("pexels", "") ?: ""
+        set(v) = sp.edit().putString("pexels", v.trim()).apply()
+
+    var showTranslation: Boolean
+        get() = sp.getBoolean("showTr", true)
+        set(v) = sp.edit().putBoolean("showTr", v).apply()
+
+    /** En düşük sıklık: 1 = hepsi, 2 = sık ve üstü, 3 = sadece çok sık */
+    var minFrequency: Int
+        get() = sp.getInt("minFreq", 1)
+        set(v) = sp.edit().putInt("minFreq", v).apply()
+
+    fun isCategoryEnabled(c: Category): Boolean = sp.getBoolean("cat_" + c.key, true)
+    fun setCategoryEnabled(c: Category, v: Boolean) = sp.edit().putBoolean("cat_" + c.key, v).apply()
+
+    var currentWordId: Int
+        get() = sp.getInt("current", -1)
+        set(v) = sp.edit().putInt("current", v).apply()
+
+    var currentCredit: String
+        get() = sp.getString("credit", "") ?: ""
+        set(v) = sp.edit().putString("credit", v).apply()
+
+    var lastChange: Long
+        get() = sp.getLong("lastChange", 0L)
+        set(v) = sp.edit().putLong("lastChange", v).apply()
+
+    var lastError: String
+        get() = sp.getString("lastError", "") ?: ""
+        set(v) = sp.edit().putString("lastError", v).apply()
+
+    var shownCount: Int
+        get() = sp.getInt("shownCount", 0)
+        set(v) = sp.edit().putInt("shownCount", v).apply()
+
+    var screenWidth: Int
+        get() = sp.getInt("sw", 0)
+        set(v) = sp.edit().putInt("sw", v).apply()
+
+    var screenHeight: Int
+        get() = sp.getInt("sh", 0)
+        set(v) = sp.edit().putInt("sh", v).apply()
+
+    var known: Set<Int>
+        get() = decode(sp.getString("known", ""))
+        set(v) = sp.edit().putString("known", v.joinToString(",")).apply()
+
+    var deck: List<Int>
+        get() = decodeList(sp.getString("deck", ""))
+        set(v) = sp.edit().putString("deck", v.joinToString(",")).apply()
+
+    private fun decode(s: String?): Set<Int> = decodeList(s).toSet()
+    private fun decodeList(s: String?): List<Int> =
+        if (s.isNullOrBlank()) emptyList() else s.split(',').mapNotNull { it.toIntOrNull() }
+}

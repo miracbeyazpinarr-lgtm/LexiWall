@@ -1,0 +1,4767 @@
+[
+ {
+  "w": "abundant",
+  "ipa": "/əˈbʌndənt/",
+  "pos": "sıfat",
+  "tr": "bol, bereketli",
+  "syn": [
+   "plentiful",
+   "ample",
+   "copious"
+  ],
+  "ex": "Fresh water is abundant in this region during the rainy season.",
+  "exTr": "Yağmur mevsiminde bu bölgede tatlı su boldur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "abundant fruit harvest"
+ },
+ {
+  "w": "accelerate",
+  "ipa": "/əkˈseləreɪt/",
+  "pos": "fiil",
+  "tr": "hızlandırmak, hızlanmak",
+  "syn": [
+   "speed up",
+   "hasten",
+   "expedite"
+  ],
+  "ex": "Rising temperatures accelerate the melting of glaciers.",
+  "exTr": "Yükselen sıcaklıklar buzulların erimesini hızlandırır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "speeding car motion blur"
+ },
+ {
+  "w": "accumulate",
+  "ipa": "/əˈkjuːmjəleɪt/",
+  "pos": "fiil",
+  "tr": "birikmek, biriktirmek",
+  "syn": [
+   "amass",
+   "gather",
+   "collect"
+  ],
+  "ex": "Toxic substances can accumulate in the tissues of fish.",
+  "exTr": "Zehirli maddeler balıkların dokularında birikebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stack of coins"
+ },
+ {
+  "w": "accurate",
+  "ipa": "/ˈækjərət/",
+  "pos": "sıfat",
+  "tr": "doğru, kesin, hatasız",
+  "syn": [
+   "precise",
+   "exact",
+   "correct"
+  ],
+  "ex": "Accurate measurements are essential in scientific research.",
+  "exTr": "Bilimsel araştırmada doğru ölçümler şarttır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "archery target bullseye"
+ },
+ {
+  "w": "acquire",
+  "ipa": "/əˈkwaɪər/",
+  "pos": "fiil",
+  "tr": "edinmek, kazanmak",
+  "syn": [
+   "obtain",
+   "gain",
+   "attain"
+  ],
+  "ex": "Children acquire language remarkably quickly.",
+  "exTr": "Çocuklar dili şaşırtıcı derecede hızlı edinir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "child reading book"
+ },
+ {
+  "w": "adequate",
+  "ipa": "/ˈædɪkwət/",
+  "pos": "sıfat",
+  "tr": "yeterli",
+  "syn": [
+   "sufficient",
+   "enough",
+   "satisfactory"
+  ],
+  "ex": "Many villages still lack adequate medical facilities.",
+  "exTr": "Birçok köyde hâlâ yeterli sağlık tesisi yok.",
+  "cat": "academic",
+  "f": 3,
+  "img": "glass of water half full"
+ },
+ {
+  "w": "adjacent",
+  "ipa": "/əˈdʒeɪsnt/",
+  "pos": "sıfat",
+  "tr": "bitişik, komşu",
+  "syn": [
+   "neighbouring",
+   "adjoining",
+   "next to"
+  ],
+  "ex": "The laboratory is adjacent to the main building.",
+  "exTr": "Laboratuvar ana binanın bitişiğindedir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "row of colorful houses"
+ },
+ {
+  "w": "advent",
+  "ipa": "/ˈædvent/",
+  "pos": "isim",
+  "tr": "geliş, ortaya çıkış",
+  "syn": [
+   "arrival",
+   "emergence",
+   "onset"
+  ],
+  "ex": "The advent of the internet transformed communication.",
+  "exTr": "İnternetin ortaya çıkışı iletişimi dönüştürdü.",
+  "cat": "academic",
+  "f": 2,
+  "img": "sunrise horizon"
+ },
+ {
+  "w": "adverse",
+  "ipa": "/ˈædvɜːrs/",
+  "pos": "sıfat",
+  "tr": "olumsuz, ters, zararlı",
+  "syn": [
+   "harmful",
+   "negative",
+   "unfavourable"
+  ],
+  "ex": "The drug had no adverse effects on the patients.",
+  "exTr": "İlacın hastalar üzerinde hiçbir olumsuz etkisi olmadı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "storm clouds dark sky"
+ },
+ {
+  "w": "advocate",
+  "ipa": "/ˈædvəkeɪt/",
+  "pos": "fiil",
+  "tr": "savunmak, desteklemek",
+  "syn": [
+   "support",
+   "champion",
+   "promote"
+  ],
+  "ex": "Many experts advocate a diet rich in vegetables.",
+  "exTr": "Pek çok uzman sebze açısından zengin bir beslenmeyi savunur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "speaker at podium"
+ },
+ {
+  "w": "affluent",
+  "ipa": "/ˈæfluənt/",
+  "pos": "sıfat",
+  "tr": "varlıklı, zengin",
+  "syn": [
+   "wealthy",
+   "prosperous",
+   "rich"
+  ],
+  "ex": "Obesity rates are higher in affluent societies.",
+  "exTr": "Obezite oranları varlıklı toplumlarda daha yüksektir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "luxury villa pool"
+ },
+ {
+  "w": "aggravate",
+  "ipa": "/ˈæɡrəveɪt/",
+  "pos": "fiil",
+  "tr": "kötüleştirmek, ağırlaştırmak",
+  "syn": [
+   "worsen",
+   "exacerbate",
+   "intensify"
+  ],
+  "ex": "Air pollution can aggravate asthma symptoms.",
+  "exTr": "Hava kirliliği astım belirtilerini kötüleştirebilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "smog city pollution"
+ },
+ {
+  "w": "alleviate",
+  "ipa": "/əˈliːvieɪt/",
+  "pos": "fiil",
+  "tr": "hafifletmek, azaltmak",
+  "syn": [
+   "relieve",
+   "ease",
+   "mitigate"
+  ],
+  "ex": "The new medicine helps alleviate chronic pain.",
+  "exTr": "Yeni ilaç kronik ağrıyı hafifletmeye yardımcı olur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "calm spa stones"
+ },
+ {
+  "w": "allocate",
+  "ipa": "/ˈæləkeɪt/",
+  "pos": "fiil",
+  "tr": "ayırmak, tahsis etmek",
+  "syn": [
+   "assign",
+   "allot",
+   "distribute"
+  ],
+  "ex": "The government allocated more funds to education.",
+  "exTr": "Hükümet eğitime daha fazla fon ayırdı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "pie chart budget"
+ },
+ {
+  "w": "alter",
+  "ipa": "/ˈɔːltər/",
+  "pos": "fiil",
+  "tr": "değiştirmek",
+  "syn": [
+   "change",
+   "modify",
+   "transform"
+  ],
+  "ex": "Climate change may alter the migration routes of birds.",
+  "exTr": "İklim değişikliği kuşların göç yollarını değiştirebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bird migration flock"
+ },
+ {
+  "w": "ambiguous",
+  "ipa": "/æmˈbɪɡjuəs/",
+  "pos": "sıfat",
+  "tr": "belirsiz, iki anlamlı",
+  "syn": [
+   "unclear",
+   "vague",
+   "equivocal"
+  ],
+  "ex": "The results of the study were ambiguous.",
+  "exTr": "Çalışmanın sonuçları belirsizdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "foggy road"
+ },
+ {
+  "w": "amend",
+  "ipa": "/əˈmend/",
+  "pos": "fiil",
+  "tr": "değiştirmek, düzeltmek (yasa vb.)",
+  "syn": [
+   "revise",
+   "modify",
+   "correct"
+  ],
+  "ex": "Parliament voted to amend the constitution.",
+  "exTr": "Meclis anayasayı değiştirmek için oy kullandı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "pen signing document"
+ },
+ {
+  "w": "anticipate",
+  "ipa": "/ænˈtɪsɪpeɪt/",
+  "pos": "fiil",
+  "tr": "öngörmek, beklemek",
+  "syn": [
+   "expect",
+   "foresee",
+   "predict"
+  ],
+  "ex": "Scientists anticipate a rise in sea levels.",
+  "exTr": "Bilim insanları deniz seviyesinde bir yükselme öngörüyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "person looking at horizon"
+ },
+ {
+  "w": "apparent",
+  "ipa": "/əˈpærənt/",
+  "pos": "sıfat",
+  "tr": "açık, belli; görünürdeki",
+  "syn": [
+   "evident",
+   "obvious",
+   "clear"
+  ],
+  "ex": "It soon became apparent that the method was flawed.",
+  "exTr": "Yöntemin kusurlu olduğu kısa sürede belli oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "clear crystal water"
+ },
+ {
+  "w": "arbitrary",
+  "ipa": "/ˈɑːrbɪtreri/",
+  "pos": "sıfat",
+  "tr": "keyfi, rastgele",
+  "syn": [
+   "random",
+   "capricious",
+   "unreasoned"
+  ],
+  "ex": "The boundaries between the two regions are arbitrary.",
+  "exTr": "İki bölge arasındaki sınırlar keyfidir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "scattered dice"
+ },
+ {
+  "w": "ascertain",
+  "ipa": "/ˌæsərˈteɪn/",
+  "pos": "fiil",
+  "tr": "tespit etmek, kesin olarak öğrenmek",
+  "syn": [
+   "determine",
+   "establish",
+   "verify"
+  ],
+  "ex": "Researchers tried to ascertain the cause of the disease.",
+  "exTr": "Araştırmacılar hastalığın nedenini tespit etmeye çalıştı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "magnifying glass detective"
+ },
+ {
+  "w": "assess",
+  "ipa": "/əˈses/",
+  "pos": "fiil",
+  "tr": "değerlendirmek",
+  "syn": [
+   "evaluate",
+   "appraise",
+   "judge"
+  ],
+  "ex": "Teachers assess students' progress regularly.",
+  "exTr": "Öğretmenler öğrencilerin ilerlemesini düzenli olarak değerlendirir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "teacher grading papers"
+ },
+ {
+  "w": "attain",
+  "ipa": "/əˈteɪn/",
+  "pos": "fiil",
+  "tr": "ulaşmak, elde etmek",
+  "syn": [
+   "achieve",
+   "reach",
+   "accomplish"
+  ],
+  "ex": "Few athletes attain such a high level of performance.",
+  "exTr": "Çok az sporcu böyle yüksek bir performans düzeyine ulaşır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "mountain summit climber"
+ },
+ {
+  "w": "attribute",
+  "ipa": "/əˈtrɪbjuːt/",
+  "pos": "fiil",
+  "tr": "(-e) bağlamak, atfetmek",
+  "syn": [
+   "ascribe",
+   "credit",
+   "assign"
+  ],
+  "ex": "Scientists attribute the decline to habitat loss.",
+  "exTr": "Bilim insanları bu düşüşü yaşam alanı kaybına bağlıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "forest deforestation"
+ },
+ {
+  "w": "augment",
+  "ipa": "/ɔːɡˈment/",
+  "pos": "fiil",
+  "tr": "artırmak, çoğaltmak",
+  "syn": [
+   "increase",
+   "boost",
+   "enhance"
+  ],
+  "ex": "She works part-time to augment her income.",
+  "exTr": "Gelirini artırmak için yarı zamanlı çalışıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "growing plant seedling"
+ },
+ {
+  "w": "authentic",
+  "ipa": "/ɔːˈθentɪk/",
+  "pos": "sıfat",
+  "tr": "gerçek, otantik",
+  "syn": [
+   "genuine",
+   "real",
+   "original"
+  ],
+  "ex": "Experts confirmed that the painting was authentic.",
+  "exTr": "Uzmanlar tablonun gerçek olduğunu doğruladı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "museum painting"
+ },
+ {
+  "w": "beneficial",
+  "ipa": "/ˌbenɪˈfɪʃl/",
+  "pos": "sıfat",
+  "tr": "faydalı, yararlı",
+  "syn": [
+   "advantageous",
+   "useful",
+   "helpful"
+  ],
+  "ex": "Regular exercise is beneficial to mental health.",
+  "exTr": "Düzenli egzersiz ruh sağlığına faydalıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "morning jogging park"
+ },
+ {
+  "w": "bias",
+  "ipa": "/ˈbaɪəs/",
+  "pos": "isim",
+  "tr": "önyargı, taraflılık",
+  "syn": [
+   "prejudice",
+   "partiality",
+   "favouritism"
+  ],
+  "ex": "Researchers must avoid bias when collecting data.",
+  "exTr": "Araştırmacılar veri toplarken önyargıdan kaçınmalıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "scales of justice"
+ },
+ {
+  "w": "bolster",
+  "ipa": "/ˈboʊlstər/",
+  "pos": "fiil",
+  "tr": "desteklemek, güçlendirmek",
+  "syn": [
+   "strengthen",
+   "reinforce",
+   "boost"
+  ],
+  "ex": "The new evidence bolsters their theory.",
+  "exTr": "Yeni kanıtlar onların teorisini güçlendiriyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "bridge pillars structure"
+ },
+ {
+  "w": "breakthrough",
+  "ipa": "/ˈbreɪkθruː/",
+  "pos": "isim",
+  "tr": "çığır açan buluş",
+  "syn": [
+   "discovery",
+   "advance",
+   "innovation"
+  ],
+  "ex": "The vaccine was a major breakthrough in medicine.",
+  "exTr": "Aşı tıpta çığır açan bir buluştu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "light bulb idea"
+ },
+ {
+  "w": "cease",
+  "ipa": "/siːs/",
+  "pos": "fiil",
+  "tr": "sona ermek, durdurmak",
+  "syn": [
+   "stop",
+   "end",
+   "halt"
+  ],
+  "ex": "The factory ceased production last year.",
+  "exTr": "Fabrika geçen yıl üretimi durdurdu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "abandoned factory"
+ },
+ {
+  "w": "coherent",
+  "ipa": "/koʊˈhɪrənt/",
+  "pos": "sıfat",
+  "tr": "tutarlı, mantıklı",
+  "syn": [
+   "logical",
+   "consistent",
+   "clear"
+  ],
+  "ex": "The essay presents a coherent argument.",
+  "exTr": "Makale tutarlı bir argüman sunuyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "puzzle pieces fitting"
+ },
+ {
+  "w": "coincide",
+  "ipa": "/ˌkoʊɪnˈsaɪd/",
+  "pos": "fiil",
+  "tr": "aynı zamana denk gelmek, örtüşmek",
+  "syn": [
+   "concur",
+   "correspond",
+   "match"
+  ],
+  "ex": "The festival coincides with the full moon.",
+  "exTr": "Festival dolunaya denk geliyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "full moon night"
+ },
+ {
+  "w": "collapse",
+  "ipa": "/kəˈlæps/",
+  "pos": "fiil",
+  "tr": "çökmek, yıkılmak",
+  "syn": [
+   "fall down",
+   "break down",
+   "crumble"
+  ],
+  "ex": "The bridge collapsed during the earthquake.",
+  "exTr": "Köprü deprem sırasında çöktü.",
+  "cat": "academic",
+  "f": 3,
+  "img": "ruined building"
+ },
+ {
+  "w": "compelling",
+  "ipa": "/kəmˈpelɪŋ/",
+  "pos": "sıfat",
+  "tr": "ikna edici, etkileyici",
+  "syn": [
+   "convincing",
+   "persuasive",
+   "powerful"
+  ],
+  "ex": "There is compelling evidence that smoking causes cancer.",
+  "exTr": "Sigaranın kansere yol açtığına dair ikna edici kanıtlar var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "courtroom evidence"
+ },
+ {
+  "w": "compensate",
+  "ipa": "/ˈkɑːmpenseɪt/",
+  "pos": "fiil",
+  "tr": "telafi etmek, tazmin etmek",
+  "syn": [
+   "make up for",
+   "offset",
+   "reimburse"
+  ],
+  "ex": "Nothing can compensate for the loss of a habitat.",
+  "exTr": "Hiçbir şey bir yaşam alanının kaybını telafi edemez.",
+  "cat": "academic",
+  "f": 3,
+  "img": "handshake agreement"
+ },
+ {
+  "w": "comprehensive",
+  "ipa": "/ˌkɑːmprɪˈhensɪv/",
+  "pos": "sıfat",
+  "tr": "kapsamlı",
+  "syn": [
+   "thorough",
+   "extensive",
+   "complete"
+  ],
+  "ex": "The report provides a comprehensive analysis of the data.",
+  "exTr": "Rapor verilerin kapsamlı bir analizini sunuyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "library bookshelves"
+ },
+ {
+  "w": "comprise",
+  "ipa": "/kəmˈpraɪz/",
+  "pos": "fiil",
+  "tr": "içermek, -den oluşmak",
+  "syn": [
+   "consist of",
+   "include",
+   "contain"
+  ],
+  "ex": "The committee comprises ten members.",
+  "exTr": "Komite on üyeden oluşur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "team meeting table"
+ },
+ {
+  "w": "conceal",
+  "ipa": "/kənˈsiːl/",
+  "pos": "fiil",
+  "tr": "gizlemek, saklamak",
+  "syn": [
+   "hide",
+   "cover",
+   "disguise"
+  ],
+  "ex": "Some animals conceal themselves from predators.",
+  "exTr": "Bazı hayvanlar yırtıcılardan kendilerini gizler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "camouflage chameleon"
+ },
+ {
+  "w": "concise",
+  "ipa": "/kənˈsaɪs/",
+  "pos": "sıfat",
+  "tr": "kısa ve öz",
+  "syn": [
+   "brief",
+   "succinct",
+   "short"
+  ],
+  "ex": "Write a concise summary of the article.",
+  "exTr": "Makalenin kısa ve öz bir özetini yazın.",
+  "cat": "academic",
+  "f": 2,
+  "img": "minimalist notebook"
+ },
+ {
+  "w": "consecutive",
+  "ipa": "/kənˈsekjətɪv/",
+  "pos": "sıfat",
+  "tr": "ardışık, art arda",
+  "syn": [
+   "successive",
+   "sequential",
+   "in a row"
+  ],
+  "ex": "It rained for five consecutive days.",
+  "exTr": "Art arda beş gün yağmur yağdı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "dominoes in a row"
+ },
+ {
+  "w": "consensus",
+  "ipa": "/kənˈsensəs/",
+  "pos": "isim",
+  "tr": "görüş birliği, uzlaşı",
+  "syn": [
+   "agreement",
+   "accord",
+   "unanimity"
+  ],
+  "ex": "There is a scientific consensus on climate change.",
+  "exTr": "İklim değişikliği konusunda bilimsel bir görüş birliği var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "hands together teamwork"
+ },
+ {
+  "w": "considerable",
+  "ipa": "/kənˈsɪdərəbl/",
+  "pos": "sıfat",
+  "tr": "hatırı sayılır, önemli ölçüde",
+  "syn": [
+   "significant",
+   "substantial",
+   "large"
+  ],
+  "ex": "The project required a considerable amount of time.",
+  "exTr": "Proje hatırı sayılır miktarda zaman gerektirdi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "huge mountain landscape"
+ },
+ {
+  "w": "consistent",
+  "ipa": "/kənˈsɪstənt/",
+  "pos": "sıfat",
+  "tr": "tutarlı, uyumlu",
+  "syn": [
+   "compatible",
+   "steady",
+   "uniform"
+  ],
+  "ex": "The results are consistent with previous studies.",
+  "exTr": "Sonuçlar önceki çalışmalarla tutarlıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "neat pattern tiles"
+ },
+ {
+  "w": "constitute",
+  "ipa": "/ˈkɑːnstɪtuːt/",
+  "pos": "fiil",
+  "tr": "oluşturmak, teşkil etmek",
+  "syn": [
+   "make up",
+   "form",
+   "compose"
+  ],
+  "ex": "Women constitute half of the workforce.",
+  "exTr": "Kadınlar iş gücünün yarısını oluşturur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "crowd of people"
+ },
+ {
+  "w": "constrain",
+  "ipa": "/kənˈstreɪn/",
+  "pos": "fiil",
+  "tr": "kısıtlamak, sınırlamak",
+  "syn": [
+   "restrict",
+   "limit",
+   "hinder"
+  ],
+  "ex": "Lack of funding constrained the research.",
+  "exTr": "Fon eksikliği araştırmayı kısıtladı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "chain lock"
+ },
+ {
+  "w": "contemporary",
+  "ipa": "/kənˈtempəreri/",
+  "pos": "sıfat",
+  "tr": "çağdaş, günümüze ait",
+  "syn": [
+   "modern",
+   "current",
+   "present-day"
+  ],
+  "ex": "The museum exhibits contemporary art.",
+  "exTr": "Müze çağdaş sanat eserleri sergiliyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "modern art gallery"
+ },
+ {
+  "w": "contradict",
+  "ipa": "/ˌkɑːntrəˈdɪkt/",
+  "pos": "fiil",
+  "tr": "çelişmek, yalanlamak",
+  "syn": [
+   "deny",
+   "oppose",
+   "conflict with"
+  ],
+  "ex": "The new findings contradict the old theory.",
+  "exTr": "Yeni bulgular eski teoriyle çelişiyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "black and white contrast"
+ },
+ {
+  "w": "controversial",
+  "ipa": "/ˌkɑːntrəˈvɜːrʃl/",
+  "pos": "sıfat",
+  "tr": "tartışmalı",
+  "syn": [
+   "debatable",
+   "disputed",
+   "contentious"
+  ],
+  "ex": "Genetic engineering remains a controversial issue.",
+  "exTr": "Genetik mühendisliği tartışmalı bir konu olmaya devam ediyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "debate microphones"
+ },
+ {
+  "w": "conventional",
+  "ipa": "/kənˈvenʃənl/",
+  "pos": "sıfat",
+  "tr": "geleneksel, alışılagelmiş",
+  "syn": [
+   "traditional",
+   "standard",
+   "customary"
+  ],
+  "ex": "Solar panels are replacing conventional energy sources.",
+  "exTr": "Güneş panelleri geleneksel enerji kaynaklarının yerini alıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "solar panels field"
+ },
+ {
+  "w": "crucial",
+  "ipa": "/ˈkruːʃl/",
+  "pos": "sıfat",
+  "tr": "çok önemli, kritik",
+  "syn": [
+   "vital",
+   "essential",
+   "critical"
+  ],
+  "ex": "Sleep plays a crucial role in memory.",
+  "exTr": "Uyku hafızada çok önemli bir rol oynar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sleeping peacefully"
+ },
+ {
+  "w": "curb",
+  "ipa": "/kɜːrb/",
+  "pos": "fiil",
+  "tr": "dizginlemek, frenlemek",
+  "syn": [
+   "restrain",
+   "control",
+   "limit"
+  ],
+  "ex": "New measures were introduced to curb inflation.",
+  "exTr": "Enflasyonu dizginlemek için yeni önlemler alındı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "horse reins"
+ },
+ {
+  "w": "debris",
+  "ipa": "/dəˈbriː/",
+  "pos": "isim",
+  "tr": "enkaz, döküntü",
+  "syn": [
+   "rubble",
+   "wreckage",
+   "remains"
+  ],
+  "ex": "Space debris poses a threat to satellites.",
+  "exTr": "Uzay enkazı uydular için tehdit oluşturuyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "satellite space earth"
+ },
+ {
+  "w": "decline",
+  "ipa": "/dɪˈklaɪn/",
+  "pos": "fiil / isim",
+  "tr": "azalmak; düşüş",
+  "syn": [
+   "decrease",
+   "drop",
+   "fall"
+  ],
+  "ex": "The population of bees has declined sharply.",
+  "exTr": "Arı popülasyonu keskin bir şekilde azaldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "honey bee flower"
+ },
+ {
+  "w": "deliberately",
+  "ipa": "/dɪˈlɪbərətli/",
+  "pos": "zarf",
+  "tr": "kasıtlı olarak, bile bile",
+  "syn": [
+   "intentionally",
+   "on purpose",
+   "knowingly"
+  ],
+  "ex": "The fire was started deliberately.",
+  "exTr": "Yangın kasıtlı olarak çıkarıldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "forest fire"
+ },
+ {
+  "w": "demonstrate",
+  "ipa": "/ˈdemənstreɪt/",
+  "pos": "fiil",
+  "tr": "göstermek, kanıtlamak",
+  "syn": [
+   "show",
+   "prove",
+   "illustrate"
+  ],
+  "ex": "The experiment demonstrates how plants absorb light.",
+  "exTr": "Deney bitkilerin ışığı nasıl emdiğini gösteriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sunlight through leaves"
+ },
+ {
+  "w": "deplete",
+  "ipa": "/dɪˈpliːt/",
+  "pos": "fiil",
+  "tr": "tüketmek, azaltmak",
+  "syn": [
+   "exhaust",
+   "use up",
+   "drain"
+  ],
+  "ex": "Overfishing has depleted fish stocks.",
+  "exTr": "Aşırı avlanma balık stoklarını tüketti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "empty fishing nets"
+ },
+ {
+  "w": "deprive",
+  "ipa": "/dɪˈpraɪv/",
+  "pos": "fiil",
+  "tr": "yoksun bırakmak",
+  "syn": [
+   "deny",
+   "strip",
+   "rob"
+  ],
+  "ex": "Prisoners were deprived of sleep.",
+  "exTr": "Mahkûmlar uykudan yoksun bırakıldı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "empty dark room"
+ },
+ {
+  "w": "derive",
+  "ipa": "/dɪˈraɪv/",
+  "pos": "fiil",
+  "tr": "türemek, elde etmek",
+  "syn": [
+   "obtain",
+   "originate",
+   "stem"
+  ],
+  "ex": "Many medicines are derived from plants.",
+  "exTr": "Pek çok ilaç bitkilerden elde edilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "medicinal herbs"
+ },
+ {
+  "w": "deteriorate",
+  "ipa": "/dɪˈtɪriəreɪt/",
+  "pos": "fiil",
+  "tr": "kötüleşmek, bozulmak",
+  "syn": [
+   "worsen",
+   "decline",
+   "degenerate"
+  ],
+  "ex": "His health deteriorated rapidly.",
+  "exTr": "Sağlığı hızla kötüleşti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "old rusty car"
+ },
+ {
+  "w": "devastating",
+  "ipa": "/ˈdevəsteɪtɪŋ/",
+  "pos": "sıfat",
+  "tr": "yıkıcı",
+  "syn": [
+   "destructive",
+   "catastrophic",
+   "ruinous"
+  ],
+  "ex": "The tsunami had devastating consequences.",
+  "exTr": "Tsunaminin yıkıcı sonuçları oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "huge ocean wave"
+ },
+ {
+  "w": "diminish",
+  "ipa": "/dɪˈmɪnɪʃ/",
+  "pos": "fiil",
+  "tr": "azalmak, azaltmak",
+  "syn": [
+   "decrease",
+   "reduce",
+   "lessen"
+  ],
+  "ex": "The pain gradually diminished.",
+  "exTr": "Ağrı yavaş yavaş azaldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "candle burning down"
+ },
+ {
+  "w": "disclose",
+  "ipa": "/dɪsˈkloʊz/",
+  "pos": "fiil",
+  "tr": "açıklamak, ifşa etmek",
+  "syn": [
+   "reveal",
+   "divulge",
+   "expose"
+  ],
+  "ex": "The company refused to disclose its profits.",
+  "exTr": "Şirket kârını açıklamayı reddetti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "opening curtain stage"
+ },
+ {
+  "w": "discrepancy",
+  "ipa": "/dɪˈskrepənsi/",
+  "pos": "isim",
+  "tr": "tutarsızlık, farklılık",
+  "syn": [
+   "inconsistency",
+   "difference",
+   "disparity"
+  ],
+  "ex": "There is a discrepancy between the two reports.",
+  "exTr": "İki rapor arasında bir tutarsızlık var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "odd one out apple"
+ },
+ {
+  "w": "disrupt",
+  "ipa": "/dɪsˈrʌpt/",
+  "pos": "fiil",
+  "tr": "bozmak, sekteye uğratmak",
+  "syn": [
+   "disturb",
+   "interrupt",
+   "upset"
+  ],
+  "ex": "The storm disrupted flights across Europe.",
+  "exTr": "Fırtına Avrupa genelinde uçuşları sekteye uğrattı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "airport departure board"
+ },
+ {
+  "w": "distinct",
+  "ipa": "/dɪˈstɪŋkt/",
+  "pos": "sıfat",
+  "tr": "farklı, belirgin",
+  "syn": [
+   "separate",
+   "different",
+   "clear"
+  ],
+  "ex": "The two species are genetically distinct.",
+  "exTr": "İki tür genetik olarak farklıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "two different butterflies"
+ },
+ {
+  "w": "diverse",
+  "ipa": "/daɪˈvɜːrs/",
+  "pos": "sıfat",
+  "tr": "çeşitli, farklı",
+  "syn": [
+   "varied",
+   "assorted",
+   "various"
+  ],
+  "ex": "Coral reefs support diverse marine life.",
+  "exTr": "Mercan resifleri çeşitli deniz canlılarına ev sahipliği yapar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "coral reef fish"
+ },
+ {
+  "w": "dominant",
+  "ipa": "/ˈdɑːmɪnənt/",
+  "pos": "sıfat",
+  "tr": "baskın, hâkim",
+  "syn": [
+   "main",
+   "prevailing",
+   "leading"
+  ],
+  "ex": "English has become the dominant language of science.",
+  "exTr": "İngilizce bilimin baskın dili haline geldi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "lion king"
+ },
+ {
+  "w": "drastic",
+  "ipa": "/ˈdræstɪk/",
+  "pos": "sıfat",
+  "tr": "sert, köklü, ciddi",
+  "syn": [
+   "extreme",
+   "severe",
+   "radical"
+  ],
+  "ex": "Drastic measures are needed to reduce emissions.",
+  "exTr": "Emisyonları azaltmak için sert önlemler gerekiyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "factory chimney smoke"
+ },
+ {
+  "w": "eliminate",
+  "ipa": "/ɪˈlɪmɪneɪt/",
+  "pos": "fiil",
+  "tr": "ortadan kaldırmak, elemek",
+  "syn": [
+   "remove",
+   "eradicate",
+   "get rid of"
+  ],
+  "ex": "The vaccine helped eliminate the disease.",
+  "exTr": "Aşı hastalığın ortadan kaldırılmasına yardım etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "vaccine syringe"
+ },
+ {
+  "w": "emerge",
+  "ipa": "/ɪˈmɜːrdʒ/",
+  "pos": "fiil",
+  "tr": "ortaya çıkmak",
+  "syn": [
+   "appear",
+   "arise",
+   "surface"
+  ],
+  "ex": "New evidence has emerged about the origin of life.",
+  "exTr": "Yaşamın kökenine dair yeni kanıtlar ortaya çıktı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "butterfly emerging cocoon"
+ },
+ {
+  "w": "emphasize",
+  "ipa": "/ˈemfəsaɪz/",
+  "pos": "fiil",
+  "tr": "vurgulamak",
+  "syn": [
+   "stress",
+   "highlight",
+   "underline"
+  ],
+  "ex": "The report emphasizes the need for clean water.",
+  "exTr": "Rapor temiz suya olan ihtiyacı vurguluyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "highlighter marker text"
+ },
+ {
+  "w": "enhance",
+  "ipa": "/ɪnˈhæns/",
+  "pos": "fiil",
+  "tr": "geliştirmek, artırmak",
+  "syn": [
+   "improve",
+   "boost",
+   "increase"
+  ],
+  "ex": "Music can enhance concentration.",
+  "exTr": "Müzik konsantrasyonu artırabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "headphones studying"
+ },
+ {
+  "w": "enormous",
+  "ipa": "/ɪˈnɔːrməs/",
+  "pos": "sıfat",
+  "tr": "muazzam, devasa",
+  "syn": [
+   "huge",
+   "immense",
+   "vast"
+  ],
+  "ex": "Blue whales are enormous creatures.",
+  "exTr": "Mavi balinalar devasa canlılardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "blue whale ocean"
+ },
+ {
+  "w": "ensure",
+  "ipa": "/ɪnˈʃʊr/",
+  "pos": "fiil",
+  "tr": "sağlamak, garanti etmek",
+  "syn": [
+   "guarantee",
+   "secure",
+   "make sure"
+  ],
+  "ex": "Strict rules ensure the safety of workers.",
+  "exTr": "Katı kurallar işçilerin güvenliğini sağlar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "safety helmet worker"
+ },
+ {
+  "w": "erode",
+  "ipa": "/ɪˈroʊd/",
+  "pos": "fiil",
+  "tr": "aşınmak, aşındırmak",
+  "syn": [
+   "wear away",
+   "corrode",
+   "wear down"
+  ],
+  "ex": "Waves have eroded the cliffs.",
+  "exTr": "Dalgalar kayalıkları aşındırdı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "sea cliff erosion"
+ },
+ {
+  "w": "essential",
+  "ipa": "/ɪˈsenʃl/",
+  "pos": "sıfat",
+  "tr": "temel, gerekli",
+  "syn": [
+   "vital",
+   "crucial",
+   "indispensable"
+  ],
+  "ex": "Water is essential for all living things.",
+  "exTr": "Su bütün canlılar için gereklidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "water drop splash"
+ },
+ {
+  "w": "evaluate",
+  "ipa": "/ɪˈvæljueɪt/",
+  "pos": "fiil",
+  "tr": "değerlendirmek",
+  "syn": [
+   "assess",
+   "appraise",
+   "judge"
+  ],
+  "ex": "We need to evaluate the effectiveness of the program.",
+  "exTr": "Programın etkinliğini değerlendirmemiz gerekiyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "checklist clipboard"
+ },
+ {
+  "w": "eventually",
+  "ipa": "/ɪˈventʃuəli/",
+  "pos": "zarf",
+  "tr": "sonunda, nihayetinde",
+  "syn": [
+   "finally",
+   "ultimately",
+   "in the end"
+  ],
+  "ex": "The plan eventually succeeded.",
+  "exTr": "Plan sonunda başarılı oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "finish line race"
+ },
+ {
+  "w": "evident",
+  "ipa": "/ˈevɪdənt/",
+  "pos": "sıfat",
+  "tr": "açık, belli",
+  "syn": [
+   "obvious",
+   "clear",
+   "apparent"
+  ],
+  "ex": "It is evident that the climate is changing.",
+  "exTr": "İklimin değiştiği açıktır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "melting ice"
+ },
+ {
+  "w": "exaggerate",
+  "ipa": "/ɪɡˈzædʒəreɪt/",
+  "pos": "fiil",
+  "tr": "abartmak",
+  "syn": [
+   "overstate",
+   "inflate",
+   "magnify"
+  ],
+  "ex": "The media often exaggerate the risks.",
+  "exTr": "Medya çoğu zaman riskleri abartır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "huge balloon"
+ },
+ {
+  "w": "exceed",
+  "ipa": "/ɪkˈsiːd/",
+  "pos": "fiil",
+  "tr": "aşmak, geçmek",
+  "syn": [
+   "surpass",
+   "go beyond",
+   "outnumber"
+  ],
+  "ex": "Demand exceeded supply.",
+  "exTr": "Talep arzı aştı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "overflowing cup"
+ },
+ {
+  "w": "exclusively",
+  "ipa": "/ɪkˈskluːsɪvli/",
+  "pos": "zarf",
+  "tr": "yalnızca, sadece",
+  "syn": [
+   "solely",
+   "only",
+   "entirely"
+  ],
+  "ex": "Pandas feed almost exclusively on bamboo.",
+  "exTr": "Pandalar neredeyse yalnızca bambu ile beslenir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "panda eating bamboo"
+ },
+ {
+  "w": "expand",
+  "ipa": "/ɪkˈspænd/",
+  "pos": "fiil",
+  "tr": "genişlemek, genişletmek",
+  "syn": [
+   "enlarge",
+   "extend",
+   "grow"
+  ],
+  "ex": "The universe is constantly expanding.",
+  "exTr": "Evren sürekli genişlemektedir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "galaxy universe stars"
+ },
+ {
+  "w": "exploit",
+  "ipa": "/ɪkˈsplɔɪt/",
+  "pos": "fiil",
+  "tr": "sömürmek; yararlanmak",
+  "syn": [
+   "take advantage of",
+   "use",
+   "utilize"
+  ],
+  "ex": "Companies exploit natural resources for profit.",
+  "exTr": "Şirketler kâr için doğal kaynakları sömürür.",
+  "cat": "academic",
+  "f": 3,
+  "img": "open pit mine"
+ },
+ {
+  "w": "extinct",
+  "ipa": "/ɪkˈstɪŋkt/",
+  "pos": "sıfat",
+  "tr": "nesli tükenmiş",
+  "syn": [
+   "vanished",
+   "died out",
+   "lost"
+  ],
+  "ex": "Dinosaurs became extinct millions of years ago.",
+  "exTr": "Dinozorların nesli milyonlarca yıl önce tükendi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dinosaur fossil skeleton"
+ },
+ {
+  "w": "facilitate",
+  "ipa": "/fəˈsɪlɪteɪt/",
+  "pos": "fiil",
+  "tr": "kolaylaştırmak",
+  "syn": [
+   "ease",
+   "assist",
+   "enable"
+  ],
+  "ex": "Technology facilitates communication.",
+  "exTr": "Teknoloji iletişimi kolaylaştırır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "smartphone video call"
+ },
+ {
+  "w": "feasible",
+  "ipa": "/ˈfiːzəbl/",
+  "pos": "sıfat",
+  "tr": "uygulanabilir, yapılabilir",
+  "syn": [
+   "practicable",
+   "viable",
+   "possible"
+  ],
+  "ex": "The plan is not economically feasible.",
+  "exTr": "Plan ekonomik olarak uygulanabilir değil.",
+  "cat": "academic",
+  "f": 3,
+  "img": "blueprint architecture plan"
+ },
+ {
+  "w": "flourish",
+  "ipa": "/ˈflɜːrɪʃ/",
+  "pos": "fiil",
+  "tr": "gelişmek, serpilmek",
+  "syn": [
+   "thrive",
+   "prosper",
+   "bloom"
+  ],
+  "ex": "Trade flourished along the Silk Road.",
+  "exTr": "İpek Yolu boyunca ticaret gelişti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "flowers blooming garden"
+ },
+ {
+  "w": "fluctuate",
+  "ipa": "/ˈflʌktʃueɪt/",
+  "pos": "fiil",
+  "tr": "dalgalanmak, inip çıkmak",
+  "syn": [
+   "vary",
+   "swing",
+   "change"
+  ],
+  "ex": "Prices fluctuate according to demand.",
+  "exTr": "Fiyatlar talebe göre dalgalanır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stock market chart"
+ },
+ {
+  "w": "fragile",
+  "ipa": "/ˈfrædʒl/",
+  "pos": "sıfat",
+  "tr": "kırılgan, narin",
+  "syn": [
+   "delicate",
+   "brittle",
+   "frail"
+  ],
+  "ex": "Arctic ecosystems are extremely fragile.",
+  "exTr": "Kutup ekosistemleri son derece kırılgandır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "arctic ice polar bear"
+ },
+ {
+  "w": "fundamental",
+  "ipa": "/ˌfʌndəˈmentl/",
+  "pos": "sıfat",
+  "tr": "temel, esas",
+  "syn": [
+   "basic",
+   "essential",
+   "primary"
+  ],
+  "ex": "Education is a fundamental human right.",
+  "exTr": "Eğitim temel bir insan hakkıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "building foundation bricks"
+ },
+ {
+  "w": "generate",
+  "ipa": "/ˈdʒenəreɪt/",
+  "pos": "fiil",
+  "tr": "üretmek, oluşturmak",
+  "syn": [
+   "produce",
+   "create",
+   "cause"
+  ],
+  "ex": "Wind turbines generate electricity.",
+  "exTr": "Rüzgâr türbinleri elektrik üretir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "wind turbines"
+ },
+ {
+  "w": "hazardous",
+  "ipa": "/ˈhæzərdəs/",
+  "pos": "sıfat",
+  "tr": "tehlikeli",
+  "syn": [
+   "dangerous",
+   "risky",
+   "harmful"
+  ],
+  "ex": "Hazardous waste must be disposed of carefully.",
+  "exTr": "Tehlikeli atıklar dikkatle bertaraf edilmelidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "hazard warning sign"
+ },
+ {
+  "w": "hinder",
+  "ipa": "/ˈhɪndər/",
+  "pos": "fiil",
+  "tr": "engellemek, zorlaştırmak",
+  "syn": [
+   "obstruct",
+   "impede",
+   "hamper"
+  ],
+  "ex": "Bad weather hindered the rescue efforts.",
+  "exTr": "Kötü hava kurtarma çalışmalarını zorlaştırdı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "snow blocked road"
+ },
+ {
+  "w": "hypothesis",
+  "ipa": "/haɪˈpɑːθəsɪs/",
+  "pos": "isim",
+  "tr": "hipotez, varsayım",
+  "syn": [
+   "theory",
+   "assumption",
+   "premise"
+  ],
+  "ex": "The data support the researchers' hypothesis.",
+  "exTr": "Veriler araştırmacıların hipotezini destekliyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "scientist laboratory"
+ },
+ {
+  "w": "identical",
+  "ipa": "/aɪˈdentɪkl/",
+  "pos": "sıfat",
+  "tr": "aynı, özdeş",
+  "syn": [
+   "same",
+   "alike",
+   "matching"
+  ],
+  "ex": "Identical twins share the same DNA.",
+  "exTr": "Tek yumurta ikizleri aynı DNA'ya sahiptir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "identical twins"
+ },
+ {
+  "w": "immense",
+  "ipa": "/ɪˈmens/",
+  "pos": "sıfat",
+  "tr": "muazzam, çok büyük",
+  "syn": [
+   "huge",
+   "vast",
+   "enormous"
+  ],
+  "ex": "The project requires an immense amount of energy.",
+  "exTr": "Proje muazzam miktarda enerji gerektiriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "vast canyon"
+ },
+ {
+  "w": "imminent",
+  "ipa": "/ˈɪmɪnənt/",
+  "pos": "sıfat",
+  "tr": "yakın, eli kulağında",
+  "syn": [
+   "impending",
+   "approaching",
+   "forthcoming"
+  ],
+  "ex": "Scientists warned that an eruption was imminent.",
+  "exTr": "Bilim insanları bir patlamanın yakın olduğu konusunda uyardı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "volcano eruption"
+ },
+ {
+  "w": "implement",
+  "ipa": "/ˈɪmplɪment/",
+  "pos": "fiil",
+  "tr": "uygulamak, hayata geçirmek",
+  "syn": [
+   "carry out",
+   "execute",
+   "apply"
+  ],
+  "ex": "The school implemented a new teaching method.",
+  "exTr": "Okul yeni bir öğretim yöntemi uyguladı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "classroom modern"
+ },
+ {
+  "w": "imply",
+  "ipa": "/ɪmˈplaɪ/",
+  "pos": "fiil",
+  "tr": "ima etmek, anlamına gelmek",
+  "syn": [
+   "suggest",
+   "indicate",
+   "hint"
+  ],
+  "ex": "The results imply that the drug is effective.",
+  "exTr": "Sonuçlar ilacın etkili olduğu anlamına geliyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thoughtful person"
+ },
+ {
+  "w": "impose",
+  "ipa": "/ɪmˈpoʊz/",
+  "pos": "fiil",
+  "tr": "dayatmak, (vergi vb.) koymak",
+  "syn": [
+   "enforce",
+   "levy",
+   "inflict"
+  ],
+  "ex": "The government imposed a tax on sugary drinks.",
+  "exTr": "Hükümet şekerli içeceklere vergi koydu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "soda drinks"
+ },
+ {
+  "w": "inevitable",
+  "ipa": "/ɪnˈevɪtəbl/",
+  "pos": "sıfat",
+  "tr": "kaçınılmaz",
+  "syn": [
+   "unavoidable",
+   "certain",
+   "inescapable"
+  ],
+  "ex": "Change is inevitable.",
+  "exTr": "Değişim kaçınılmazdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "autumn leaves falling"
+ },
+ {
+  "w": "inherent",
+  "ipa": "/ɪnˈhɪrənt/",
+  "pos": "sıfat",
+  "tr": "doğasında olan, içkin",
+  "syn": [
+   "intrinsic",
+   "innate",
+   "built-in"
+  ],
+  "ex": "There are risks inherent in every investment.",
+  "exTr": "Her yatırımın doğasında riskler vardır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tree roots"
+ },
+ {
+  "w": "inhibit",
+  "ipa": "/ɪnˈhɪbɪt/",
+  "pos": "fiil",
+  "tr": "engellemek, baskılamak",
+  "syn": [
+   "restrain",
+   "suppress",
+   "prevent"
+  ],
+  "ex": "This chemical inhibits the growth of bacteria.",
+  "exTr": "Bu kimyasal bakterilerin büyümesini engeller.",
+  "cat": "academic",
+  "f": 3,
+  "img": "petri dish bacteria"
+ },
+ {
+  "w": "initiate",
+  "ipa": "/ɪˈnɪʃieɪt/",
+  "pos": "fiil",
+  "tr": "başlatmak",
+  "syn": [
+   "begin",
+   "start",
+   "launch"
+  ],
+  "ex": "The government initiated a reform program.",
+  "exTr": "Hükümet bir reform programı başlattı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "rocket launch"
+ },
+ {
+  "w": "innovative",
+  "ipa": "/ˈɪnəveɪtɪv/",
+  "pos": "sıfat",
+  "tr": "yenilikçi",
+  "syn": [
+   "inventive",
+   "original",
+   "creative"
+  ],
+  "ex": "The company is known for its innovative products.",
+  "exTr": "Şirket yenilikçi ürünleriyle tanınır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "futuristic technology"
+ },
+ {
+  "w": "integrate",
+  "ipa": "/ˈɪntɪɡreɪt/",
+  "pos": "fiil",
+  "tr": "bütünleştirmek, entegre etmek",
+  "syn": [
+   "combine",
+   "incorporate",
+   "merge"
+  ],
+  "ex": "Immigrants need time to integrate into a new society.",
+  "exTr": "Göçmenlerin yeni bir topluma uyum sağlaması zaman alır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "puzzle pieces together"
+ },
+ {
+  "w": "intense",
+  "ipa": "/ɪnˈtens/",
+  "pos": "sıfat",
+  "tr": "yoğun, şiddetli",
+  "syn": [
+   "strong",
+   "extreme",
+   "severe"
+  ],
+  "ex": "The athletes trained under intense heat.",
+  "exTr": "Sporcular yoğun sıcak altında antrenman yaptı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "desert heat sun"
+ },
+ {
+  "w": "interfere",
+  "ipa": "/ˌɪntərˈfɪr/",
+  "pos": "fiil",
+  "tr": "karışmak, müdahale etmek",
+  "syn": [
+   "intervene",
+   "meddle",
+   "disrupt"
+  ],
+  "ex": "Mobile phones may interfere with medical equipment.",
+  "exTr": "Cep telefonları tıbbi cihazlara müdahale edebilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "radio waves signal"
+ },
+ {
+  "w": "intervene",
+  "ipa": "/ˌɪntərˈviːn/",
+  "pos": "fiil",
+  "tr": "müdahale etmek, araya girmek",
+  "syn": [
+   "interfere",
+   "step in",
+   "mediate"
+  ],
+  "ex": "The UN intervened to stop the conflict.",
+  "exTr": "BM çatışmayı durdurmak için müdahale etti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "peace dove"
+ },
+ {
+  "w": "invaluable",
+  "ipa": "/ɪnˈvæljuəbl/",
+  "pos": "sıfat",
+  "tr": "paha biçilmez, çok değerli",
+  "syn": [
+   "priceless",
+   "precious",
+   "indispensable"
+  ],
+  "ex": "Her advice was invaluable to the team.",
+  "exTr": "Onun tavsiyeleri ekip için paha biçilmezdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "treasure chest gold"
+ },
+ {
+  "w": "irreversible",
+  "ipa": "/ˌɪrɪˈvɜːrsəbl/",
+  "pos": "sıfat",
+  "tr": "geri döndürülemez",
+  "syn": [
+   "permanent",
+   "irrevocable",
+   "unchangeable"
+  ],
+  "ex": "Deforestation can cause irreversible damage.",
+  "exTr": "Ormansızlaşma geri döndürülemez zarara yol açabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "cut tree stumps"
+ },
+ {
+  "w": "mandatory",
+  "ipa": "/ˈmændətɔːri/",
+  "pos": "sıfat",
+  "tr": "zorunlu",
+  "syn": [
+   "compulsory",
+   "obligatory",
+   "required"
+  ],
+  "ex": "Wearing a seat belt is mandatory.",
+  "exTr": "Emniyet kemeri takmak zorunludur.",
+  "cat": "academic",
+  "f": 2,
+  "img": "seat belt car"
+ },
+ {
+  "w": "massive",
+  "ipa": "/ˈmæsɪv/",
+  "pos": "sıfat",
+  "tr": "devasa, kocaman",
+  "syn": [
+   "huge",
+   "enormous",
+   "immense"
+  ],
+  "ex": "A massive iceberg broke off the Antarctic shelf.",
+  "exTr": "Antarktika sahanlığından devasa bir buzdağı koptu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "iceberg"
+ },
+ {
+  "w": "mitigate",
+  "ipa": "/ˈmɪtɪɡeɪt/",
+  "pos": "fiil",
+  "tr": "hafifletmek, azaltmak",
+  "syn": [
+   "alleviate",
+   "reduce",
+   "ease"
+  ],
+  "ex": "Planting trees can mitigate the effects of pollution.",
+  "exTr": "Ağaç dikmek kirliliğin etkilerini hafifletebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "planting tree hands"
+ },
+ {
+  "w": "modify",
+  "ipa": "/ˈmɑːdɪfaɪ/",
+  "pos": "fiil",
+  "tr": "değiştirmek, uyarlamak",
+  "syn": [
+   "alter",
+   "adjust",
+   "adapt"
+  ],
+  "ex": "Scientists modified the genes of the crop.",
+  "exTr": "Bilim insanları ürünün genlerini değiştirdi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "corn field crops"
+ },
+ {
+  "w": "notion",
+  "ipa": "/ˈnoʊʃn/",
+  "pos": "isim",
+  "tr": "kavram, fikir",
+  "syn": [
+   "idea",
+   "concept",
+   "belief"
+  ],
+  "ex": "The notion of time is complex.",
+  "exTr": "Zaman kavramı karmaşıktır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hourglass sand"
+ },
+ {
+  "w": "notably",
+  "ipa": "/ˈnoʊtəbli/",
+  "pos": "zarf",
+  "tr": "özellikle, bilhassa",
+  "syn": [
+   "particularly",
+   "especially",
+   "remarkably"
+  ],
+  "ex": "Some countries, notably Japan, have ageing populations.",
+  "exTr": "Bazı ülkelerin, özellikle Japonya'nın, nüfusu yaşlanıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tokyo city"
+ },
+ {
+  "w": "obscure",
+  "ipa": "/əbˈskjʊr/",
+  "pos": "sıfat / fiil",
+  "tr": "belirsiz, az bilinen; gizlemek",
+  "syn": [
+   "unclear",
+   "vague; hide"
+  ],
+  "ex": "Clouds obscured the view of the mountain.",
+  "exTr": "Bulutlar dağın görüntüsünü gizledi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "mountain in clouds"
+ },
+ {
+  "w": "obsolete",
+  "ipa": "/ˌɑːbsəˈliːt/",
+  "pos": "sıfat",
+  "tr": "modası geçmiş, kullanılmayan",
+  "syn": [
+   "outdated",
+   "out of date",
+   "antiquated"
+  ],
+  "ex": "Typewriters have become obsolete.",
+  "exTr": "Daktilolar artık kullanılmıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "vintage typewriter"
+ },
+ {
+  "w": "obtain",
+  "ipa": "/əbˈteɪn/",
+  "pos": "fiil",
+  "tr": "elde etmek",
+  "syn": [
+   "acquire",
+   "get",
+   "gain"
+  ],
+  "ex": "Researchers obtained the data from hospitals.",
+  "exTr": "Araştırmacılar verileri hastanelerden elde etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "hospital corridor"
+ },
+ {
+  "w": "overwhelming",
+  "ipa": "/ˌoʊvərˈwelmɪŋ/",
+  "pos": "sıfat",
+  "tr": "ezici, çok büyük",
+  "syn": [
+   "massive",
+   "crushing",
+   "huge"
+  ],
+  "ex": "An overwhelming majority voted for the proposal.",
+  "exTr": "Ezici bir çoğunluk teklif lehine oy verdi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stadium crowd"
+ },
+ {
+  "w": "paramount",
+  "ipa": "/ˈpærəmaʊnt/",
+  "pos": "sıfat",
+  "tr": "en önemli, son derece önemli",
+  "syn": [
+   "supreme",
+   "primary",
+   "foremost"
+  ],
+  "ex": "Safety is of paramount importance.",
+  "exTr": "Güvenlik son derece önemlidir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "lighthouse"
+ },
+ {
+  "w": "persist",
+  "ipa": "/pərˈsɪst/",
+  "pos": "fiil",
+  "tr": "devam etmek, sürmek; ısrar etmek",
+  "syn": [
+   "continue",
+   "endure",
+   "persevere"
+  ],
+  "ex": "If symptoms persist, consult a doctor.",
+  "exTr": "Belirtiler devam ederse bir doktora danışın.",
+  "cat": "academic",
+  "f": 3,
+  "img": "doctor stethoscope"
+ },
+ {
+  "w": "plausible",
+  "ipa": "/ˈplɔːzəbl/",
+  "pos": "sıfat",
+  "tr": "akla yatkın, makul",
+  "syn": [
+   "believable",
+   "reasonable",
+   "credible"
+  ],
+  "ex": "That is a plausible explanation.",
+  "exTr": "Bu akla yatkın bir açıklama.",
+  "cat": "academic",
+  "f": 2,
+  "img": "chess thinking"
+ },
+ {
+  "w": "precise",
+  "ipa": "/prɪˈsaɪs/",
+  "pos": "sıfat",
+  "tr": "kesin, tam",
+  "syn": [
+   "exact",
+   "accurate",
+   "specific"
+  ],
+  "ex": "We need precise data to draw conclusions.",
+  "exTr": "Sonuç çıkarmak için kesin verilere ihtiyacımız var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "precision watch gears"
+ },
+ {
+  "w": "predominantly",
+  "ipa": "/prɪˈdɑːmɪnəntli/",
+  "pos": "zarf",
+  "tr": "ağırlıklı olarak, çoğunlukla",
+  "syn": [
+   "mainly",
+   "mostly",
+   "largely"
+  ],
+  "ex": "The region is predominantly agricultural.",
+  "exTr": "Bölge ağırlıklı olarak tarıma dayalıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "wheat field farm"
+ },
+ {
+  "w": "preliminary",
+  "ipa": "/prɪˈlɪmɪneri/",
+  "pos": "sıfat",
+  "tr": "ön, hazırlık niteliğinde",
+  "syn": [
+   "initial",
+   "introductory",
+   "preparatory"
+  ],
+  "ex": "Preliminary results look promising.",
+  "exTr": "Ön sonuçlar umut verici görünüyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "sketch drawing"
+ },
+ {
+  "w": "prevalent",
+  "ipa": "/ˈprevələnt/",
+  "pos": "sıfat",
+  "tr": "yaygın",
+  "syn": [
+   "widespread",
+   "common",
+   "prevailing"
+  ],
+  "ex": "Diabetes is becoming more prevalent.",
+  "exTr": "Diyabet giderek daha yaygın hale geliyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sugar cubes"
+ },
+ {
+  "w": "profound",
+  "ipa": "/prəˈfaʊnd/",
+  "pos": "sıfat",
+  "tr": "derin, büyük",
+  "syn": [
+   "deep",
+   "intense",
+   "far-reaching"
+  ],
+  "ex": "The discovery had a profound impact on science.",
+  "exTr": "Keşfin bilim üzerinde derin bir etkisi oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "deep ocean underwater"
+ },
+ {
+  "w": "prohibit",
+  "ipa": "/prəˈhɪbɪt/",
+  "pos": "fiil",
+  "tr": "yasaklamak",
+  "syn": [
+   "ban",
+   "forbid",
+   "outlaw"
+  ],
+  "ex": "Smoking is prohibited in public places.",
+  "exTr": "Kamuya açık yerlerde sigara içmek yasaktır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "no smoking sign"
+ },
+ {
+  "w": "prominent",
+  "ipa": "/ˈprɑːmɪnənt/",
+  "pos": "sıfat",
+  "tr": "önde gelen, göze çarpan",
+  "syn": [
+   "eminent",
+   "leading",
+   "noticeable"
+  ],
+  "ex": "She is a prominent scientist in genetics.",
+  "exTr": "O, genetik alanında önde gelen bir bilim insanıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "woman scientist"
+ },
+ {
+  "w": "prone",
+  "ipa": "/proʊn/",
+  "pos": "sıfat",
+  "tr": "(-e) eğilimli, yatkın",
+  "syn": [
+   "liable",
+   "susceptible",
+   "inclined"
+  ],
+  "ex": "This area is prone to earthquakes.",
+  "exTr": "Bu bölge depremlere yatkındır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "cracked ground earthquake"
+ },
+ {
+  "w": "proportion",
+  "ipa": "/prəˈpɔːrʃn/",
+  "pos": "isim",
+  "tr": "oran, pay",
+  "syn": [
+   "ratio",
+   "percentage",
+   "share"
+  ],
+  "ex": "A large proportion of the population lives in cities.",
+  "exTr": "Nüfusun büyük bir kısmı şehirlerde yaşıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "city skyline aerial"
+ },
+ {
+  "w": "prosperous",
+  "ipa": "/ˈprɑːspərəs/",
+  "pos": "sıfat",
+  "tr": "müreffeh, zengin",
+  "syn": [
+   "wealthy",
+   "affluent",
+   "thriving"
+  ],
+  "ex": "The city became prosperous through trade.",
+  "exTr": "Şehir ticaret sayesinde zenginleşti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "busy harbor ships"
+ },
+ {
+  "w": "pursue",
+  "ipa": "/pərˈsuː/",
+  "pos": "fiil",
+  "tr": "peşinden gitmek, sürdürmek",
+  "syn": [
+   "follow",
+   "seek",
+   "chase"
+  ],
+  "ex": "She decided to pursue a career in medicine.",
+  "exTr": "Tıp alanında kariyer yapmaya karar verdi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "path through forest"
+ },
+ {
+  "w": "radical",
+  "ipa": "/ˈrædɪkl/",
+  "pos": "sıfat",
+  "tr": "köklü, radikal",
+  "syn": [
+   "fundamental",
+   "drastic",
+   "extreme"
+  ],
+  "ex": "The internet brought radical changes to society.",
+  "exTr": "İnternet topluma köklü değişiklikler getirdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "network connections"
+ },
+ {
+  "w": "reluctant",
+  "ipa": "/rɪˈlʌktənt/",
+  "pos": "sıfat",
+  "tr": "gönülsüz, isteksiz",
+  "syn": [
+   "unwilling",
+   "hesitant",
+   "disinclined"
+  ],
+  "ex": "Many patients are reluctant to take medication.",
+  "exTr": "Pek çok hasta ilaç almakta isteksizdir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "pills medicine"
+ },
+ {
+  "w": "remarkable",
+  "ipa": "/rɪˈmɑːrkəbl/",
+  "pos": "sıfat",
+  "tr": "dikkate değer, olağanüstü",
+  "syn": [
+   "extraordinary",
+   "striking",
+   "notable"
+  ],
+  "ex": "Octopuses have a remarkable ability to change colour.",
+  "exTr": "Ahtapotların renk değiştirme konusunda olağanüstü bir yeteneği vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "octopus"
+ },
+ {
+  "w": "resilient",
+  "ipa": "/rɪˈzɪliənt/",
+  "pos": "sıfat",
+  "tr": "dayanıklı, çabuk toparlanan",
+  "syn": [
+   "tough",
+   "strong",
+   "adaptable"
+  ],
+  "ex": "Some coral species are more resilient to heat.",
+  "exTr": "Bazı mercan türleri sıcağa karşı daha dayanıklıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "flower growing through concrete"
+ },
+ {
+  "w": "restore",
+  "ipa": "/rɪˈstɔːr/",
+  "pos": "fiil",
+  "tr": "eski haline getirmek, onarmak",
+  "syn": [
+   "repair",
+   "renew",
+   "rebuild"
+  ],
+  "ex": "Engineers restored the ancient bridge.",
+  "exTr": "Mühendisler antik köprüyü restore etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "ancient stone bridge"
+ },
+ {
+  "w": "reveal",
+  "ipa": "/rɪˈviːl/",
+  "pos": "fiil",
+  "tr": "ortaya çıkarmak, açığa vurmak",
+  "syn": [
+   "disclose",
+   "show",
+   "uncover"
+  ],
+  "ex": "The study revealed a link between diet and disease.",
+  "exTr": "Çalışma beslenme ile hastalık arasında bir bağlantı ortaya çıkardı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "healthy food salad"
+ },
+ {
+  "w": "rigorous",
+  "ipa": "/ˈrɪɡərəs/",
+  "pos": "sıfat",
+  "tr": "titiz, sıkı",
+  "syn": [
+   "strict",
+   "thorough",
+   "meticulous"
+  ],
+  "ex": "New drugs undergo rigorous testing.",
+  "exTr": "Yeni ilaçlar sıkı testlerden geçer.",
+  "cat": "academic",
+  "f": 2,
+  "img": "laboratory test tubes"
+ },
+ {
+  "w": "scarce",
+  "ipa": "/skers/",
+  "pos": "sıfat",
+  "tr": "kıt, az bulunan",
+  "syn": [
+   "rare",
+   "insufficient",
+   "sparse"
+  ],
+  "ex": "Water is scarce in desert regions.",
+  "exTr": "Çöl bölgelerinde su kıttır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dry cracked desert"
+ },
+ {
+  "w": "severe",
+  "ipa": "/sɪˈvɪr/",
+  "pos": "sıfat",
+  "tr": "şiddetli, ciddi",
+  "syn": [
+   "serious",
+   "harsh",
+   "extreme"
+  ],
+  "ex": "The region suffered a severe drought.",
+  "exTr": "Bölge şiddetli bir kuraklık yaşadı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "drought dry land"
+ },
+ {
+  "w": "significant",
+  "ipa": "/sɪɡˈnɪfɪkənt/",
+  "pos": "sıfat",
+  "tr": "önemli, kayda değer",
+  "syn": [
+   "important",
+   "considerable",
+   "notable"
+  ],
+  "ex": "There was a significant increase in sales.",
+  "exTr": "Satışlarda kayda değer bir artış oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "rising graph arrow"
+ },
+ {
+  "w": "simultaneously",
+  "ipa": "/ˌsaɪmlˈteɪniəsli/",
+  "pos": "zarf",
+  "tr": "aynı anda, eş zamanlı",
+  "syn": [
+   "at the same time",
+   "concurrently"
+  ],
+  "ex": "The brain processes many signals simultaneously.",
+  "exTr": "Beyin birçok sinyali aynı anda işler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "brain neurons"
+ },
+ {
+  "w": "sophisticated",
+  "ipa": "/səˈfɪstɪkeɪtɪd/",
+  "pos": "sıfat",
+  "tr": "gelişmiş, karmaşık; sofistike",
+  "syn": [
+   "advanced",
+   "complex",
+   "refined"
+  ],
+  "ex": "Scientists used sophisticated equipment.",
+  "exTr": "Bilim insanları gelişmiş ekipman kullandı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "high tech machine"
+ },
+ {
+  "w": "spontaneous",
+  "ipa": "/spɑːnˈteɪniəs/",
+  "pos": "sıfat",
+  "tr": "kendiliğinden, plansız",
+  "syn": [
+   "unplanned",
+   "impulsive",
+   "natural"
+  ],
+  "ex": "The crowd broke into spontaneous applause.",
+  "exTr": "Kalabalık kendiliğinden alkışlamaya başladı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "crowd applause concert"
+ },
+ {
+  "w": "subsequent",
+  "ipa": "/ˈsʌbsɪkwənt/",
+  "pos": "sıfat",
+  "tr": "sonraki, ardından gelen",
+  "syn": [
+   "following",
+   "later",
+   "succeeding"
+  ],
+  "ex": "Subsequent studies confirmed the findings.",
+  "exTr": "Sonraki çalışmalar bulguları doğruladı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "footsteps in sand"
+ },
+ {
+  "w": "substantial",
+  "ipa": "/səbˈstænʃl/",
+  "pos": "sıfat",
+  "tr": "önemli, büyük miktarda",
+  "syn": [
+   "considerable",
+   "significant",
+   "large"
+  ],
+  "ex": "A substantial number of people were affected.",
+  "exTr": "Önemli sayıda insan etkilendi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "big crowd street"
+ },
+ {
+  "w": "sufficient",
+  "ipa": "/səˈfɪʃnt/",
+  "pos": "sıfat",
+  "tr": "yeterli",
+  "syn": [
+   "adequate",
+   "enough",
+   "ample"
+  ],
+  "ex": "Plants need sufficient light to grow.",
+  "exTr": "Bitkilerin büyümek için yeterli ışığa ihtiyacı vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "plant sunlight window"
+ },
+ {
+  "w": "supplement",
+  "ipa": "/ˈsʌplɪment/",
+  "pos": "isim / fiil",
+  "tr": "takviye; desteklemek",
+  "syn": [
+   "addition",
+   "extra; add to"
+  ],
+  "ex": "Vitamin supplements are popular among athletes.",
+  "exTr": "Vitamin takviyeleri sporcular arasında popülerdir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "vitamin capsules"
+ },
+ {
+  "w": "suppress",
+  "ipa": "/səˈpres/",
+  "pos": "fiil",
+  "tr": "bastırmak, önlemek",
+  "syn": [
+   "repress",
+   "restrain",
+   "quell"
+  ],
+  "ex": "Some drugs suppress the immune system.",
+  "exTr": "Bazı ilaçlar bağışıklık sistemini baskılar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "fire extinguisher"
+ },
+ {
+  "w": "susceptible",
+  "ipa": "/səˈseptəbl/",
+  "pos": "sıfat",
+  "tr": "(-e) yatkın, hassas",
+  "syn": [
+   "vulnerable",
+   "prone",
+   "liable"
+  ],
+  "ex": "Children are more susceptible to infection.",
+  "exTr": "Çocuklar enfeksiyona daha yatkındır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "child with fever"
+ },
+ {
+  "w": "sustain",
+  "ipa": "/səˈsteɪn/",
+  "pos": "fiil",
+  "tr": "sürdürmek, ayakta tutmak",
+  "syn": [
+   "maintain",
+   "support",
+   "keep up"
+  ],
+  "ex": "The planet cannot sustain this level of consumption.",
+  "exTr": "Gezegen bu tüketim seviyesini sürdüremez.",
+  "cat": "academic",
+  "f": 3,
+  "img": "earth from space"
+ },
+ {
+  "w": "tremendous",
+  "ipa": "/trəˈmendəs/",
+  "pos": "sıfat",
+  "tr": "muazzam, müthiş",
+  "syn": [
+   "enormous",
+   "huge",
+   "immense"
+  ],
+  "ex": "The internet has had a tremendous effect on education.",
+  "exTr": "İnternetin eğitim üzerinde muazzam bir etkisi oldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "waterfall powerful"
+ },
+ {
+  "w": "trigger",
+  "ipa": "/ˈtrɪɡər/",
+  "pos": "fiil / isim",
+  "tr": "tetiklemek; tetikleyici",
+  "syn": [
+   "cause",
+   "spark",
+   "provoke"
+  ],
+  "ex": "Stress can trigger headaches.",
+  "exTr": "Stres baş ağrısını tetikleyebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "lightning strike"
+ },
+ {
+  "w": "ultimately",
+  "ipa": "/ˈʌltɪmətli/",
+  "pos": "zarf",
+  "tr": "nihayetinde, sonuçta",
+  "syn": [
+   "eventually",
+   "finally",
+   "in the end"
+  ],
+  "ex": "Ultimately, the decision is yours.",
+  "exTr": "Sonuçta karar senin.",
+  "cat": "academic",
+  "f": 3,
+  "img": "crossroads road sign"
+ },
+ {
+  "w": "undergo",
+  "ipa": "/ˌʌndərˈɡoʊ/",
+  "pos": "fiil",
+  "tr": "geçirmek, maruz kalmak",
+  "syn": [
+   "experience",
+   "go through",
+   "endure"
+  ],
+  "ex": "The patient will undergo surgery tomorrow.",
+  "exTr": "Hasta yarın ameliyat olacak.",
+  "cat": "academic",
+  "f": 3,
+  "img": "surgery operating room"
+ },
+ {
+  "w": "undermine",
+  "ipa": "/ˌʌndərˈmaɪn/",
+  "pos": "fiil",
+  "tr": "zayıflatmak, baltalamak",
+  "syn": [
+   "weaken",
+   "sabotage",
+   "erode"
+  ],
+  "ex": "Corruption undermines public trust.",
+  "exTr": "Yolsuzluk kamu güvenini zayıflatır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "crumbling wall"
+ },
+ {
+  "w": "unprecedented",
+  "ipa": "/ʌnˈpresɪdentɪd/",
+  "pos": "sıfat",
+  "tr": "benzeri görülmemiş, eşi görülmemiş",
+  "syn": [
+   "unparalleled",
+   "unique",
+   "extraordinary"
+  ],
+  "ex": "The world faces an unprecedented crisis.",
+  "exTr": "Dünya benzeri görülmemiş bir krizle karşı karşıya.",
+  "cat": "academic",
+  "f": 3,
+  "img": "empty city street"
+ },
+ {
+  "w": "utilize",
+  "ipa": "/ˈjuːtəlaɪz/",
+  "pos": "fiil",
+  "tr": "kullanmak, yararlanmak",
+  "syn": [
+   "use",
+   "employ",
+   "make use of"
+  ],
+  "ex": "Plants utilize sunlight to produce food.",
+  "exTr": "Bitkiler besin üretmek için güneş ışığından yararlanır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "green leaf sunlight"
+ },
+ {
+  "w": "vast",
+  "ipa": "/væst/",
+  "pos": "sıfat",
+  "tr": "çok geniş, engin",
+  "syn": [
+   "huge",
+   "immense",
+   "extensive"
+  ],
+  "ex": "The Sahara is a vast desert.",
+  "exTr": "Sahra çok geniş bir çöldür.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sahara desert dunes"
+ },
+ {
+  "w": "viable",
+  "ipa": "/ˈvaɪəbl/",
+  "pos": "sıfat",
+  "tr": "uygulanabilir, yaşayabilir",
+  "syn": [
+   "feasible",
+   "workable",
+   "practical"
+  ],
+  "ex": "Solar energy is a viable alternative to fossil fuels.",
+  "exTr": "Güneş enerjisi fosil yakıtlara uygulanabilir bir alternatiftir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "solar energy panels sun"
+ },
+ {
+  "w": "vital",
+  "ipa": "/ˈvaɪtl/",
+  "pos": "sıfat",
+  "tr": "hayati, çok önemli",
+  "syn": [
+   "essential",
+   "crucial",
+   "critical"
+  ],
+  "ex": "Bees play a vital role in pollination.",
+  "exTr": "Arılar tozlaşmada hayati bir rol oynar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bee pollinating flower"
+ },
+ {
+  "w": "vulnerable",
+  "ipa": "/ˈvʌlnərəbl/",
+  "pos": "sıfat",
+  "tr": "savunmasız, korunmasız",
+  "syn": [
+   "defenceless",
+   "exposed",
+   "susceptible"
+  ],
+  "ex": "Elderly people are vulnerable to heat waves.",
+  "exTr": "Yaşlılar sıcak hava dalgalarına karşı savunmasızdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "elderly person window"
+ },
+ {
+  "w": "whereas",
+  "ipa": "/ˌwerˈæz/",
+  "pos": "bağlaç",
+  "tr": "oysa, -iken",
+  "syn": [
+   "while",
+   "but",
+   "on the other hand"
+  ],
+  "ex": "Some people prefer coffee, whereas others prefer tea.",
+  "exTr": "Bazı insanlar kahveyi tercih ederken diğerleri çayı tercih eder.",
+  "cat": "academic",
+  "f": 3,
+  "img": "coffee and tea cups"
+ },
+ {
+  "w": "nevertheless",
+  "ipa": "/ˌnevərðəˈles/",
+  "pos": "zarf",
+  "tr": "yine de, buna rağmen",
+  "syn": [
+   "however",
+   "nonetheless",
+   "even so"
+  ],
+  "ex": "The task was difficult; nevertheless, they finished it.",
+  "exTr": "Görev zordu; yine de onu bitirdiler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "marathon runner tired"
+ },
+ {
+  "w": "furthermore",
+  "ipa": "/ˌfɜːrðərˈmɔːr/",
+  "pos": "zarf",
+  "tr": "ayrıca, üstelik",
+  "syn": [
+   "moreover",
+   "in addition",
+   "besides"
+  ],
+  "ex": "The method is cheap; furthermore, it is safe.",
+  "exTr": "Yöntem ucuz; üstelik güvenli.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stairs going up"
+ },
+ {
+  "w": "hence",
+  "ipa": "/hens/",
+  "pos": "zarf",
+  "tr": "bu nedenle, dolayısıyla",
+  "syn": [
+   "therefore",
+   "thus",
+   "consequently"
+  ],
+  "ex": "The sample was small; hence, the results are uncertain.",
+  "exTr": "Örneklem küçüktü; bu nedenle sonuçlar belirsiz.",
+  "cat": "academic",
+  "f": 3,
+  "img": "domino chain reaction"
+ },
+ {
+  "w": "albeit",
+  "ipa": "/ˌɔːlˈbiːɪt/",
+  "pos": "bağlaç",
+  "tr": "-se de, olmasına rağmen",
+  "syn": [
+   "although",
+   "though",
+   "even if"
+  ],
+  "ex": "The economy is growing, albeit slowly.",
+  "exTr": "Ekonomi yavaş da olsa büyüyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "snail slow"
+ },
+ {
+  "w": "provided that",
+  "ipa": "/prəˈvaɪdɪd ðæt/",
+  "pos": "bağlaç",
+  "tr": "-mek şartıyla",
+  "syn": [
+   "as long as",
+   "on condition that",
+   "if"
+  ],
+  "ex": "You can borrow the book provided that you return it.",
+  "exTr": "Geri getirmen şartıyla kitabı ödünç alabilirsin.",
+  "cat": "academic",
+  "f": 3,
+  "img": "library book"
+ },
+ {
+  "w": "in spite of",
+  "ipa": "/ɪn spaɪt əv/",
+  "pos": "edat",
+  "tr": "-e rağmen",
+  "syn": [
+   "despite",
+   "notwithstanding",
+   "regardless of"
+  ],
+  "ex": "In spite of the rain, the match continued.",
+  "exTr": "Yağmura rağmen maç devam etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "football in rain"
+ },
+ {
+  "w": "account for",
+  "ipa": "/əˈkaʊnt fɔːr/",
+  "pos": "fiil",
+  "tr": "açıklamak; (oranını) oluşturmak",
+  "syn": [
+   "explain",
+   "constitute",
+   "make up"
+  ],
+  "ex": "Women account for 60% of university graduates.",
+  "exTr": "Kadınlar üniversite mezunlarının %60'ını oluşturuyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "graduation caps"
+ },
+ {
+  "w": "bring about",
+  "ipa": "/brɪŋ əˈbaʊt/",
+  "pos": "fiil",
+  "tr": "neden olmak, yol açmak",
+  "syn": [
+   "cause",
+   "lead to",
+   "produce"
+  ],
+  "ex": "The internet brought about huge social changes.",
+  "exTr": "İnternet büyük toplumsal değişikliklere yol açtı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "crowd city change"
+ },
+ {
+  "w": "break down",
+  "ipa": "/breɪk daʊn/",
+  "pos": "fiil",
+  "tr": "bozulmak; parçalamak, ayrıştırmak",
+  "syn": [
+   "fail",
+   "decompose",
+   "collapse"
+  ],
+  "ex": "Enzymes break down food in the stomach.",
+  "exTr": "Enzimler midede besinleri parçalar.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "broken down car"
+ },
+ {
+  "w": "break out",
+  "ipa": "/breɪk aʊt/",
+  "pos": "fiil",
+  "tr": "(savaş, yangın, salgın) patlak vermek",
+  "syn": [
+   "erupt",
+   "start suddenly",
+   "flare up"
+  ],
+  "ex": "A fire broke out in the old factory.",
+  "exTr": "Eski fabrikada yangın çıktı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "fire flames night"
+ },
+ {
+  "w": "bring up",
+  "ipa": "/brɪŋ ʌp/",
+  "pos": "fiil",
+  "tr": "yetiştirmek; (konu) açmak",
+  "syn": [
+   "raise",
+   "rear; mention"
+  ],
+  "ex": "She was brought up by her grandparents.",
+  "exTr": "O, büyükanne ve büyükbabası tarafından yetiştirildi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "grandparents with child"
+ },
+ {
+  "w": "call off",
+  "ipa": "/kɔːl ɔːf/",
+  "pos": "fiil",
+  "tr": "iptal etmek",
+  "syn": [
+   "cancel",
+   "abandon",
+   "scrap"
+  ],
+  "ex": "The match was called off due to heavy snow.",
+  "exTr": "Maç yoğun kar nedeniyle iptal edildi.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "snowy empty stadium"
+ },
+ {
+  "w": "carry out",
+  "ipa": "/ˈkæri aʊt/",
+  "pos": "fiil",
+  "tr": "yürütmek, gerçekleştirmek",
+  "syn": [
+   "conduct",
+   "perform",
+   "execute"
+  ],
+  "ex": "Researchers carried out experiments on mice.",
+  "exTr": "Araştırmacılar fareler üzerinde deneyler yürüttü.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "scientist experiment lab"
+ },
+ {
+  "w": "come up with",
+  "ipa": "/kʌm ʌp wɪð/",
+  "pos": "fiil",
+  "tr": "(fikir, çözüm) bulmak, ortaya atmak",
+  "syn": [
+   "devise",
+   "think of",
+   "propose"
+  ],
+  "ex": "Engineers came up with a brilliant solution.",
+  "exTr": "Mühendisler parlak bir çözüm buldu.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "light bulb idea glowing"
+ },
+ {
+  "w": "cope with",
+  "ipa": "/koʊp wɪð/",
+  "pos": "fiil",
+  "tr": "başa çıkmak",
+  "syn": [
+   "deal with",
+   "handle",
+   "manage"
+  ],
+  "ex": "Many people find it hard to cope with stress.",
+  "exTr": "Birçok insan stresle başa çıkmakta zorlanıyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "meditation calm"
+ },
+ {
+  "w": "cut down on",
+  "ipa": "/kʌt daʊn ɑːn/",
+  "pos": "fiil",
+  "tr": "(tüketimi) azaltmak",
+  "syn": [
+   "reduce",
+   "decrease",
+   "lessen"
+  ],
+  "ex": "Doctors advise us to cut down on sugar.",
+  "exTr": "Doktorlar şekeri azaltmamızı tavsiye ediyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "sugar spoon"
+ },
+ {
+  "w": "deal with",
+  "ipa": "/diːl wɪð/",
+  "pos": "fiil",
+  "tr": "ilgilenmek, ele almak, başa çıkmak",
+  "syn": [
+   "handle",
+   "tackle",
+   "address"
+  ],
+  "ex": "The book deals with environmental problems.",
+  "exTr": "Kitap çevre sorunlarını ele alıyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "open book nature"
+ },
+ {
+  "w": "die out",
+  "ipa": "/daɪ aʊt/",
+  "pos": "fiil",
+  "tr": "(nesli) tükenmek, yok olmak",
+  "syn": [
+   "become extinct",
+   "vanish",
+   "disappear"
+  ],
+  "ex": "Many species may die out within a century.",
+  "exTr": "Birçok türün nesli bir yüzyıl içinde tükenebilir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "endangered tiger"
+ },
+ {
+  "w": "do away with",
+  "ipa": "/duː əˈweɪ wɪð/",
+  "pos": "fiil",
+  "tr": "ortadan kaldırmak, son vermek",
+  "syn": [
+   "abolish",
+   "eliminate",
+   "get rid of"
+  ],
+  "ex": "Many schools have done away with uniforms.",
+  "exTr": "Pek çok okul üniformayı kaldırdı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "school hallway"
+ },
+ {
+  "w": "draw up",
+  "ipa": "/drɔː ʌp/",
+  "pos": "fiil",
+  "tr": "(plan, belge) hazırlamak",
+  "syn": [
+   "prepare",
+   "draft",
+   "formulate"
+  ],
+  "ex": "The lawyers drew up a new contract.",
+  "exTr": "Avukatlar yeni bir sözleşme hazırladı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "contract signing desk"
+ },
+ {
+  "w": "figure out",
+  "ipa": "/ˈfɪɡjər aʊt/",
+  "pos": "fiil",
+  "tr": "anlamak, çözmek",
+  "syn": [
+   "work out",
+   "understand",
+   "solve"
+  ],
+  "ex": "Scientists are trying to figure out how the brain stores memories.",
+  "exTr": "Bilim insanları beynin anıları nasıl depoladığını anlamaya çalışıyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "rubik cube"
+ },
+ {
+  "w": "give up",
+  "ipa": "/ɡɪv ʌp/",
+  "pos": "fiil",
+  "tr": "vazgeçmek, bırakmak",
+  "syn": [
+   "quit",
+   "abandon",
+   "stop"
+  ],
+  "ex": "He gave up smoking last year.",
+  "exTr": "Geçen yıl sigarayı bıraktı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "broken cigarette"
+ },
+ {
+  "w": "go through",
+  "ipa": "/ɡoʊ θruː/",
+  "pos": "fiil",
+  "tr": "yaşamak, geçirmek; incelemek",
+  "syn": [
+   "experience",
+   "undergo; examine"
+  ],
+  "ex": "The country went through a severe economic crisis.",
+  "exTr": "Ülke ciddi bir ekonomik kriz yaşadı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "stormy sea boat"
+ },
+ {
+  "w": "hold back",
+  "ipa": "/hoʊld bæk/",
+  "pos": "fiil",
+  "tr": "engellemek, geri tutmak",
+  "syn": [
+   "restrain",
+   "hinder",
+   "suppress"
+  ],
+  "ex": "Lack of investment is holding back growth.",
+  "exTr": "Yatırım eksikliği büyümeyi engelliyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "dam water reservoir"
+ },
+ {
+  "w": "keep up with",
+  "ipa": "/kiːp ʌp wɪð/",
+  "pos": "fiil",
+  "tr": "ayak uydurmak, yetişmek",
+  "syn": [
+   "keep pace with",
+   "follow",
+   "match"
+  ],
+  "ex": "It is hard to keep up with new technology.",
+  "exTr": "Yeni teknolojiye ayak uydurmak zor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "runners racing"
+ },
+ {
+  "w": "lay off",
+  "ipa": "/leɪ ɔːf/",
+  "pos": "fiil",
+  "tr": "işten çıkarmak",
+  "syn": [
+   "dismiss",
+   "make redundant",
+   "fire"
+  ],
+  "ex": "The company laid off 500 workers.",
+  "exTr": "Şirket 500 işçiyi işten çıkardı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "empty office desks"
+ },
+ {
+  "w": "lead to",
+  "ipa": "/liːd tuː/",
+  "pos": "fiil",
+  "tr": "yol açmak, neden olmak",
+  "syn": [
+   "cause",
+   "result in",
+   "bring about"
+  ],
+  "ex": "Poor diet can lead to heart disease.",
+  "exTr": "Kötü beslenme kalp hastalığına yol açabilir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "fast food burger"
+ },
+ {
+  "w": "look into",
+  "ipa": "/lʊk ˈɪntuː/",
+  "pos": "fiil",
+  "tr": "araştırmak, incelemek",
+  "syn": [
+   "investigate",
+   "examine",
+   "explore"
+  ],
+  "ex": "The police are looking into the accident.",
+  "exTr": "Polis kazayı araştırıyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "magnifying glass"
+ },
+ {
+  "w": "make up",
+  "ipa": "/meɪk ʌp/",
+  "pos": "fiil",
+  "tr": "oluşturmak; uydurmak",
+  "syn": [
+   "constitute",
+   "form; invent"
+  ],
+  "ex": "Water makes up about 60% of the human body.",
+  "exTr": "Su insan vücudunun yaklaşık %60'ını oluşturur.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "water glass pouring"
+ },
+ {
+  "w": "make up for",
+  "ipa": "/meɪk ʌp fɔːr/",
+  "pos": "fiil",
+  "tr": "telafi etmek",
+  "syn": [
+   "compensate for",
+   "offset",
+   "redeem"
+  ],
+  "ex": "Nothing can make up for lost time.",
+  "exTr": "Hiçbir şey kaybedilen zamanı telafi edemez.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "old clock"
+ },
+ {
+  "w": "phase out",
+  "ipa": "/feɪz aʊt/",
+  "pos": "fiil",
+  "tr": "aşamalı olarak kaldırmak",
+  "syn": [
+   "gradually remove",
+   "discontinue"
+  ],
+  "ex": "Many countries plan to phase out coal power.",
+  "exTr": "Birçok ülke kömür enerjisini aşamalı olarak kaldırmayı planlıyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "coal power plant"
+ },
+ {
+  "w": "point out",
+  "ipa": "/pɔɪnt aʊt/",
+  "pos": "fiil",
+  "tr": "belirtmek, dikkat çekmek",
+  "syn": [
+   "indicate",
+   "mention",
+   "highlight"
+  ],
+  "ex": "The author points out several weaknesses in the theory.",
+  "exTr": "Yazar teoride birkaç zayıflığa dikkat çekiyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "pointing finger map"
+ },
+ {
+  "w": "put forward",
+  "ipa": "/pʊt ˈfɔːrwərd/",
+  "pos": "fiil",
+  "tr": "(fikir, teori) öne sürmek",
+  "syn": [
+   "propose",
+   "suggest",
+   "advance"
+  ],
+  "ex": "Darwin put forward the theory of evolution.",
+  "exTr": "Darwin evrim teorisini öne sürdü.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "galapagos tortoise"
+ },
+ {
+  "w": "put off",
+  "ipa": "/pʊt ɔːf/",
+  "pos": "fiil",
+  "tr": "ertelemek",
+  "syn": [
+   "postpone",
+   "delay",
+   "defer"
+  ],
+  "ex": "Never put off until tomorrow what you can do today.",
+  "exTr": "Bugün yapabileceğini asla yarına erteleme.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "calendar planner"
+ },
+ {
+  "w": "put out",
+  "ipa": "/pʊt aʊt/",
+  "pos": "fiil",
+  "tr": "(ateş) söndürmek",
+  "syn": [
+   "extinguish",
+   "quench"
+  ],
+  "ex": "Firefighters put out the fire within an hour.",
+  "exTr": "İtfaiyeciler yangını bir saat içinde söndürdü.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "firefighter hose"
+ },
+ {
+  "w": "rely on",
+  "ipa": "/rɪˈlaɪ ɑːn/",
+  "pos": "fiil",
+  "tr": "güvenmek, bağlı olmak",
+  "syn": [
+   "depend on",
+   "count on",
+   "trust"
+  ],
+  "ex": "Many farmers rely on rainfall.",
+  "exTr": "Birçok çiftçi yağışa bağlıdır.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "farmer field rain"
+ },
+ {
+  "w": "result in",
+  "ipa": "/rɪˈzʌlt ɪn/",
+  "pos": "fiil",
+  "tr": "ile sonuçlanmak",
+  "syn": [
+   "lead to",
+   "cause",
+   "bring about"
+  ],
+  "ex": "The flood resulted in the loss of many homes.",
+  "exTr": "Sel, pek çok evin kaybıyla sonuçlandı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "flooded houses"
+ },
+ {
+  "w": "rule out",
+  "ipa": "/ruːl aʊt/",
+  "pos": "fiil",
+  "tr": "olasılık dışı bırakmak, elemek",
+  "syn": [
+   "exclude",
+   "eliminate",
+   "dismiss"
+  ],
+  "ex": "Doctors ruled out the possibility of infection.",
+  "exTr": "Doktorlar enfeksiyon ihtimalini dışladı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "doctor xray"
+ },
+ {
+  "w": "run out of",
+  "ipa": "/rʌn aʊt əv/",
+  "pos": "fiil",
+  "tr": "tükenmek, bitmek",
+  "syn": [
+   "use up",
+   "exhaust",
+   "be out of"
+  ],
+  "ex": "The world may run out of oil one day.",
+  "exTr": "Dünyanın petrolü bir gün tükenebilir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "oil pump jack"
+ },
+ {
+  "w": "set up",
+  "ipa": "/set ʌp/",
+  "pos": "fiil",
+  "tr": "kurmak",
+  "syn": [
+   "establish",
+   "found",
+   "create"
+  ],
+  "ex": "The organization was set up in 1945.",
+  "exTr": "Örgüt 1945'te kuruldu.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "tent camping setup"
+ },
+ {
+  "w": "stem from",
+  "ipa": "/stem frʌm/",
+  "pos": "fiil",
+  "tr": "kaynaklanmak",
+  "syn": [
+   "arise from",
+   "originate in",
+   "derive from"
+  ],
+  "ex": "Many health problems stem from poor sleep.",
+  "exTr": "Birçok sağlık sorunu kötü uykudan kaynaklanır.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "tree stem roots"
+ },
+ {
+  "w": "take over",
+  "ipa": "/teɪk ˈoʊvər/",
+  "pos": "fiil",
+  "tr": "devralmak, ele geçirmek",
+  "syn": [
+   "assume control",
+   "acquire",
+   "seize"
+  ],
+  "ex": "Robots may take over many jobs in the future.",
+  "exTr": "Robotlar gelecekte birçok işi devralabilir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "robot arm factory"
+ },
+ {
+  "w": "take up",
+  "ipa": "/teɪk ʌp/",
+  "pos": "fiil",
+  "tr": "(hobi vb.) başlamak; (yer, zaman) kaplamak",
+  "syn": [
+   "start",
+   "begin; occupy"
+  ],
+  "ex": "She took up painting after retirement.",
+  "exTr": "Emekli olduktan sonra resim yapmaya başladı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "painting easel"
+ },
+ {
+  "w": "turn down",
+  "ipa": "/tɜːrn daʊn/",
+  "pos": "fiil",
+  "tr": "reddetmek; (sesi) kısmak",
+  "syn": [
+   "reject",
+   "refuse",
+   "decline"
+  ],
+  "ex": "He turned down the job offer.",
+  "exTr": "İş teklifini reddetti.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "rejected letter"
+ },
+ {
+  "w": "turn into",
+  "ipa": "/tɜːrn ˈɪntuː/",
+  "pos": "fiil",
+  "tr": "-e dönüşmek",
+  "syn": [
+   "become",
+   "change into",
+   "transform"
+  ],
+  "ex": "Caterpillars turn into butterflies.",
+  "exTr": "Tırtıllar kelebeğe dönüşür.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "caterpillar butterfly"
+ },
+ {
+  "w": "wipe out",
+  "ipa": "/waɪp aʊt/",
+  "pos": "fiil",
+  "tr": "yok etmek, silip süpürmek",
+  "syn": [
+   "destroy",
+   "eradicate",
+   "annihilate"
+  ],
+  "ex": "An asteroid wiped out the dinosaurs.",
+  "exTr": "Bir asteroit dinozorları yok etti.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "asteroid impact"
+ },
+ {
+  "w": "work out",
+  "ipa": "/wɜːrk aʊt/",
+  "pos": "fiil",
+  "tr": "hesaplamak, çözmek; spor yapmak",
+  "syn": [
+   "calculate",
+   "solve; exercise"
+  ],
+  "ex": "Can you work out the answer to this problem?",
+  "exTr": "Bu problemin cevabını çözebilir misin?",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "math equations chalkboard"
+ },
+ {
+  "w": "set off",
+  "ipa": "/set ɔːf/",
+  "pos": "fiil",
+  "tr": "yola çıkmak; tetiklemek",
+  "syn": [
+   "depart",
+   "leave; trigger"
+  ],
+  "ex": "The explorers set off at dawn.",
+  "exTr": "Kâşifler şafakta yola çıktı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "hiker dawn mountain"
+ },
+ {
+  "w": "give off",
+  "ipa": "/ɡɪv ɔːf/",
+  "pos": "fiil",
+  "tr": "(ısı, ışık, koku) yaymak",
+  "syn": [
+   "emit",
+   "release",
+   "produce"
+  ],
+  "ex": "Fireflies give off light at night.",
+  "exTr": "Ateşböcekleri geceleri ışık yayar.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "fireflies night"
+ },
+ {
+  "w": "take in",
+  "ipa": "/teɪk ɪn/",
+  "pos": "fiil",
+  "tr": "almak, emmek; anlamak",
+  "syn": [
+   "absorb",
+   "consume; understand"
+  ],
+  "ex": "Plants take in carbon dioxide.",
+  "exTr": "Bitkiler karbondioksit alır.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "green leaves forest"
+ },
+ {
+  "w": "give rise to",
+  "ipa": "/ɡɪv raɪz tuː/",
+  "pos": "fiil",
+  "tr": "yol açmak, doğurmak",
+  "syn": [
+   "cause",
+   "produce",
+   "lead to"
+  ],
+  "ex": "The discovery gave rise to a new industry.",
+  "exTr": "Keşif yeni bir endüstrinin doğmasına yol açtı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "sunrise city industry"
+ },
+ {
+  "w": "look up to",
+  "ipa": "/lʊk ʌp tuː/",
+  "pos": "fiil",
+  "tr": "saygı duymak, örnek almak",
+  "syn": [
+   "admire",
+   "respect",
+   "idolize"
+  ],
+  "ex": "Children often look up to their teachers.",
+  "exTr": "Çocuklar sıklıkla öğretmenlerini örnek alır.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "child looking up"
+ },
+ {
+  "w": "put up with",
+  "ipa": "/pʊt ʌp wɪð/",
+  "pos": "fiil",
+  "tr": "katlanmak, tahammül etmek",
+  "syn": [
+   "tolerate",
+   "endure",
+   "bear"
+  ],
+  "ex": "I can't put up with this noise any longer.",
+  "exTr": "Bu gürültüye artık katlanamıyorum.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "noisy traffic city"
+ },
+ {
+  "w": "come across",
+  "ipa": "/kʌm əˈkrɔːs/",
+  "pos": "fiil",
+  "tr": "rastlamak, karşılaşmak",
+  "syn": [
+   "encounter",
+   "find",
+   "run into"
+  ],
+  "ex": "Archaeologists came across an ancient tomb.",
+  "exTr": "Arkeologlar eski bir mezara rastladı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "archaeology excavation"
+ },
+ {
+  "w": "get rid of",
+  "ipa": "/ɡet rɪd əv/",
+  "pos": "fiil",
+  "tr": "kurtulmak, başından atmak",
+  "syn": [
+   "eliminate",
+   "remove",
+   "dispose of"
+  ],
+  "ex": "We must get rid of plastic waste.",
+  "exTr": "Plastik atıklardan kurtulmalıyız.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "plastic waste beach"
+ },
+ {
+  "w": "hand in",
+  "ipa": "/hænd ɪn/",
+  "pos": "fiil",
+  "tr": "teslim etmek",
+  "syn": [
+   "submit",
+   "turn in",
+   "deliver"
+  ],
+  "ex": "Students must hand in their essays by Friday.",
+  "exTr": "Öğrenciler makalelerini cuma gününe kadar teslim etmeli.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "student handing paper"
+ },
+ {
+  "w": "bring in",
+  "ipa": "/brɪŋ ɪn/",
+  "pos": "fiil",
+  "tr": "(yasa vb.) getirmek, yürürlüğe koymak",
+  "syn": [
+   "introduce",
+   "institute",
+   "launch"
+  ],
+  "ex": "The government brought in new laws on recycling.",
+  "exTr": "Hükümet geri dönüşümle ilgili yeni yasalar getirdi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "recycling bins"
+ },
+ {
+  "w": "fall behind",
+  "ipa": "/fɔːl bɪˈhaɪnd/",
+  "pos": "fiil",
+  "tr": "geride kalmak",
+  "syn": [
+   "lag",
+   "trail",
+   "drop back"
+  ],
+  "ex": "He fell behind in his studies after the illness.",
+  "exTr": "Hastalıktan sonra derslerinde geride kaldı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "last runner race"
+ },
+ {
+  "w": "pass away",
+  "ipa": "/pæs əˈweɪ/",
+  "pos": "fiil",
+  "tr": "vefat etmek",
+  "syn": [
+   "die",
+   "pass on"
+  ],
+  "ex": "The famous physicist passed away at the age of 76.",
+  "exTr": "Ünlü fizikçi 76 yaşında vefat etti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "candle memorial"
+ },
+ {
+  "w": "depend on",
+  "ipa": "/dɪˈpend ɑːn/",
+  "pos": "fiil",
+  "tr": "-e bağlı olmak",
+  "syn": [
+   "rely on",
+   "be determined by"
+  ],
+  "ex": "Success depends on hard work.",
+  "exTr": "Başarı sıkı çalışmaya bağlıdır.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "climbing rope"
+ },
+ {
+  "w": "photosynthesis",
+  "ipa": "/ˌfoʊtoʊˈsɪnθəsɪs/",
+  "pos": "isim",
+  "tr": "fotosentez",
+  "syn": [],
+  "ex": "Photosynthesis converts light energy into chemical energy.",
+  "exTr": "Fotosentez ışık enerjisini kimyasal enerjiye dönüştürür.",
+  "cat": "science",
+  "f": 3,
+  "img": "green leaf sunlight macro"
+ },
+ {
+  "w": "molecule",
+  "ipa": "/ˈmɑːlɪkjuːl/",
+  "pos": "isim",
+  "tr": "molekül",
+  "syn": [
+   "particle"
+  ],
+  "ex": "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+  "exTr": "Bir su molekülü iki hidrojen ve bir oksijen atomundan oluşur.",
+  "cat": "science",
+  "f": 3,
+  "img": "molecule model"
+ },
+ {
+  "w": "atom",
+  "ipa": "/ˈætəm/",
+  "pos": "isim",
+  "tr": "atom",
+  "syn": [
+   "particle"
+  ],
+  "ex": "Everything around us is made of atoms.",
+  "exTr": "Etrafımızdaki her şey atomlardan oluşur.",
+  "cat": "science",
+  "f": 3,
+  "img": "atom abstract light"
+ },
+ {
+  "w": "cell",
+  "ipa": "/sel/",
+  "pos": "isim",
+  "tr": "hücre",
+  "syn": [],
+  "ex": "The cell is the basic unit of life.",
+  "exTr": "Hücre yaşamın temel birimidir.",
+  "cat": "science",
+  "f": 3,
+  "img": "cells microscope"
+ },
+ {
+  "w": "organism",
+  "ipa": "/ˈɔːrɡənɪzəm/",
+  "pos": "isim",
+  "tr": "organizma, canlı",
+  "syn": [
+   "living thing",
+   "creature"
+  ],
+  "ex": "Bacteria are single-celled organisms.",
+  "exTr": "Bakteriler tek hücreli organizmalardır.",
+  "cat": "science",
+  "f": 3,
+  "img": "microorganism microscope"
+ },
+ {
+  "w": "species",
+  "ipa": "/ˈspiːʃiːz/",
+  "pos": "isim",
+  "tr": "tür",
+  "syn": [
+   "kind",
+   "type",
+   "breed"
+  ],
+  "ex": "Thousands of species are threatened with extinction.",
+  "exTr": "Binlerce türün nesli tükenme tehdidi altında.",
+  "cat": "science",
+  "f": 3,
+  "img": "wildlife jungle animals"
+ },
+ {
+  "w": "evolution",
+  "ipa": "/ˌevəˈluːʃn/",
+  "pos": "isim",
+  "tr": "evrim",
+  "syn": [
+   "development",
+   "progression"
+  ],
+  "ex": "Evolution explains the diversity of life on Earth.",
+  "exTr": "Evrim, Dünya'daki yaşam çeşitliliğini açıklar.",
+  "cat": "science",
+  "f": 3,
+  "img": "fossil ammonite"
+ },
+ {
+  "w": "gene",
+  "ipa": "/dʒiːn/",
+  "pos": "isim",
+  "tr": "gen",
+  "syn": [],
+  "ex": "Eye colour is determined by genes.",
+  "exTr": "Göz rengi genler tarafından belirlenir.",
+  "cat": "science",
+  "f": 3,
+  "img": "human eye closeup"
+ },
+ {
+  "w": "mutation",
+  "ipa": "/mjuːˈteɪʃn/",
+  "pos": "isim",
+  "tr": "mutasyon, değişinim",
+  "syn": [
+   "alteration",
+   "variation"
+  ],
+  "ex": "A single mutation can cause a genetic disease.",
+  "exTr": "Tek bir mutasyon genetik bir hastalığa neden olabilir.",
+  "cat": "science",
+  "f": 3,
+  "img": "dna helix"
+ },
+ {
+  "w": "chromosome",
+  "ipa": "/ˈkroʊməsoʊm/",
+  "pos": "isim",
+  "tr": "kromozom",
+  "syn": [],
+  "ex": "Humans have 46 chromosomes in each cell.",
+  "exTr": "İnsanların her hücresinde 46 kromozom bulunur.",
+  "cat": "science",
+  "f": 2,
+  "img": "dna strand"
+ },
+ {
+  "w": "enzyme",
+  "ipa": "/ˈenzaɪm/",
+  "pos": "isim",
+  "tr": "enzim",
+  "syn": [
+   "catalyst"
+  ],
+  "ex": "Enzymes speed up chemical reactions in the body.",
+  "exTr": "Enzimler vücuttaki kimyasal tepkimeleri hızlandırır.",
+  "cat": "science",
+  "f": 3,
+  "img": "biology lab"
+ },
+ {
+  "w": "protein",
+  "ipa": "/ˈproʊtiːn/",
+  "pos": "isim",
+  "tr": "protein",
+  "syn": [],
+  "ex": "Meat, eggs and beans are rich in protein.",
+  "exTr": "Et, yumurta ve fasulye protein açısından zengindir.",
+  "cat": "science",
+  "f": 3,
+  "img": "eggs beans food"
+ },
+ {
+  "w": "bacteria",
+  "ipa": "/bækˈtɪriə/",
+  "pos": "isim",
+  "tr": "bakteriler",
+  "syn": [
+   "microbes",
+   "germs"
+  ],
+  "ex": "Some bacteria are beneficial to human health.",
+  "exTr": "Bazı bakteriler insan sağlığına faydalıdır.",
+  "cat": "science",
+  "f": 3,
+  "img": "bacteria microscope"
+ },
+ {
+  "w": "virus",
+  "ipa": "/ˈvaɪrəs/",
+  "pos": "isim",
+  "tr": "virüs",
+  "syn": [
+   "pathogen"
+  ],
+  "ex": "A virus can only reproduce inside a host cell.",
+  "exTr": "Bir virüs yalnızca konak hücre içinde çoğalabilir.",
+  "cat": "science",
+  "f": 3,
+  "img": "virus 3d"
+ },
+ {
+  "w": "immune system",
+  "ipa": "/ɪˈmjuːn ˈsɪstəm/",
+  "pos": "isim",
+  "tr": "bağışıklık sistemi",
+  "syn": [
+   "body's defences"
+  ],
+  "ex": "A healthy diet strengthens the immune system.",
+  "exTr": "Sağlıklı beslenme bağışıklık sistemini güçlendirir.",
+  "cat": "science",
+  "f": 3,
+  "img": "fresh fruit vegetables"
+ },
+ {
+  "w": "metabolism",
+  "ipa": "/məˈtæbəlɪzəm/",
+  "pos": "isim",
+  "tr": "metabolizma",
+  "syn": [],
+  "ex": "Exercise can speed up your metabolism.",
+  "exTr": "Egzersiz metabolizmanızı hızlandırabilir.",
+  "cat": "science",
+  "f": 3,
+  "img": "fitness workout"
+ },
+ {
+  "w": "hormone",
+  "ipa": "/ˈhɔːrmoʊn/",
+  "pos": "isim",
+  "tr": "hormon",
+  "syn": [],
+  "ex": "Insulin is a hormone that controls blood sugar.",
+  "exTr": "İnsülin kan şekerini kontrol eden bir hormondur.",
+  "cat": "science",
+  "f": 2,
+  "img": "blood sugar test"
+ },
+ {
+  "w": "neuron",
+  "ipa": "/ˈnʊrɑːn/",
+  "pos": "isim",
+  "tr": "nöron, sinir hücresi",
+  "syn": [
+   "nerve cell"
+  ],
+  "ex": "Neurons transmit signals throughout the body.",
+  "exTr": "Nöronlar vücut boyunca sinyal iletir.",
+  "cat": "science",
+  "f": 3,
+  "img": "neuron network glowing"
+ },
+ {
+  "w": "tissue",
+  "ipa": "/ˈtɪʃuː/",
+  "pos": "isim",
+  "tr": "doku",
+  "syn": [],
+  "ex": "Muscle tissue can repair itself after injury.",
+  "exTr": "Kas dokusu yaralanmadan sonra kendini onarabilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "muscle athlete"
+ },
+ {
+  "w": "organ",
+  "ipa": "/ˈɔːrɡən/",
+  "pos": "isim",
+  "tr": "organ",
+  "syn": [],
+  "ex": "The liver is the largest internal organ.",
+  "exTr": "Karaciğer en büyük iç organdır.",
+  "cat": "science",
+  "f": 2,
+  "img": "anatomy model"
+ },
+ {
+  "w": "ecosystem",
+  "ipa": "/ˈiːkoʊsɪstəm/",
+  "pos": "isim",
+  "tr": "ekosistem",
+  "syn": [
+   "environment",
+   "habitat"
+  ],
+  "ex": "Wetlands are important ecosystems for birds.",
+  "exTr": "Sulak alanlar kuşlar için önemli ekosistemlerdir.",
+  "cat": "science",
+  "f": 3,
+  "img": "wetland birds"
+ },
+ {
+  "w": "habitat",
+  "ipa": "/ˈhæbɪtæt/",
+  "pos": "isim",
+  "tr": "yaşam alanı, habitat",
+  "syn": [
+   "home",
+   "environment",
+   "territory"
+  ],
+  "ex": "Pandas live in a mountain forest habitat.",
+  "exTr": "Pandalar dağlık orman habitatında yaşar.",
+  "cat": "science",
+  "f": 3,
+  "img": "bamboo forest"
+ },
+ {
+  "w": "biodiversity",
+  "ipa": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+  "pos": "isim",
+  "tr": "biyolojik çeşitlilik",
+  "syn": [],
+  "ex": "Rainforests have the highest biodiversity on Earth.",
+  "exTr": "Yağmur ormanları Dünya'daki en yüksek biyolojik çeşitliliğe sahiptir.",
+  "cat": "science",
+  "f": 3,
+  "img": "rainforest"
+ },
+ {
+  "w": "predator",
+  "ipa": "/ˈpredətər/",
+  "pos": "isim",
+  "tr": "yırtıcı, avcı hayvan",
+  "syn": [
+   "hunter",
+   "carnivore"
+  ],
+  "ex": "Sharks are top predators in the ocean.",
+  "exTr": "Köpekbalıkları okyanusun en üst düzey yırtıcılarıdır.",
+  "cat": "science",
+  "f": 3,
+  "img": "shark underwater"
+ },
+ {
+  "w": "prey",
+  "ipa": "/preɪ/",
+  "pos": "isim",
+  "tr": "av",
+  "syn": [
+   "quarry",
+   "victim"
+  ],
+  "ex": "The eagle spotted its prey from the sky.",
+  "exTr": "Kartal avını gökyüzünden fark etti.",
+  "cat": "science",
+  "f": 2,
+  "img": "eagle flying"
+ },
+ {
+  "w": "pollination",
+  "ipa": "/ˌpɑːləˈneɪʃn/",
+  "pos": "isim",
+  "tr": "tozlaşma",
+  "syn": [],
+  "ex": "Many crops depend on pollination by bees.",
+  "exTr": "Pek çok ürün arıların tozlaşmasına bağlıdır.",
+  "cat": "science",
+  "f": 3,
+  "img": "bee pollen flower macro"
+ },
+ {
+  "w": "carbon dioxide",
+  "ipa": "/ˈkɑːrbən daɪˈɑːksaɪd/",
+  "pos": "isim",
+  "tr": "karbondioksit",
+  "syn": [
+   "CO2"
+  ],
+  "ex": "Burning fossil fuels releases carbon dioxide.",
+  "exTr": "Fosil yakıtları yakmak karbondioksit salar.",
+  "cat": "science",
+  "f": 3,
+  "img": "smoke stacks"
+ },
+ {
+  "w": "greenhouse effect",
+  "ipa": "/ˈɡriːnhaʊs ɪˈfekt/",
+  "pos": "isim",
+  "tr": "sera etkisi",
+  "syn": [],
+  "ex": "The greenhouse effect keeps the Earth warm.",
+  "exTr": "Sera etkisi Dünya'yı sıcak tutar.",
+  "cat": "science",
+  "f": 3,
+  "img": "greenhouse plants"
+ },
+ {
+  "w": "emission",
+  "ipa": "/ɪˈmɪʃn/",
+  "pos": "isim",
+  "tr": "salım, emisyon",
+  "syn": [
+   "release",
+   "discharge"
+  ],
+  "ex": "Car emissions contribute to air pollution.",
+  "exTr": "Araç emisyonları hava kirliliğine katkıda bulunur.",
+  "cat": "science",
+  "f": 3,
+  "img": "car exhaust traffic"
+ },
+ {
+  "w": "renewable",
+  "ipa": "/rɪˈnuːəbl/",
+  "pos": "sıfat",
+  "tr": "yenilenebilir",
+  "syn": [
+   "sustainable"
+  ],
+  "ex": "Renewable energy sources include wind and solar power.",
+  "exTr": "Yenilenebilir enerji kaynakları rüzgâr ve güneş enerjisini içerir.",
+  "cat": "science",
+  "f": 3,
+  "img": "wind farm sunset"
+ },
+ {
+  "w": "fossil fuel",
+  "ipa": "/ˈfɑːsl ˈfjuːəl/",
+  "pos": "isim",
+  "tr": "fosil yakıt",
+  "syn": [
+   "coal",
+   "oil",
+   "gas"
+  ],
+  "ex": "Coal and oil are fossil fuels.",
+  "exTr": "Kömür ve petrol fosil yakıtlardır.",
+  "cat": "science",
+  "f": 3,
+  "img": "oil rig"
+ },
+ {
+  "w": "radiation",
+  "ipa": "/ˌreɪdiˈeɪʃn/",
+  "pos": "isim",
+  "tr": "radyasyon, ışınım",
+  "syn": [
+   "emission",
+   "rays"
+  ],
+  "ex": "The sun emits ultraviolet radiation.",
+  "exTr": "Güneş ultraviyole radyasyon yayar.",
+  "cat": "science",
+  "f": 3,
+  "img": "sun rays"
+ },
+ {
+  "w": "gravity",
+  "ipa": "/ˈɡrævəti/",
+  "pos": "isim",
+  "tr": "yer çekimi, kütle çekimi",
+  "syn": [
+   "gravitation"
+  ],
+  "ex": "Gravity keeps the planets in orbit around the sun.",
+  "exTr": "Kütle çekimi gezegenleri güneş etrafındaki yörüngede tutar.",
+  "cat": "science",
+  "f": 3,
+  "img": "apple falling"
+ },
+ {
+  "w": "orbit",
+  "ipa": "/ˈɔːrbɪt/",
+  "pos": "isim / fiil",
+  "tr": "yörünge; yörüngede dönmek",
+  "syn": [
+   "revolve",
+   "circle"
+  ],
+  "ex": "The Moon orbits the Earth every 27 days.",
+  "exTr": "Ay her 27 günde bir Dünya'nın etrafında döner.",
+  "cat": "science",
+  "f": 3,
+  "img": "moon earth space"
+ },
+ {
+  "w": "velocity",
+  "ipa": "/vəˈlɑːsəti/",
+  "pos": "isim",
+  "tr": "hız (yönlü)",
+  "syn": [
+   "speed",
+   "pace"
+  ],
+  "ex": "Light travels at a constant velocity in a vacuum.",
+  "exTr": "Işık boşlukta sabit bir hızla yol alır.",
+  "cat": "science",
+  "f": 3,
+  "img": "light trails highway"
+ },
+ {
+  "w": "friction",
+  "ipa": "/ˈfrɪkʃn/",
+  "pos": "isim",
+  "tr": "sürtünme",
+  "syn": [
+   "rubbing",
+   "resistance"
+  ],
+  "ex": "Friction between the tyres and the road slows the car.",
+  "exTr": "Lastikler ile yol arasındaki sürtünme arabayı yavaşlatır.",
+  "cat": "science",
+  "f": 2,
+  "img": "car tires road"
+ },
+ {
+  "w": "magnetic field",
+  "ipa": "/mæɡˈnetɪk fiːld/",
+  "pos": "isim",
+  "tr": "manyetik alan",
+  "syn": [],
+  "ex": "The Earth's magnetic field protects us from solar wind.",
+  "exTr": "Dünya'nın manyetik alanı bizi güneş rüzgârından korur.",
+  "cat": "science",
+  "f": 3,
+  "img": "aurora borealis"
+ },
+ {
+  "w": "electron",
+  "ipa": "/ɪˈlektrɑːn/",
+  "pos": "isim",
+  "tr": "elektron",
+  "syn": [],
+  "ex": "Electrons carry a negative charge.",
+  "exTr": "Elektronlar negatif yük taşır.",
+  "cat": "science",
+  "f": 2,
+  "img": "electricity plasma"
+ },
+ {
+  "w": "wavelength",
+  "ipa": "/ˈweɪvleŋθ/",
+  "pos": "isim",
+  "tr": "dalga boyu",
+  "syn": [],
+  "ex": "Red light has a longer wavelength than blue light.",
+  "exTr": "Kırmızı ışığın dalga boyu mavi ışığınkinden daha uzundur.",
+  "cat": "science",
+  "f": 2,
+  "img": "prism rainbow light"
+ },
+ {
+  "w": "frequency",
+  "ipa": "/ˈfriːkwənsi/",
+  "pos": "isim",
+  "tr": "frekans; sıklık",
+  "syn": [
+   "rate",
+   "occurrence"
+  ],
+  "ex": "Dogs can hear sounds at a higher frequency than humans.",
+  "exTr": "Köpekler insanlardan daha yüksek frekanstaki sesleri duyabilir.",
+  "cat": "science",
+  "f": 3,
+  "img": "dog ears listening"
+ },
+ {
+  "w": "temperature",
+  "ipa": "/ˈtemprətʃər/",
+  "pos": "isim",
+  "tr": "sıcaklık",
+  "syn": [
+   "heat"
+  ],
+  "ex": "Water boils at a temperature of 100°C.",
+  "exTr": "Su 100°C sıcaklıkta kaynar.",
+  "cat": "science",
+  "f": 3,
+  "img": "thermometer"
+ },
+ {
+  "w": "pressure",
+  "ipa": "/ˈpreʃər/",
+  "pos": "isim",
+  "tr": "basınç",
+  "syn": [
+   "force",
+   "compression"
+  ],
+  "ex": "Air pressure decreases as altitude increases.",
+  "exTr": "Yükseklik arttıkça hava basıncı azalır.",
+  "cat": "science",
+  "f": 3,
+  "img": "high mountain peak"
+ },
+ {
+  "w": "density",
+  "ipa": "/ˈdensəti/",
+  "pos": "isim",
+  "tr": "yoğunluk",
+  "syn": [
+   "compactness",
+   "mass"
+  ],
+  "ex": "Ice floats because its density is lower than water's.",
+  "exTr": "Buz, yoğunluğu sudan düşük olduğu için yüzer.",
+  "cat": "science",
+  "f": 3,
+  "img": "ice cubes water"
+ },
+ {
+  "w": "compound",
+  "ipa": "/ˈkɑːmpaʊnd/",
+  "pos": "isim",
+  "tr": "bileşik",
+  "syn": [
+   "mixture",
+   "combination"
+  ],
+  "ex": "Salt is a compound of sodium and chlorine.",
+  "exTr": "Tuz, sodyum ve klordan oluşan bir bileşiktir.",
+  "cat": "science",
+  "f": 3,
+  "img": "salt crystals"
+ },
+ {
+  "w": "element",
+  "ipa": "/ˈelɪmənt/",
+  "pos": "isim",
+  "tr": "element",
+  "syn": [],
+  "ex": "Oxygen is the most abundant element in the Earth's crust.",
+  "exTr": "Oksijen yer kabuğundaki en bol elementtir.",
+  "cat": "science",
+  "f": 3,
+  "img": "periodic table"
+ },
+ {
+  "w": "solution",
+  "ipa": "/səˈluːʃn/",
+  "pos": "isim",
+  "tr": "çözelti; çözüm",
+  "syn": [
+   "mixture; answer"
+  ],
+  "ex": "Sugar dissolves in water to form a solution.",
+  "exTr": "Şeker suda çözünerek bir çözelti oluşturur.",
+  "cat": "science",
+  "f": 3,
+  "img": "chemistry flasks colorful"
+ },
+ {
+  "w": "dissolve",
+  "ipa": "/dɪˈzɑːlv/",
+  "pos": "fiil",
+  "tr": "çözünmek, çözmek",
+  "syn": [
+   "melt",
+   "break down"
+  ],
+  "ex": "Salt dissolves quickly in hot water.",
+  "exTr": "Tuz sıcak suda hızla çözünür.",
+  "cat": "science",
+  "f": 3,
+  "img": "effervescent tablet water"
+ },
+ {
+  "w": "catalyst",
+  "ipa": "/ˈkætəlɪst/",
+  "pos": "isim",
+  "tr": "katalizör",
+  "syn": [
+   "accelerator",
+   "stimulus"
+  ],
+  "ex": "Platinum is used as a catalyst in car engines.",
+  "exTr": "Platin, araba motorlarında katalizör olarak kullanılır.",
+  "cat": "science",
+  "f": 2,
+  "img": "chemical reaction"
+ },
+ {
+  "w": "oxidation",
+  "ipa": "/ˌɑːksɪˈdeɪʃn/",
+  "pos": "isim",
+  "tr": "oksidasyon, yükseltgenme",
+  "syn": [
+   "rusting"
+  ],
+  "ex": "Rust is the result of the oxidation of iron.",
+  "exTr": "Pas, demirin oksidasyonunun sonucudur.",
+  "cat": "science",
+  "f": 2,
+  "img": "rusty metal texture"
+ },
+ {
+  "w": "acid",
+  "ipa": "/ˈæsɪd/",
+  "pos": "isim",
+  "tr": "asit",
+  "syn": [],
+  "ex": "Lemon juice contains citric acid.",
+  "exTr": "Limon suyu sitrik asit içerir.",
+  "cat": "science",
+  "f": 2,
+  "img": "lemons sliced"
+ },
+ {
+  "w": "evaporation",
+  "ipa": "/ɪˌvæpəˈreɪʃn/",
+  "pos": "isim",
+  "tr": "buharlaşma",
+  "syn": [
+   "vaporization"
+  ],
+  "ex": "Evaporation from the oceans forms clouds.",
+  "exTr": "Okyanuslardan buharlaşma bulutları oluşturur.",
+  "cat": "science",
+  "f": 3,
+  "img": "ocean mist clouds"
+ },
+ {
+  "w": "condensation",
+  "ipa": "/ˌkɑːndenˈseɪʃn/",
+  "pos": "isim",
+  "tr": "yoğuşma",
+  "syn": [],
+  "ex": "Condensation forms on a cold glass of water.",
+  "exTr": "Soğuk bir su bardağında yoğuşma oluşur.",
+  "cat": "science",
+  "f": 2,
+  "img": "water droplets glass"
+ },
+ {
+  "w": "erosion",
+  "ipa": "/ɪˈroʊʒn/",
+  "pos": "isim",
+  "tr": "erozyon, aşınma",
+  "syn": [
+   "wearing away"
+  ],
+  "ex": "Wind and water cause soil erosion.",
+  "exTr": "Rüzgâr ve su toprak erozyonuna neden olur.",
+  "cat": "science",
+  "f": 3,
+  "img": "canyon eroded rock"
+ },
+ {
+  "w": "sediment",
+  "ipa": "/ˈsedɪmənt/",
+  "pos": "isim",
+  "tr": "tortu, çökelti",
+  "syn": [
+   "deposit",
+   "residue"
+  ],
+  "ex": "Rivers carry sediment to the sea.",
+  "exTr": "Nehirler tortuyu denize taşır.",
+  "cat": "science",
+  "f": 2,
+  "img": "river delta aerial"
+ },
+ {
+  "w": "tectonic plate",
+  "ipa": "/tekˈtɑːnɪk pleɪt/",
+  "pos": "isim",
+  "tr": "tektonik levha",
+  "syn": [],
+  "ex": "Earthquakes occur when tectonic plates move.",
+  "exTr": "Depremler tektonik levhalar hareket ettiğinde meydana gelir.",
+  "cat": "science",
+  "f": 3,
+  "img": "rift valley iceland"
+ },
+ {
+  "w": "volcano",
+  "ipa": "/vɑːlˈkeɪnoʊ/",
+  "pos": "isim",
+  "tr": "yanardağ, volkan",
+  "syn": [],
+  "ex": "The volcano erupted after centuries of silence.",
+  "exTr": "Yanardağ yüzyıllarca süren sessizliğin ardından patladı.",
+  "cat": "science",
+  "f": 2,
+  "img": "volcano lava"
+ },
+ {
+  "w": "atmosphere",
+  "ipa": "/ˈætməsfɪr/",
+  "pos": "isim",
+  "tr": "atmosfer; ortam",
+  "syn": [
+   "air",
+   "sky"
+  ],
+  "ex": "The atmosphere protects the Earth from meteors.",
+  "exTr": "Atmosfer Dünya'yı göktaşlarından korur.",
+  "cat": "science",
+  "f": 3,
+  "img": "earth atmosphere space"
+ },
+ {
+  "w": "climate",
+  "ipa": "/ˈklaɪmət/",
+  "pos": "isim",
+  "tr": "iklim",
+  "syn": [
+   "weather conditions"
+  ],
+  "ex": "The Mediterranean climate has hot, dry summers.",
+  "exTr": "Akdeniz iklimi sıcak ve kuru yazlara sahiptir.",
+  "cat": "science",
+  "f": 3,
+  "img": "mediterranean coast"
+ },
+ {
+  "w": "drought",
+  "ipa": "/draʊt/",
+  "pos": "isim",
+  "tr": "kuraklık",
+  "syn": [
+   "dry spell",
+   "aridity"
+  ],
+  "ex": "The drought destroyed most of the crops.",
+  "exTr": "Kuraklık ürünlerin çoğunu yok etti.",
+  "cat": "science",
+  "f": 3,
+  "img": "dry cracked earth"
+ },
+ {
+  "w": "famine",
+  "ipa": "/ˈfæmɪn/",
+  "pos": "isim",
+  "tr": "kıtlık",
+  "syn": [
+   "starvation",
+   "hunger"
+  ],
+  "ex": "Millions of people died in the famine.",
+  "exTr": "Kıtlıkta milyonlarca insan öldü.",
+  "cat": "science",
+  "f": 2,
+  "img": "empty bowl"
+ },
+ {
+  "w": "epidemic",
+  "ipa": "/ˌepɪˈdemɪk/",
+  "pos": "isim",
+  "tr": "salgın",
+  "syn": [
+   "outbreak",
+   "plague"
+  ],
+  "ex": "The government acted quickly to stop the epidemic.",
+  "exTr": "Hükümet salgını durdurmak için hızlı davrandı.",
+  "cat": "science",
+  "f": 3,
+  "img": "medical mask"
+ },
+ {
+  "w": "vaccine",
+  "ipa": "/vækˈsiːn/",
+  "pos": "isim",
+  "tr": "aşı",
+  "syn": [
+   "immunization"
+  ],
+  "ex": "The vaccine protects children against measles.",
+  "exTr": "Aşı çocukları kızamığa karşı korur.",
+  "cat": "science",
+  "f": 3,
+  "img": "vaccine vial"
+ },
+ {
+  "w": "symptom",
+  "ipa": "/ˈsɪmptəm/",
+  "pos": "isim",
+  "tr": "belirti, semptom",
+  "syn": [
+   "sign",
+   "indication"
+  ],
+  "ex": "Fever is a common symptom of flu.",
+  "exTr": "Ateş, gripte sık görülen bir belirtidir.",
+  "cat": "science",
+  "f": 3,
+  "img": "thermometer fever"
+ },
+ {
+  "w": "diagnosis",
+  "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+  "pos": "isim",
+  "tr": "teşhis, tanı",
+  "syn": [
+   "identification",
+   "detection"
+  ],
+  "ex": "Early diagnosis can save lives.",
+  "exTr": "Erken teşhis hayat kurtarabilir.",
+  "cat": "science",
+  "f": 3,
+  "img": "doctor patient"
+ },
+ {
+  "w": "chronic",
+  "ipa": "/ˈkrɑːnɪk/",
+  "pos": "sıfat",
+  "tr": "kronik, süreğen",
+  "syn": [
+   "persistent",
+   "long-term",
+   "lasting"
+  ],
+  "ex": "Chronic stress can damage the heart.",
+  "exTr": "Kronik stres kalbe zarar verebilir.",
+  "cat": "science",
+  "f": 3,
+  "img": "stressed person"
+ },
+ {
+  "w": "infection",
+  "ipa": "/ɪnˈfekʃn/",
+  "pos": "isim",
+  "tr": "enfeksiyon",
+  "syn": [
+   "contamination",
+   "disease"
+  ],
+  "ex": "Antibiotics are used to treat bacterial infections.",
+  "exTr": "Antibiyotikler bakteriyel enfeksiyonları tedavi etmek için kullanılır.",
+  "cat": "science",
+  "f": 3,
+  "img": "pills antibiotics"
+ },
+ {
+  "w": "dose",
+  "ipa": "/doʊs/",
+  "pos": "isim",
+  "tr": "doz",
+  "syn": [
+   "amount",
+   "measure"
+  ],
+  "ex": "Take one dose of the medicine every eight hours.",
+  "exTr": "İlacın bir dozunu her sekiz saatte bir alın.",
+  "cat": "science",
+  "f": 2,
+  "img": "medicine bottle spoon"
+ },
+ {
+  "w": "specimen",
+  "ipa": "/ˈspesɪmən/",
+  "pos": "isim",
+  "tr": "numune, örnek",
+  "syn": [
+   "sample",
+   "example"
+  ],
+  "ex": "The scientists collected specimens from the lake.",
+  "exTr": "Bilim insanları gölden numuneler topladı.",
+  "cat": "science",
+  "f": 2,
+  "img": "lake sampling scientist"
+ },
+ {
+  "w": "variable",
+  "ipa": "/ˈveriəbl/",
+  "pos": "isim / sıfat",
+  "tr": "değişken",
+  "syn": [
+   "factor; changeable"
+  ],
+  "ex": "Temperature is an important variable in this experiment.",
+  "exTr": "Sıcaklık bu deneyde önemli bir değişkendir.",
+  "cat": "science",
+  "f": 3,
+  "img": "scientific graph data"
+ },
+ {
+  "w": "data",
+  "ipa": "/ˈdeɪtə/",
+  "pos": "isim",
+  "tr": "veri",
+  "syn": [
+   "information",
+   "figures"
+  ],
+  "ex": "The data were collected over ten years.",
+  "exTr": "Veriler on yıl boyunca toplandı.",
+  "cat": "science",
+  "f": 3,
+  "img": "data visualization screen"
+ },
+ {
+  "w": "absorb",
+  "ipa": "/əbˈzɔːrb/",
+  "pos": "fiil",
+  "tr": "emmek, soğurmak",
+  "syn": [
+   "soak up",
+   "take in"
+  ],
+  "ex": "Dark colours absorb more heat.",
+  "exTr": "Koyu renkler daha fazla ısı emer.",
+  "cat": "science",
+  "f": 3,
+  "img": "sponge water"
+ },
+ {
+  "w": "emit",
+  "ipa": "/iˈmɪt/",
+  "pos": "fiil",
+  "tr": "yaymak, salmak",
+  "syn": [
+   "release",
+   "discharge",
+   "give off"
+  ],
+  "ex": "Factories emit large amounts of gas.",
+  "exTr": "Fabrikalar büyük miktarda gaz salar.",
+  "cat": "science",
+  "f": 3,
+  "img": "factory emissions"
+ },
+ {
+  "w": "decompose",
+  "ipa": "/ˌdiːkəmˈpoʊz/",
+  "pos": "fiil",
+  "tr": "ayrışmak, çürümek",
+  "syn": [
+   "decay",
+   "rot",
+   "break down"
+  ],
+  "ex": "Plastic takes hundreds of years to decompose.",
+  "exTr": "Plastiğin ayrışması yüzlerce yıl sürer.",
+  "cat": "science",
+  "f": 3,
+  "img": "plastic bottle ocean"
+ },
+ {
+  "w": "reproduce",
+  "ipa": "/ˌriːprəˈduːs/",
+  "pos": "fiil",
+  "tr": "üremek; yeniden üretmek",
+  "syn": [
+   "breed",
+   "multiply"
+  ],
+  "ex": "Bacteria reproduce very rapidly.",
+  "exTr": "Bakteriler çok hızlı ürer.",
+  "cat": "science",
+  "f": 2,
+  "img": "bacteria colony"
+ },
+ {
+  "w": "adapt",
+  "ipa": "/əˈdæpt/",
+  "pos": "fiil",
+  "tr": "uyum sağlamak, uyarlamak",
+  "syn": [
+   "adjust",
+   "acclimatize",
+   "modify"
+  ],
+  "ex": "Camels have adapted to life in the desert.",
+  "exTr": "Develer çöldeki yaşama uyum sağlamıştır.",
+  "cat": "science",
+  "f": 3,
+  "img": "camel desert"
+ },
+ {
+  "w": "contaminate",
+  "ipa": "/kənˈtæmɪneɪt/",
+  "pos": "fiil",
+  "tr": "kirletmek, bulaştırmak",
+  "syn": [
+   "pollute",
+   "infect",
+   "poison"
+  ],
+  "ex": "Chemicals contaminated the river.",
+  "exTr": "Kimyasallar nehri kirletti.",
+  "cat": "science",
+  "f": 3,
+  "img": "polluted river"
+ },
+ {
+  "w": "synthesis",
+  "ipa": "/ˈsɪnθəsɪs/",
+  "pos": "isim",
+  "tr": "sentez, birleştirme",
+  "syn": [
+   "combination",
+   "production"
+  ],
+  "ex": "The synthesis of new drugs takes years.",
+  "exTr": "Yeni ilaçların sentezi yıllar alır.",
+  "cat": "science",
+  "f": 2,
+  "img": "chemistry laboratory glassware"
+ },
+ {
+  "w": "nutrient",
+  "ipa": "/ˈnuːtriənt/",
+  "pos": "isim",
+  "tr": "besin maddesi",
+  "syn": [
+   "nourishment"
+  ],
+  "ex": "Plants absorb nutrients from the soil.",
+  "exTr": "Bitkiler topraktan besin maddelerini emer.",
+  "cat": "science",
+  "f": 3,
+  "img": "soil seedling"
+ },
+ {
+  "w": "microorganism",
+  "ipa": "/ˌmaɪkroʊˈɔːrɡənɪzəm/",
+  "pos": "isim",
+  "tr": "mikroorganizma",
+  "syn": [
+   "microbe",
+   "germ"
+  ],
+  "ex": "Yogurt is made with the help of microorganisms.",
+  "exTr": "Yoğurt mikroorganizmalar yardımıyla yapılır.",
+  "cat": "science",
+  "f": 2,
+  "img": "yogurt bowl"
+ }
+]

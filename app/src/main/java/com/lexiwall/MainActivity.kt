@@ -1,0 +1,371 @@
+package com.lexiwall
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.content.Intent
+import android.graphics.BitmapFactory
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
+import android.net.Uri
+import android.os.Bundle
+import android.os.PowerManager
+import android.provider.Settings
+import android.text.InputType
+import android.text.format.DateUtils
+import android.util.DisplayMetrics
+import android.util.TypedValue
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.AdapterView
+import android.widget.ArrayAdapter
+import android.widget.Button
+import android.widget.CheckBox
+import android.widget.EditText
+import android.widget.ImageView
+import android.widget.LinearLayout
+import android.widget.ScrollView
+import android.widget.Spinner
+import android.widget.Switch
+import android.widget.TextView
+import android.widget.Toast
+import java.util.concurrent.Executors
+
+class MainActivity : Activity() {
+    private lateinit var prefs: Prefs
+    private lateinit var preview: ImageView
+    private lateinit var wordInfo: TextView
+    private lateinit var status: TextView
+    private lateinit var stats: TextView
+    private lateinit var nextBtn: Button
+    private var busy = false
+
+    private val bg = 0xFF0E1320.toInt()
+    private val cardBg = 0xFF182033.toInt()
+    private val accent = 0xFFFFC857.toInt()
+    private val textMain = 0xFFF2F4F8.toInt()
+    private val textDim = 0xFF9AA4B8.toInt()
+
+    companion object {
+        private val executor = Executors.newSingleThreadExecutor()
+        private val INTERVALS = intArrayOf(15, 30, 60, 120, 180, 360, 720, 1440)
+        private val INTERVAL_LABELS = arrayOf(
+            "15 dakikada bir", "30 dakikada bir", "Saatte bir", "2 saatte bir",
+            "3 saatte bir", "6 saatte bir", "12 saatte bir", "Günde bir",
+        )
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        prefs = Prefs(this)
+        rememberScreenSize()
+        window.statusBarColor = bg
+        window.navigationBarColor = bg
+        setContentView(buildUi())
+        Scheduler.apply(this)
+        if (prefs.currentWordId < 0) changeNow()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        refresh()
+    }
+
+    @Suppress("DEPRECATION")
+    private fun rememberScreenSize() {
+        val m = DisplayMetrics()
+        windowManager.defaultDisplay.getRealMetrics(m)
+        val w = minOf(m.widthPixels, m.heightPixels)
+        val h = maxOf(m.widthPixels, m.heightPixels)
+        if (w > 0 && h > 0) {
+            prefs.screenWidth = w
+            prefs.screenHeight = h
+        }
+    }
+
+    // ---------------- UI ----------------
+
+    private fun dp(v: Float) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, resources.displayMetrics).toInt()
+
+    private fun text(s: String, size: Float, color: Int = textMain, bold: Boolean = false) = TextView(this).apply {
+        text = s
+        textSize = size
+        setTextColor(color)
+        if (bold) typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
+    }
+
+    private fun roundBg(color: Int, radius: Float = 18f) = GradientDrawable().apply {
+        setColor(color); cornerRadius = dp(radius).toFloat()
+    }
+
+    private fun button(label: String, primary: Boolean, onClick: () -> Unit) = Button(this).apply {
+        text = label
+        isAllCaps = false
+        textSize = 15f
+        setTextColor(if (primary) 0xFF1A1A1A.toInt() else textMain)
+        background = roundBg(if (primary) accent else 0xFF26304A.toInt(), 14f)
+        stateListAnimator = null
+        setPadding(dp(14f), dp(10f), dp(14f), dp(10f))
+        setOnClickListener { onClick() }
+    }
+
+    private fun section(title: String, parent: LinearLayout): LinearLayout {
+        parent.addView(text(title, 13f, accent, bold = true).apply {
+            letterSpacing = 0.08f
+            setPadding(dp(4f), dp(22f), 0, dp(8f))
+        })
+        val box = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            background = roundBg(cardBg)
+            setPadding(dp(16f), dp(8f), dp(16f), dp(8f))
+        }
+        parent.addView(box, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
+        return box
+    }
+
+    private fun row(label: String, sub: String?, control: View, parent: LinearLayout) {
+        val r = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(0, dp(8f), 0, dp(8f))
+        }
+        val texts = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        texts.addView(text(label, 15.5f))
+        if (sub != null) texts.addView(text(sub, 12.5f, textDim))
+        r.addView(texts, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        r.addView(control)
+        parent.addView(r)
+    }
+
+    private fun spinner(items: Array<String>, selected: Int, onSelect: (Int) -> Unit): Spinner {
+        val sp = Spinner(this)
+        val adapter = object : ArrayAdapter<String>(this, android.R.layout.simple_spinner_item, items) {
+            override fun getView(position: Int, convertView: View?, parent: ViewGroup): View =
+                (super.getView(position, convertView, parent) as TextView).apply { setTextColor(accent); textSize = 14f }
+        }
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
+        sp.adapter = adapter
+        sp.setSelection(selected, false)
+        sp.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
+            override fun onItemSelected(p: AdapterView<*>?, v: View?, pos: Int, id: Long) = onSelect(pos)
+            override fun onNothingSelected(p: AdapterView<*>?) {}
+        }
+        return sp
+    }
+
+    @SuppressLint("UseSwitchCompatOrMaterialCode")
+    private fun switch(checked: Boolean, onChange: (Boolean) -> Unit) = Switch(this).apply {
+        isChecked = checked
+        setOnCheckedChangeListener { _, v -> onChange(v) }
+    }
+
+    private fun buildUi(): View {
+        val scroll = ScrollView(this).apply { setBackgroundColor(bg); isFillViewport = true }
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(18f), dp(28f), dp(18f), dp(36f))
+        }
+        scroll.addView(root)
+
+        root.addView(text("LexiWall", 30f, textMain, bold = true).apply {
+            typeface = Typeface.create(Typeface.SERIF, Typeface.BOLD)
+        })
+        root.addView(text("Duvar kağıdından İngilizce · YDS + YÖKDİL Fen", 14f, textDim).apply {
+            setPadding(0, dp(2f), 0, dp(16f))
+        })
+
+        // Önizleme
+        val previewBox = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER_HORIZONTAL
+        }
+        preview = ImageView(this).apply {
+            adjustViewBounds = true
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            background = roundBg(cardBg, 22f)
+            clipToOutline = true
+        }
+        val ph = (resources.displayMetrics.heightPixels * 0.55f).toInt()
+        previewBox.addView(preview, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ph))
+        root.addView(previewBox)
+
+        wordInfo = text("", 14f, textDim).apply { setPadding(dp(4f), dp(10f), dp(4f), 0); gravity = Gravity.CENTER }
+        root.addView(wordInfo)
+        status = text("", 12.5f, textDim).apply { gravity = Gravity.CENTER; setPadding(0, dp(4f), 0, dp(10f)) }
+        root.addView(status)
+
+        nextBtn = button("Yeni kelime göster", true) { changeNow() }
+        root.addView(nextBtn, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(52f)))
+
+        val actions = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, dp(10f), 0, 0) }
+        val knowBtn = button("✓  Biliyorum", false) {
+            val id = prefs.currentWordId
+            if (id >= 0) {
+                WordPicker.markKnown(prefs, id)
+                toast("Harika! Bu kelime artık gösterilmeyecek.")
+                changeNow()
+            }
+        }
+        val againBtn = button("↻  Tekrar göster", false) {
+            val id = prefs.currentWordId
+            if (id >= 0) {
+                WordPicker.repeatSoon(prefs, id)
+                toast("Bu kelime birkaç kelime sonra yeniden gelecek.")
+            }
+        }
+        actions.addView(knowBtn, LinearLayout.LayoutParams(0, dp(48f), 1f).apply { marginEnd = dp(6f) })
+        actions.addView(againBtn, LinearLayout.LayoutParams(0, dp(48f), 1f).apply { marginStart = dp(6f) })
+        root.addView(actions)
+
+        // Otomatik değişim
+        val auto = section("OTOMATİK DEĞİŞİM", root)
+        row("Otomatik değiştir", "Sen bir şey yapmadan kelime yenilenir", switch(prefs.autoEnabled) {
+            prefs.autoEnabled = it; Scheduler.apply(this); refresh()
+        }, auto)
+        row("Sıklık", null, spinner(INTERVAL_LABELS, INTERVALS.indexOf(prefs.intervalMinutes).coerceAtLeast(0)) {
+            prefs.intervalMinutes = INTERVALS[it]; Scheduler.apply(this)
+        }, auto)
+
+        // Görünüm
+        val look = section("GÖRÜNÜM", root)
+        row("Nerede görünsün", null, spinner(arrayOf("Ana + kilit ekranı", "Sadece ana ekran", "Sadece kilit ekranı"), prefs.target) {
+            if (prefs.target != it) { prefs.target = it; redraw() }
+        }, look)
+        row("Yazının yeri", "Saat veya simgelerle çakışırsa değiştir", spinner(arrayOf("Üstte", "Ortada", "Altta"), prefs.position) {
+            if (prefs.position != it) { prefs.position = it; redraw() }
+        }, look)
+        row("Örnek cümlenin çevirisi", "YDS çeviri soruları için faydalı", switch(prefs.showTranslation) {
+            prefs.showTranslation = it; redraw()
+        }, look)
+        row("İnternetten fotoğraf", "Kapalıysa şık renk geçişleri kullanılır", switch(prefs.useOnlineImages) {
+            prefs.useOnlineImages = it
+        }, look)
+
+        // Kelimeler
+        val words = section("KELİMELER", root)
+        for (c in Category.entries) {
+            val label = when (c) {
+                Category.ACADEMIC -> "Akademik kelimeler"
+                Category.PHRASAL -> "Phrasal verbler"
+                Category.SCIENCE -> "Fen terimleri (YÖKDİL Fen)"
+            }
+            words.addView(CheckBox(this).apply {
+                text = label
+                textSize = 15.5f
+                setTextColor(textMain)
+                buttonTintList = android.content.res.ColorStateList.valueOf(accent)
+                isChecked = prefs.isCategoryEnabled(c)
+                setPadding(dp(6f), dp(6f), 0, dp(6f))
+                setOnCheckedChangeListener { _, v -> prefs.setCategoryEnabled(c, v); prefs.deck = emptyList(); refresh() }
+            })
+        }
+        row("Sınavda çıkma sıklığı", null, spinner(arrayOf("Hepsi", "Sık ve çok sık", "Sadece çok sık"), prefs.minFrequency - 1) {
+            if (prefs.minFrequency != it + 1) { prefs.minFrequency = it + 1; prefs.deck = emptyList(); refresh() }
+        }, words)
+        stats = text("", 13f, textDim).apply { setPadding(0, dp(6f), 0, dp(6f)) }
+        words.addView(stats)
+        words.addView(button("Bildiğim kelimeleri sıfırla", false) {
+            prefs.known = emptySet(); prefs.deck = emptyList(); refresh(); toast("Sıfırlandı")
+        }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
+
+        // Gelişmiş
+        val adv = section("DAHA İYİ FOTOĞRAFLAR (İSTEĞE BAĞLI)", root)
+        adv.addView(text(
+            "Varsayılan olarak Openverse'ten Creative Commons lisanslı fotoğraflar gelir. Daha kaliteli fotoğraf için pexels.com/api adresinden ücretsiz bir anahtar alıp buraya yapıştırabilirsin.",
+            13f, textDim,
+        ).apply { setPadding(0, dp(6f), 0, dp(6f)) })
+        val keyInput = EditText(this).apply {
+            hint = "Pexels API anahtarı"
+            setText(prefs.pexelsKey)
+            setTextColor(textMain)
+            setHintTextColor(textDim)
+            textSize = 14f
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD
+            isSingleLine = true
+        }
+        adv.addView(keyInput)
+        adv.addView(button("Anahtarı kaydet", false) {
+            prefs.pexelsKey = keyInput.text.toString(); toast("Kaydedildi")
+        }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
+
+        // Pil
+        val battery = section("DÜZENLİ ÇALIŞMASI İÇİN", root)
+        battery.addView(text(
+            "Bazı telefonlar (Xiaomi, Samsung, Huawei) pil tasarrufu için arka plandaki uygulamaları durdurur. Kelimeler değişmiyorsa LexiWall'u pil kısıtlamasından muaf tut.",
+            13f, textDim,
+        ).apply { setPadding(0, dp(6f), 0, dp(6f)) })
+        battery.addView(button("Pil kısıtlamasını kaldır", false) { askBatteryExemption() },
+            LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
+
+        root.addView(text("Kelime sıklıkları ÖSYM sınavlarındaki genel eğilime göre tahmini etiketlerdir.", 11.5f, textDim).apply {
+            setPadding(dp(4f), dp(18f), dp(4f), 0); gravity = Gravity.CENTER
+        })
+        return scroll
+    }
+
+    // ---------------- Eylemler ----------------
+
+    private fun refresh() {
+        val f = WallpaperUpdater.previewFile(this)
+        if (f.exists()) {
+            val opts = BitmapFactory.Options().apply { inSampleSize = 1 }
+            BitmapFactory.decodeFile(f.path, opts)?.let { preview.setImageBitmap(it) }
+        }
+        val w = WordRepository.byId(this, prefs.currentWordId)
+        wordInfo.text = if (w != null) "${w.word}  —  ${w.tr}" else "Henüz kelime gösterilmedi"
+        if (!busy) {
+            val err = prefs.lastError
+            status.text = when {
+                err.isNotBlank() -> "Son deneme başarısız oldu: $err"
+                prefs.lastChange > 0 -> "Son değişim: " + DateUtils.getRelativeTimeSpanString(prefs.lastChange) +
+                    if (prefs.autoEnabled) " · sonraki ~${INTERVAL_LABELS[INTERVALS.indexOf(prefs.intervalMinutes).coerceAtLeast(0)].lowercase()}" else " · otomatik değişim kapalı"
+                else -> ""
+            }
+        }
+        val all = WordRepository.all(this)
+        val eligible = WordPicker.eligible(this, prefs).size
+        stats.text = "Listede ${all.size} kelime var. Seçili filtrelerle $eligible kelime dönüyor, " +
+            "${prefs.known.size} tanesini biliyorsun. Şimdiye kadar ${prefs.shownCount} kelime gösterildi."
+    }
+
+    private fun changeNow() = runTask("Yeni kelime hazırlanıyor…") { WallpaperUpdater.showNext(applicationContext) }
+
+    private fun redraw() = runTask("Duvar kağıdı yeniden çiziliyor…") { WallpaperUpdater.redrawCurrent(applicationContext) }
+
+    private fun runTask(msg: String, block: () -> Unit) {
+        if (busy) return
+        busy = true
+        nextBtn.isEnabled = false
+        nextBtn.alpha = 0.6f
+        status.text = msg
+        executor.execute {
+            val err = runCatching(block).exceptionOrNull()
+            if (err != null) Prefs(applicationContext).lastError = err.toString()
+            runOnUiThread {
+                if (isDestroyed) return@runOnUiThread
+                busy = false
+                nextBtn.isEnabled = true
+                nextBtn.alpha = 1f
+                if (err != null) toast("Olmadı: ${err.message}")
+                refresh()
+            }
+        }
+    }
+
+    @SuppressLint("BatteryLife")
+    private fun askBatteryExemption() {
+        val pm = getSystemService(PowerManager::class.java)
+        if (pm != null && pm.isIgnoringBatteryOptimizations(packageName)) {
+            toast("Zaten muaf, sorun yok.")
+            return
+        }
+        try {
+            startActivity(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:$packageName")))
+        } catch (e: Exception) {
+            startActivity(Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS))
+        }
+    }
+
+    private fun toast(s: String) = Toast.makeText(this, s, Toast.LENGTH_SHORT).show()
+
+}
