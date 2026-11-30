@@ -3,7 +3,10 @@
 **Her kilit açışında bir kelime.** LexiWall, YDS ve YÖKDİL'de en sık çıkan akademik kelimeleri, phrasal verbleri ve fen terimlerini anlamıyla eşleşen fotoğraflarla telefonunun duvar kağıdına dönüştürür. Okunuş, Türkçe anlam, eş anlamlılar, örnek cümle ve çevirisi ekranında; sen hiçbir şey yapmadan kelimeler kendiliğinden değişir.
 
 ## Özellikler (v0.1)
-- 308 kelime: 175 akademik kelime, 55 phrasal verb, 78 fen terimi (YDS + YÖKDİL Fen)
+- 1058 kelime: 683 akademik kelime, 168 phrasal verb, 207 fen terimi (YDS + YÖKDİL Fen)
+- Kilit ekranında kendi kart ekranı: sağa/sola kaydırarak kelime değiştir, geri dön, dinle
+- Çalışma ekranı, 5 soruluk mini test, günlük seri ve sınav geri sayımı
+- Sıradaki kelimelerin fotoğrafları önceden indirilir; ayarlanabilir sesli okuma hızı
 - Her kelimede: IPA okunuş, tür, Türkçe anlam, eş anlamlılar, örnek cümle ve Türkçe çevirisi, tahmini sınav sıklığı etiketi
 - Kelimeyle ilgili lisanslı fotoğraf: varsayılan olarak Openverse (Creative Commons, anahtar gerekmez), isteğe bağlı Pexels API anahtarıyla daha kaliteli fotoğraf. İnternet yoksa şık renk geçişi
 - Ana ekran, kilit ekranı ya da ikisi birden
@@ -24,6 +27,5 @@
 
 ## Yol haritası
 - Aralıklı tekrar (Leitner kutuları) ve bildirimden "Biliyorum / Tekrar göster"
-- Sınav geri sayımı (duvar kağıdında "YDS'ye 42 gün")
-- Mini test: gösterilen kelimelerden 5 soruluk quiz
-- Kelime listesini 1000+ kelimeye genişletme
+- Kelime listesini 2000+ kelimeye genişletme
+- Ana ekran widget'ı
