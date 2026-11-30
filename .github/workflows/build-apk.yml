@@ -53,7 +53,8 @@ jobs:
           path: LexiWall.apk
 
       - name: Telefondan indirilebilir sürüm yayınla
-        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/')
+        # Sadece kalıcı anahtarla imzalanmış APK yayınlanır; aksi halde telefondaki sürüm güncellenemez.
+        if: env.KEYSTORE_PATH != '' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
