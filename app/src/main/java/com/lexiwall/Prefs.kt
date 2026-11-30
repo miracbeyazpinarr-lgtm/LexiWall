@@ -135,6 +135,11 @@ class Prefs(context: Context) {
         get() = sp.getInt("quizBest", 0)
         set(v) = sp.edit().putInt("quizBest", v).apply()
 
+    /** Sesli okuma hızı (1.0 = normal). Varsayılan biraz yavaş, öğrenmeye uygun. */
+    var speechRate: Float
+        get() = sp.getFloat("speechRate", 0.75f)
+        set(v) = sp.edit().putFloat("speechRate", v).apply()
+
     var deck: List<Int>
         get() = decodeList(sp.getString("deck", ""))
         set(v) = sp.edit().putString("deck", v.joinToString(",")).apply()

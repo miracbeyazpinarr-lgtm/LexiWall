@@ -73,6 +73,7 @@ class StudyActivity : Activity(), TextToSpeech.OnInitListener {
 
     private fun say(text: String) {
         if (!ttsReady) { toast("Telefonda İngilizce ses paketi bulunamadı"); return }
+        tts?.setSpeechRate(prefs.speechRate)
         tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, text.hashCode().toString())
     }
 

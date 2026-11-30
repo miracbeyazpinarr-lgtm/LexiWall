@@ -102,7 +102,7 @@ object WallpaperUpdater {
                 photo = BitmapFactory.decodeFile(photoFile(context).path)
                 credit = prefs.currentCredit
             } else {
-                val fetched = runCatching { ImageFetcher.fetch(word.imageQuery, prefs.pexelsKey, w, h) }.getOrNull()
+                val fetched = PhotoCache.get(context, prefs, word)
                 if (fetched != null) {
                     photo = fetched.bitmap
                     credit = fetched.credit
@@ -139,6 +139,7 @@ object WallpaperUpdater {
         prefs.lastError = ""
         prefs.shownCount = prefs.shownCount + 1
         runCatching { CardNotifier.show(context, word) }
+        runCatching { PhotoCache.prefetch(context) }
     }
 
     private fun save(bmp: Bitmap, file: File, quality: Int) {

@@ -170,6 +170,8 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
         busy = true
         val position = 1
         worker.execute {
+            // Kelimenin kendi fotoğrafı önceden indirildiyse onu kullan; yoksa bir öncekiyle devam et.
+            PhotoCache.load(this, word.id)?.bitmap?.let { photo = it }
             val bmp = runCatching {
                 WallpaperRenderer.render(word, photo, "", w, h, position, prefs.showTranslation,
                     Progress.countdownText(prefs))
@@ -178,6 +180,7 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
                 if (isDestroyed || bmp == null) { busy = false; return@runOnUiThread }
                 swapImage(bmp, direction)
                 runCatching { CardNotifier.show(applicationContext, word) }
+                PhotoCache.prefetch(this)
             }
         }
     }
@@ -226,6 +229,7 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
     private fun speak() {
         val word = WordRepository.byId(this, prefs.currentWordId) ?: return
         if (!ttsReady) return
+        tts?.setSpeechRate(prefs.speechRate)
         tts?.speak(word.word, TextToSpeech.QUEUE_FLUSH, null, "w")
         if (word.example.isNotBlank()) {
             tts?.playSilentUtterance(400, TextToSpeech.QUEUE_ADD, "p")

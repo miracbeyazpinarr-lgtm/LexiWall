@@ -52,6 +52,8 @@ class MainActivity : Activity() {
 
     companion object {
         private val executor = Executors.newSingleThreadExecutor()
+        val SPEECH_RATES = floatArrayOf(0.55f, 0.75f, 0.9f, 1.0f, 1.2f)
+        val SPEECH_LABELS = arrayOf("Çok yavaş", "Yavaş", "Biraz yavaş", "Normal", "Hızlı")
         private val INTERVALS = intArrayOf(15, 30, 60, 120, 180, 360, 720, 1440)
         private val INTERVAL_LABELS = arrayOf(
             "15 dakikada bir", "30 dakikada bir", "Saatte bir", "2 saatte bir",
@@ -86,6 +88,7 @@ class MainActivity : Activity() {
     override fun onResume() {
         super.onResume()
         LockService.sync(this)
+        PhotoCache.prefetch(this)
         refresh()
     }
 
@@ -338,6 +341,10 @@ class MainActivity : Activity() {
         row("Ne sıklıkla", null, spinner(arrayOf("Her açılışta", "En fazla 10 dk'da bir", "En fazla 30 dk'da bir", "En fazla saatte bir"),
             every.indexOf(prefs.lockEvery).coerceAtLeast(0)) { prefs.lockEvery = every[it] }, lockSec)
         row("Saati göster", null, switch(prefs.lockShowClock) { prefs.lockShowClock = it }, lockSec)
+        row("Sesli okuma hızı", "🔊 Dinle düğmesinin konuşma hızı", spinner(SPEECH_LABELS,
+            SPEECH_RATES.indexOfFirst { kotlin.math.abs(it - prefs.speechRate) < 0.01f }.let { if (it < 0) 1 else it }) {
+            prefs.speechRate = SPEECH_RATES[it]
+        }, lockSec)
         lockSec.addView(button("Şimdi dene", false) {
             startActivity(Intent(this, LockCardActivity::class.java))
         }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
@@ -392,6 +399,7 @@ class MainActivity : Activity() {
         }
         adv.addView(keyInput)
         adv.addView(button("Anahtarı kaydet", false) {
+            if (prefs.pexelsKey != keyInput.text.toString()) PhotoCache.clear(this)
             prefs.pexelsKey = keyInput.text.toString(); toast("Kaydedildi")
         }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
 

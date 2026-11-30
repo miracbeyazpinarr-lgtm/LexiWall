@@ -8,11 +8,17 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from words_academic import ACADEMIC  # noqa: E402
+from words_academic2 import ACADEMIC2  # noqa: E402
 from words_other import PHRASAL, SCIENCE  # noqa: E402
+try:
+    from words_more import PHRASAL2, SCIENCE2  # noqa: E402
+except ImportError:
+    PHRASAL2, SCIENCE2 = [], []
 
 out = []
 seen = set()
-for cat, rows in (("academic", ACADEMIC), ("phrasal", PHRASAL), ("science", SCIENCE)):
+for cat, rows in (("academic", ACADEMIC + ACADEMIC2), ("phrasal", PHRASAL + PHRASAL2),
+                  ("science", SCIENCE + SCIENCE2)):
     for r in rows:
         w, ipa, pos, tr, syn, ex, ex_tr, f, img = r
         key = w.lower()

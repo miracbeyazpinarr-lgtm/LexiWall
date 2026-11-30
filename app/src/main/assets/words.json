@@ -2797,6 +2797,4047 @@
   "img": "football in rain"
  },
  {
+  "w": "abandon",
+  "ipa": "/əˈbændən/",
+  "pos": "fiil",
+  "tr": "terk etmek, vazgeçmek",
+  "syn": [
+   "desert",
+   "give up",
+   "quit"
+  ],
+  "ex": "Many farmers abandoned their land during the drought.",
+  "exTr": "Birçok çiftçi kuraklık sırasında topraklarını terk etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "abandoned farmhouse"
+ },
+ {
+  "w": "abolish",
+  "ipa": "/əˈbɑːlɪʃ/",
+  "pos": "fiil",
+  "tr": "kaldırmak, yürürlükten kaldırmak",
+  "syn": [
+   "eliminate",
+   "end",
+   "do away with"
+  ],
+  "ex": "Slavery was abolished in the 19th century.",
+  "exTr": "Kölelik 19. yüzyılda kaldırıldı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "broken chains"
+ },
+ {
+  "w": "absurd",
+  "ipa": "/əbˈsɜːrd/",
+  "pos": "sıfat",
+  "tr": "saçma, anlamsız",
+  "syn": [
+   "ridiculous",
+   "illogical",
+   "irrational"
+  ],
+  "ex": "It is absurd to blame children for climate change.",
+  "exTr": "İklim değişikliği için çocukları suçlamak saçmadır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "surreal art"
+ },
+ {
+  "w": "accommodate",
+  "ipa": "/əˈkɑːmədeɪt/",
+  "pos": "fiil",
+  "tr": "barındırmak, yer sağlamak; uyum sağlamak",
+  "syn": [
+   "house",
+   "hold",
+   "adapt"
+  ],
+  "ex": "The new stadium can accommodate 50,000 people.",
+  "exTr": "Yeni stadyum 50.000 kişiyi alabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stadium seats"
+ },
+ {
+  "w": "accomplish",
+  "ipa": "/əˈkɑːmplɪʃ/",
+  "pos": "fiil",
+  "tr": "başarmak, gerçekleştirmek",
+  "syn": [
+   "achieve",
+   "complete",
+   "fulfil"
+  ],
+  "ex": "The team accomplished its goal ahead of schedule.",
+  "exTr": "Ekip hedefine planlanandan önce ulaştı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "team celebrating"
+ },
+ {
+  "w": "accountable",
+  "ipa": "/əˈkaʊntəbl/",
+  "pos": "sıfat",
+  "tr": "sorumlu, hesap verebilir",
+  "syn": [
+   "responsible",
+   "answerable",
+   "liable"
+  ],
+  "ex": "Leaders must be held accountable for their decisions.",
+  "exTr": "Liderler kararlarından sorumlu tutulmalıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "government building"
+ },
+ {
+  "w": "acknowledge",
+  "ipa": "/əkˈnɑːlɪdʒ/",
+  "pos": "fiil",
+  "tr": "kabul etmek, tanımak",
+  "syn": [
+   "admit",
+   "accept",
+   "recognize"
+  ],
+  "ex": "The minister acknowledged that mistakes had been made.",
+  "exTr": "Bakan hatalar yapıldığını kabul etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "press conference"
+ },
+ {
+  "w": "adhere to",
+  "ipa": "/ədˈhɪr tuː/",
+  "pos": "fiil",
+  "tr": "bağlı kalmak, uymak",
+  "syn": [
+   "follow",
+   "obey",
+   "stick to"
+  ],
+  "ex": "All participants must adhere to the rules.",
+  "exTr": "Tüm katılımcılar kurallara uymalıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "rule book"
+ },
+ {
+  "w": "adjust",
+  "ipa": "/əˈdʒʌst/",
+  "pos": "fiil",
+  "tr": "ayarlamak, uyum sağlamak",
+  "syn": [
+   "adapt",
+   "modify",
+   "regulate"
+  ],
+  "ex": "It takes time to adjust to a new climate.",
+  "exTr": "Yeni bir iklime uyum sağlamak zaman alır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "adjusting dial"
+ },
+ {
+  "w": "adolescent",
+  "ipa": "/ˌædəˈlesnt/",
+  "pos": "isim / sıfat",
+  "tr": "ergen; ergenlik çağındaki",
+  "syn": [
+   "teenager",
+   "youth",
+   "juvenile"
+  ],
+  "ex": "Adolescents need more sleep than adults.",
+  "exTr": "Ergenlerin yetişkinlerden daha fazla uykuya ihtiyacı vardır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "teenagers group"
+ },
+ {
+  "w": "adopt",
+  "ipa": "/əˈdɑːpt/",
+  "pos": "fiil",
+  "tr": "benimsemek; evlat edinmek",
+  "syn": [
+   "embrace",
+   "take up",
+   "accept"
+  ],
+  "ex": "Many countries have adopted renewable energy policies.",
+  "exTr": "Pek çok ülke yenilenebilir enerji politikaları benimsedi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "adopted puppy"
+ },
+ {
+  "w": "aftermath",
+  "ipa": "/ˈæftərmæθ/",
+  "pos": "isim",
+  "tr": "sonrası, (kötü olayın) ardı",
+  "syn": [
+   "consequences",
+   "results",
+   "wake"
+  ],
+  "ex": "Many people lost their homes in the aftermath of the flood.",
+  "exTr": "Selin ardından pek çok insan evini kaybetti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "flood aftermath"
+ },
+ {
+  "w": "aggregate",
+  "ipa": "/ˈæɡrɪɡət/",
+  "pos": "isim / sıfat",
+  "tr": "toplam; bütün",
+  "syn": [
+   "total",
+   "sum",
+   "combined"
+  ],
+  "ex": "The aggregate demand for energy keeps rising.",
+  "exTr": "Toplam enerji talebi artmaya devam ediyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "pile of stones"
+ },
+ {
+  "w": "allegedly",
+  "ipa": "/əˈledʒɪdli/",
+  "pos": "zarf",
+  "tr": "iddiaya göre",
+  "syn": [
+   "reportedly",
+   "supposedly",
+   "apparently"
+  ],
+  "ex": "The company allegedly hid the test results.",
+  "exTr": "İddiaya göre şirket test sonuçlarını gizledi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "newspaper headlines"
+ },
+ {
+  "w": "ample",
+  "ipa": "/ˈæmpl/",
+  "pos": "sıfat",
+  "tr": "bol, yeterinden fazla",
+  "syn": [
+   "plenty",
+   "abundant",
+   "sufficient"
+  ],
+  "ex": "There is ample evidence that exercise improves mood.",
+  "exTr": "Egzersizin ruh halini iyileştirdiğine dair bol kanıt var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "spacious room"
+ },
+ {
+  "w": "analogous",
+  "ipa": "/əˈnæləɡəs/",
+  "pos": "sıfat",
+  "tr": "benzer, paralel",
+  "syn": [
+   "similar",
+   "comparable",
+   "parallel"
+  ],
+  "ex": "The heart is analogous to a pump.",
+  "exTr": "Kalp bir pompaya benzer.",
+  "cat": "academic",
+  "f": 2,
+  "img": "water pump"
+ },
+ {
+  "w": "ancestor",
+  "ipa": "/ˈænsestər/",
+  "pos": "isim",
+  "tr": "ata, cet",
+  "syn": [
+   "forefather",
+   "forebear",
+   "predecessor"
+  ],
+  "ex": "Humans and apes share a common ancestor.",
+  "exTr": "İnsanlar ve maymunlar ortak bir atayı paylaşır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "old family photos"
+ },
+ {
+  "w": "anomaly",
+  "ipa": "/əˈnɑːməli/",
+  "pos": "isim",
+  "tr": "anormallik, sapma",
+  "syn": [
+   "irregularity",
+   "abnormality",
+   "oddity"
+  ],
+  "ex": "Scientists detected an anomaly in the data.",
+  "exTr": "Bilim insanları verilerde bir anormallik tespit etti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "odd one out"
+ },
+ {
+  "w": "apparatus",
+  "ipa": "/ˌæpəˈrætəs/",
+  "pos": "isim",
+  "tr": "aygıt, düzenek",
+  "syn": [
+   "equipment",
+   "device",
+   "instrument"
+  ],
+  "ex": "The apparatus measures changes in pressure.",
+  "exTr": "Düzenek basınçtaki değişiklikleri ölçer.",
+  "cat": "academic",
+  "f": 2,
+  "img": "lab apparatus"
+ },
+ {
+  "w": "appeal",
+  "ipa": "/əˈpiːl/",
+  "pos": "fiil / isim",
+  "tr": "çekici gelmek; çağrı, başvuru",
+  "syn": [
+   "attract; request",
+   "plea"
+  ],
+  "ex": "The idea of working from home appeals to many people.",
+  "exTr": "Evden çalışma fikri pek çok kişiye çekici geliyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "home office"
+ },
+ {
+  "w": "appreciate",
+  "ipa": "/əˈpriːʃieɪt/",
+  "pos": "fiil",
+  "tr": "takdir etmek; değeri artmak",
+  "syn": [
+   "value",
+   "recognize",
+   "be grateful for"
+  ],
+  "ex": "Few people appreciate the importance of sleep.",
+  "exTr": "Çok az kişi uykunun önemini takdir eder.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thank you note"
+ },
+ {
+  "w": "approximately",
+  "ipa": "/əˈprɑːksɪmətli/",
+  "pos": "zarf",
+  "tr": "yaklaşık olarak",
+  "syn": [
+   "about",
+   "roughly",
+   "nearly"
+  ],
+  "ex": "Approximately 70% of the Earth is covered by water.",
+  "exTr": "Dünya'nın yaklaşık %70'i suyla kaplıdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "ocean aerial"
+ },
+ {
+  "w": "arise",
+  "ipa": "/əˈraɪz/",
+  "pos": "fiil",
+  "tr": "ortaya çıkmak, doğmak",
+  "syn": [
+   "emerge",
+   "occur",
+   "come up"
+  ],
+  "ex": "Problems may arise if the instructions are ignored.",
+  "exTr": "Talimatlar göz ardı edilirse sorunlar ortaya çıkabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sunrise mountains"
+ },
+ {
+  "w": "aspect",
+  "ipa": "/ˈæspekt/",
+  "pos": "isim",
+  "tr": "yön, görünüş",
+  "syn": [
+   "feature",
+   "side",
+   "element"
+  ],
+  "ex": "Diet is an important aspect of a healthy life.",
+  "exTr": "Beslenme sağlıklı bir yaşamın önemli bir yönüdür.",
+  "cat": "academic",
+  "f": 3,
+  "img": "diamond facets"
+ },
+ {
+  "w": "aspire",
+  "ipa": "/əˈspaɪər/",
+  "pos": "fiil",
+  "tr": "arzulamak, hedeflemek",
+  "syn": [
+   "aim",
+   "desire",
+   "seek"
+  ],
+  "ex": "Many young people aspire to become doctors.",
+  "exTr": "Pek çok genç doktor olmayı arzular.",
+  "cat": "academic",
+  "f": 2,
+  "img": "young doctor"
+ },
+ {
+  "w": "assert",
+  "ipa": "/əˈsɜːrt/",
+  "pos": "fiil",
+  "tr": "ileri sürmek, iddia etmek",
+  "syn": [
+   "claim",
+   "declare",
+   "maintain"
+  ],
+  "ex": "The author asserts that technology makes us lonely.",
+  "exTr": "Yazar teknolojinin bizi yalnızlaştırdığını ileri sürüyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "person alone phone"
+ },
+ {
+  "w": "assume",
+  "ipa": "/əˈsuːm/",
+  "pos": "fiil",
+  "tr": "varsaymak; üstlenmek",
+  "syn": [
+   "suppose",
+   "presume; take on"
+  ],
+  "ex": "We cannot assume that the trend will continue.",
+  "exTr": "Eğilimin süreceğini varsayamayız.",
+  "cat": "academic",
+  "f": 3,
+  "img": "thinking person"
+ },
+ {
+  "w": "assumption",
+  "ipa": "/əˈsʌmpʃn/",
+  "pos": "isim",
+  "tr": "varsayım",
+  "syn": [
+   "presumption",
+   "belief",
+   "premise"
+  ],
+  "ex": "The theory is based on a false assumption.",
+  "exTr": "Teori yanlış bir varsayıma dayanıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "question mark"
+ },
+ {
+  "w": "attempt",
+  "ipa": "/əˈtempt/",
+  "pos": "fiil / isim",
+  "tr": "denemek; girişim",
+  "syn": [
+   "try",
+   "endeavour; effort"
+  ],
+  "ex": "Scientists attempted to clone the animal.",
+  "exTr": "Bilim insanları hayvanı klonlamaya çalıştı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "high jump athlete"
+ },
+ {
+  "w": "attitude",
+  "ipa": "/ˈætɪtuːd/",
+  "pos": "isim",
+  "tr": "tutum, davranış",
+  "syn": [
+   "approach",
+   "outlook",
+   "stance"
+  ],
+  "ex": "Public attitudes towards recycling have changed.",
+  "exTr": "Kamuoyunun geri dönüşüme karşı tutumu değişti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "recycling"
+ },
+ {
+  "w": "barrier",
+  "ipa": "/ˈbæriər/",
+  "pos": "isim",
+  "tr": "engel, bariyer",
+  "syn": [
+   "obstacle",
+   "barrier",
+   "hurdle"
+  ],
+  "ex": "Language can be a barrier to integration.",
+  "exTr": "Dil, uyum için bir engel olabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "fence barrier"
+ },
+ {
+  "w": "blame",
+  "ipa": "/bleɪm/",
+  "pos": "fiil / isim",
+  "tr": "suçlamak; suç",
+  "syn": [
+   "accuse",
+   "hold responsible; fault"
+  ],
+  "ex": "Experts blame poor diet for rising obesity.",
+  "exTr": "Uzmanlar artan obeziteden kötü beslenmeyi sorumlu tutuyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "junk food"
+ },
+ {
+  "w": "boost",
+  "ipa": "/buːst/",
+  "pos": "fiil / isim",
+  "tr": "artırmak, desteklemek; artış",
+  "syn": [
+   "increase",
+   "raise",
+   "enhance"
+  ],
+  "ex": "Tourism has boosted the local economy.",
+  "exTr": "Turizm yerel ekonomiyi canlandırdı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "tourists old town"
+ },
+ {
+  "w": "burden",
+  "ipa": "/ˈbɜːrdn/",
+  "pos": "isim",
+  "tr": "yük",
+  "syn": [
+   "load",
+   "weight",
+   "responsibility"
+  ],
+  "ex": "Rising costs place a heavy burden on families.",
+  "exTr": "Artan maliyetler ailelere ağır bir yük getiriyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "heavy load"
+ },
+ {
+  "w": "capable",
+  "ipa": "/ˈkeɪpəbl/",
+  "pos": "sıfat",
+  "tr": "yetenekli, -e muktedir",
+  "syn": [
+   "able",
+   "competent",
+   "skilled"
+  ],
+  "ex": "Crows are capable of solving complex puzzles.",
+  "exTr": "Kargalar karmaşık bulmacaları çözebilecek yetenektedir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "crow bird"
+ },
+ {
+  "w": "capacity",
+  "ipa": "/kəˈpæsəti/",
+  "pos": "isim",
+  "tr": "kapasite, yetenek",
+  "syn": [
+   "ability",
+   "volume",
+   "size"
+  ],
+  "ex": "The brain has an enormous capacity for learning.",
+  "exTr": "Beynin muazzam bir öğrenme kapasitesi vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "brain illustration"
+ },
+ {
+  "w": "challenge",
+  "ipa": "/ˈtʃælɪndʒ/",
+  "pos": "isim / fiil",
+  "tr": "zorluk, meydan okuma; sorgulamak",
+  "syn": [
+   "difficulty",
+   "test; question"
+  ],
+  "ex": "Climate change is the greatest challenge of our time.",
+  "exTr": "İklim değişikliği çağımızın en büyük zorluğudur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "climber cliff"
+ },
+ {
+  "w": "circumstance",
+  "ipa": "/ˈsɜːrkəmstæns/",
+  "pos": "isim",
+  "tr": "durum, koşul",
+  "syn": [
+   "situation",
+   "condition",
+   "case"
+  ],
+  "ex": "Under no circumstances should you open the door.",
+  "exTr": "Hiçbir koşulda kapıyı açmamalısın.",
+  "cat": "academic",
+  "f": 3,
+  "img": "closed door"
+ },
+ {
+  "w": "cite",
+  "ipa": "/saɪt/",
+  "pos": "fiil",
+  "tr": "alıntı yapmak, örnek göstermek",
+  "syn": [
+   "quote",
+   "mention",
+   "refer to"
+  ],
+  "ex": "The report cites several recent studies.",
+  "exTr": "Rapor birkaç yeni çalışmaya atıf yapıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "academic papers"
+ },
+ {
+  "w": "clarify",
+  "ipa": "/ˈklærəfaɪ/",
+  "pos": "fiil",
+  "tr": "açıklığa kavuşturmak",
+  "syn": [
+   "explain",
+   "make clear",
+   "simplify"
+  ],
+  "ex": "Could you clarify what you mean?",
+  "exTr": "Ne demek istediğini açıklar mısın?",
+  "cat": "academic",
+  "f": 2,
+  "img": "clear water lake"
+ },
+ {
+  "w": "coexist",
+  "ipa": "/ˌkoʊɪɡˈzɪst/",
+  "pos": "fiil",
+  "tr": "bir arada var olmak",
+  "syn": [
+   "live together",
+   "coincide"
+  ],
+  "ex": "Humans and wildlife can coexist peacefully.",
+  "exTr": "İnsanlar ve yaban hayatı barış içinde bir arada yaşayabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "deer near village"
+ },
+ {
+  "w": "cognitive",
+  "ipa": "/ˈkɑːɡnətɪv/",
+  "pos": "sıfat",
+  "tr": "bilişsel",
+  "syn": [
+   "mental",
+   "intellectual"
+  ],
+  "ex": "Reading improves cognitive skills in children.",
+  "exTr": "Okumak çocuklarda bilişsel becerileri geliştirir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "child reading"
+ },
+ {
+  "w": "collaborate",
+  "ipa": "/kəˈlæbəreɪt/",
+  "pos": "fiil",
+  "tr": "iş birliği yapmak",
+  "syn": [
+   "cooperate",
+   "work together",
+   "team up"
+  ],
+  "ex": "Scientists from ten countries collaborated on the project.",
+  "exTr": "On ülkeden bilim insanı proje üzerinde iş birliği yaptı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "team collaboration"
+ },
+ {
+  "w": "commence",
+  "ipa": "/kəˈmens/",
+  "pos": "fiil",
+  "tr": "başlamak, başlatmak",
+  "syn": [
+   "begin",
+   "start",
+   "initiate"
+  ],
+  "ex": "The ceremony will commence at noon.",
+  "exTr": "Tören öğlen başlayacak.",
+  "cat": "academic",
+  "f": 2,
+  "img": "ceremony hall"
+ },
+ {
+  "w": "commitment",
+  "ipa": "/kəˈmɪtmənt/",
+  "pos": "isim",
+  "tr": "bağlılık, taahhüt",
+  "syn": [
+   "dedication",
+   "pledge",
+   "devotion"
+  ],
+  "ex": "Learning a language requires commitment.",
+  "exTr": "Bir dil öğrenmek bağlılık gerektirir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "studying desk night"
+ },
+ {
+  "w": "compatible",
+  "ipa": "/kəmˈpætəbl/",
+  "pos": "sıfat",
+  "tr": "uyumlu",
+  "syn": [
+   "consistent",
+   "harmonious",
+   "suitable"
+  ],
+  "ex": "The software is compatible with most phones.",
+  "exTr": "Yazılım çoğu telefonla uyumludur.",
+  "cat": "academic",
+  "f": 2,
+  "img": "phones devices"
+ },
+ {
+  "w": "compile",
+  "ipa": "/kəmˈpaɪl/",
+  "pos": "fiil",
+  "tr": "derlemek, toplamak",
+  "syn": [
+   "collect",
+   "gather",
+   "assemble"
+  ],
+  "ex": "Researchers compiled data from 30 hospitals.",
+  "exTr": "Araştırmacılar 30 hastaneden veri derledi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "files folders"
+ },
+ {
+  "w": "complement",
+  "ipa": "/ˈkɑːmplɪment/",
+  "pos": "fiil",
+  "tr": "tamamlamak",
+  "syn": [
+   "complete",
+   "enhance",
+   "supplement"
+  ],
+  "ex": "Wine complements the flavour of cheese.",
+  "exTr": "Şarap peynirin lezzetini tamamlar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "cheese board"
+ },
+ {
+  "w": "comply",
+  "ipa": "/kəmˈplaɪ/",
+  "pos": "fiil",
+  "tr": "uymak, riayet etmek",
+  "syn": [
+   "obey",
+   "follow",
+   "conform"
+  ],
+  "ex": "Factories must comply with environmental laws.",
+  "exTr": "Fabrikalar çevre yasalarına uymak zorundadır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "factory green"
+ },
+ {
+  "w": "component",
+  "ipa": "/kəmˈpoʊnənt/",
+  "pos": "isim",
+  "tr": "bileşen, parça",
+  "syn": [
+   "part",
+   "element",
+   "ingredient"
+  ],
+  "ex": "Trust is a key component of any relationship.",
+  "exTr": "Güven, her ilişkinin temel bileşenidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "machine parts"
+ },
+ {
+  "w": "comprehend",
+  "ipa": "/ˌkɑːmprɪˈhend/",
+  "pos": "fiil",
+  "tr": "kavramak, anlamak",
+  "syn": [
+   "understand",
+   "grasp",
+   "follow"
+  ],
+  "ex": "It is difficult to comprehend the size of the universe.",
+  "exTr": "Evrenin büyüklüğünü kavramak zordur.",
+  "cat": "academic",
+  "f": 2,
+  "img": "milky way"
+ },
+ {
+  "w": "conceive",
+  "ipa": "/kənˈsiːv/",
+  "pos": "fiil",
+  "tr": "tasarlamak, düşünmek; gebe kalmak",
+  "syn": [
+   "imagine",
+   "devise",
+   "envisage"
+  ],
+  "ex": "The idea was conceived by a group of students.",
+  "exTr": "Fikir bir grup öğrenci tarafından tasarlandı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "students brainstorming"
+ },
+ {
+  "w": "concentrate",
+  "ipa": "/ˈkɑːnsntreɪt/",
+  "pos": "fiil",
+  "tr": "yoğunlaşmak, toplamak",
+  "syn": [
+   "focus",
+   "centre",
+   "gather"
+  ],
+  "ex": "It is hard to concentrate in a noisy room.",
+  "exTr": "Gürültülü bir odada yoğunlaşmak zordur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "focused student"
+ },
+ {
+  "w": "concern",
+  "ipa": "/kənˈsɜːrn/",
+  "pos": "isim / fiil",
+  "tr": "endişe; ilgilendirmek",
+  "syn": [
+   "worry",
+   "anxiety; involve"
+  ],
+  "ex": "There is growing concern about air quality.",
+  "exTr": "Hava kalitesiyle ilgili artan bir endişe var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "city smog"
+ },
+ {
+  "w": "conclude",
+  "ipa": "/kənˈkluːd/",
+  "pos": "fiil",
+  "tr": "sonuca varmak; bitirmek",
+  "syn": [
+   "deduce",
+   "infer; end"
+  ],
+  "ex": "The researchers concluded that the drug was safe.",
+  "exTr": "Araştırmacılar ilacın güvenli olduğu sonucuna vardı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "research conclusion"
+ },
+ {
+  "w": "conduct",
+  "ipa": "/kənˈdʌkt/",
+  "pos": "fiil",
+  "tr": "yürütmek, yönetmek; iletmek",
+  "syn": [
+   "carry out",
+   "perform; transmit"
+  ],
+  "ex": "The survey was conducted in five cities.",
+  "exTr": "Anket beş şehirde yürütüldü.",
+  "cat": "academic",
+  "f": 3,
+  "img": "survey clipboard"
+ },
+ {
+  "w": "confine",
+  "ipa": "/kənˈfaɪn/",
+  "pos": "fiil",
+  "tr": "sınırlamak, kapatmak",
+  "syn": [
+   "restrict",
+   "limit",
+   "enclose"
+  ],
+  "ex": "The disease is confined to a small area.",
+  "exTr": "Hastalık küçük bir bölgeyle sınırlı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "cage bird"
+ },
+ {
+  "w": "confront",
+  "ipa": "/kənˈfrʌnt/",
+  "pos": "fiil",
+  "tr": "yüzleşmek, karşı karşıya gelmek",
+  "syn": [
+   "face",
+   "tackle",
+   "challenge"
+  ],
+  "ex": "We must confront the problem of poverty.",
+  "exTr": "Yoksulluk sorunuyla yüzleşmeliyiz.",
+  "cat": "academic",
+  "f": 2,
+  "img": "face to face"
+ },
+ {
+  "w": "consequence",
+  "ipa": "/ˈkɑːnsɪkwens/",
+  "pos": "isim",
+  "tr": "sonuç",
+  "syn": [
+   "result",
+   "outcome",
+   "effect"
+  ],
+  "ex": "Pollution has serious consequences for health.",
+  "exTr": "Kirliliğin sağlık için ciddi sonuçları vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "polluted beach"
+ },
+ {
+  "w": "consequently",
+  "ipa": "/ˈkɑːnsɪkwentli/",
+  "pos": "zarf",
+  "tr": "sonuç olarak, bu nedenle",
+  "syn": [
+   "therefore",
+   "thus",
+   "as a result"
+  ],
+  "ex": "He missed the bus and consequently was late.",
+  "exTr": "Otobüsü kaçırdı ve sonuç olarak geç kaldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bus stop"
+ },
+ {
+  "w": "conserve",
+  "ipa": "/kənˈsɜːrv/",
+  "pos": "fiil",
+  "tr": "korumak, tasarruf etmek",
+  "syn": [
+   "preserve",
+   "save",
+   "protect"
+  ],
+  "ex": "We should conserve water during summer.",
+  "exTr": "Yaz boyunca su tasarrufu yapmalıyız.",
+  "cat": "academic",
+  "f": 3,
+  "img": "water tap"
+ },
+ {
+  "w": "considerably",
+  "ipa": "/kənˈsɪdərəbli/",
+  "pos": "zarf",
+  "tr": "önemli ölçüde",
+  "syn": [
+   "significantly",
+   "greatly",
+   "substantially"
+  ],
+  "ex": "Prices have risen considerably this year.",
+  "exTr": "Fiyatlar bu yıl önemli ölçüde arttı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "market prices"
+ },
+ {
+  "w": "constant",
+  "ipa": "/ˈkɑːnstənt/",
+  "pos": "sıfat",
+  "tr": "sabit, sürekli",
+  "syn": [
+   "continuous",
+   "steady",
+   "permanent"
+  ],
+  "ex": "The speed of light is constant.",
+  "exTr": "Işık hızı sabittir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "light beam"
+ },
+ {
+  "w": "construct",
+  "ipa": "/kənˈstrʌkt/",
+  "pos": "fiil",
+  "tr": "inşa etmek",
+  "syn": [
+   "build",
+   "erect",
+   "assemble"
+  ],
+  "ex": "The bridge was constructed in 1890.",
+  "exTr": "Köprü 1890'da inşa edildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bridge construction"
+ },
+ {
+  "w": "consume",
+  "ipa": "/kənˈsuːm/",
+  "pos": "fiil",
+  "tr": "tüketmek",
+  "syn": [
+   "use",
+   "eat",
+   "use up"
+  ],
+  "ex": "Americans consume large amounts of sugar.",
+  "exTr": "Amerikalılar büyük miktarda şeker tüketir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sugar sweets"
+ },
+ {
+  "w": "contemplate",
+  "ipa": "/ˈkɑːntəmpleɪt/",
+  "pos": "fiil",
+  "tr": "düşünüp taşınmak, tasarlamak",
+  "syn": [
+   "consider",
+   "think about",
+   "ponder"
+  ],
+  "ex": "She is contemplating a career change.",
+  "exTr": "Kariyer değişikliği yapmayı düşünüyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "woman window thinking"
+ },
+ {
+  "w": "contrary",
+  "ipa": "/ˈkɑːntreri/",
+  "pos": "sıfat / isim",
+  "tr": "aksi, zıt",
+  "syn": [
+   "opposite",
+   "opposing"
+  ],
+  "ex": "Contrary to popular belief, bats are not blind.",
+  "exTr": "Yaygın inanışın aksine yarasalar kör değildir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bat flying"
+ },
+ {
+  "w": "contribute",
+  "ipa": "/kənˈtrɪbjuːt/",
+  "pos": "fiil",
+  "tr": "katkıda bulunmak; yol açmak",
+  "syn": [
+   "add to",
+   "donate",
+   "play a part"
+  ],
+  "ex": "Several factors contributed to the crisis.",
+  "exTr": "Krize birçok etken katkıda bulundu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "hands donating"
+ },
+ {
+  "w": "convey",
+  "ipa": "/kənˈveɪ/",
+  "pos": "fiil",
+  "tr": "iletmek, aktarmak",
+  "syn": [
+   "communicate",
+   "express",
+   "transmit"
+  ],
+  "ex": "Music can convey emotions without words.",
+  "exTr": "Müzik duyguları kelimeler olmadan iletebilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "violin music"
+ },
+ {
+  "w": "convince",
+  "ipa": "/kənˈvɪns/",
+  "pos": "fiil",
+  "tr": "ikna etmek",
+  "syn": [
+   "persuade",
+   "assure",
+   "satisfy"
+  ],
+  "ex": "She convinced her parents to buy a dog.",
+  "exTr": "Ebeveynlerini bir köpek almaya ikna etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "family dog"
+ },
+ {
+  "w": "correlation",
+  "ipa": "/ˌkɔːrəˈleɪʃn/",
+  "pos": "isim",
+  "tr": "ilişki, bağıntı",
+  "syn": [
+   "connection",
+   "link",
+   "relationship"
+  ],
+  "ex": "There is a strong correlation between income and health.",
+  "exTr": "Gelir ile sağlık arasında güçlü bir ilişki vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "scatter graph"
+ },
+ {
+  "w": "counterpart",
+  "ipa": "/ˈkaʊntərpɑːrt/",
+  "pos": "isim",
+  "tr": "muadil, karşılığı",
+  "syn": [
+   "equivalent",
+   "peer",
+   "match"
+  ],
+  "ex": "The minister met his French counterpart.",
+  "exTr": "Bakan Fransız mevkidaşıyla görüştü.",
+  "cat": "academic",
+  "f": 2,
+  "img": "handshake diplomats"
+ },
+ {
+  "w": "criteria",
+  "ipa": "/kraɪˈtɪriə/",
+  "pos": "isim",
+  "tr": "ölçütler, kriterler",
+  "syn": [
+   "standards",
+   "measures",
+   "benchmarks"
+  ],
+  "ex": "Applicants must meet strict criteria.",
+  "exTr": "Başvuru sahipleri katı kriterleri karşılamalıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "checklist"
+ },
+ {
+  "w": "cultivate",
+  "ipa": "/ˈkʌltɪveɪt/",
+  "pos": "fiil",
+  "tr": "yetiştirmek, ekip biçmek; geliştirmek",
+  "syn": [
+   "grow",
+   "farm; develop"
+  ],
+  "ex": "Rice is cultivated in wet regions.",
+  "exTr": "Pirinç nemli bölgelerde yetiştirilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "rice terraces"
+ },
+ {
+  "w": "currently",
+  "ipa": "/ˈkɜːrəntli/",
+  "pos": "zarf",
+  "tr": "şu anda",
+  "syn": [
+   "now",
+   "at present",
+   "presently"
+  ],
+  "ex": "The museum is currently closed for repairs.",
+  "exTr": "Müze şu anda tadilat nedeniyle kapalı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "closed museum"
+ },
+ {
+  "w": "decisive",
+  "ipa": "/dɪˈsaɪsɪv/",
+  "pos": "sıfat",
+  "tr": "belirleyici, kesin",
+  "syn": [
+   "conclusive",
+   "crucial",
+   "determining"
+  ],
+  "ex": "The battle was a decisive moment in history.",
+  "exTr": "Savaş tarihte belirleyici bir an oldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "chess checkmate"
+ },
+ {
+  "w": "dedicate",
+  "ipa": "/ˈdedɪkeɪt/",
+  "pos": "fiil",
+  "tr": "adamak, ithaf etmek",
+  "syn": [
+   "devote",
+   "commit",
+   "give"
+  ],
+  "ex": "She dedicated her life to helping the poor.",
+  "exTr": "Hayatını yoksullara yardıma adadı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "volunteer helping"
+ },
+ {
+  "w": "deficiency",
+  "ipa": "/dɪˈfɪʃnsi/",
+  "pos": "isim",
+  "tr": "eksiklik, yetersizlik",
+  "syn": [
+   "lack",
+   "shortage",
+   "deficit"
+  ],
+  "ex": "Vitamin D deficiency is common in winter.",
+  "exTr": "D vitamini eksikliği kışın yaygındır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "winter sun"
+ },
+ {
+  "w": "define",
+  "ipa": "/dɪˈfaɪn/",
+  "pos": "fiil",
+  "tr": "tanımlamak",
+  "syn": [
+   "describe",
+   "explain",
+   "specify"
+  ],
+  "ex": "It is difficult to define intelligence.",
+  "exTr": "Zekâyı tanımlamak zordur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dictionary"
+ },
+ {
+  "w": "demand",
+  "ipa": "/dɪˈmænd/",
+  "pos": "isim / fiil",
+  "tr": "talep; talep etmek",
+  "syn": [
+   "request",
+   "need; require"
+  ],
+  "ex": "Demand for electric cars is increasing.",
+  "exTr": "Elektrikli otomobillere talep artıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "electric car charging"
+ },
+ {
+  "w": "deny",
+  "ipa": "/dɪˈnaɪ/",
+  "pos": "fiil",
+  "tr": "inkâr etmek, reddetmek",
+  "syn": [
+   "refuse",
+   "reject",
+   "contradict"
+  ],
+  "ex": "He denied all the accusations.",
+  "exTr": "Tüm suçlamaları reddetti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "hand stop gesture"
+ },
+ {
+  "w": "depict",
+  "ipa": "/dɪˈpɪkt/",
+  "pos": "fiil",
+  "tr": "tasvir etmek, betimlemek",
+  "syn": [
+   "portray",
+   "represent",
+   "show"
+  ],
+  "ex": "The painting depicts a busy harbour.",
+  "exTr": "Tablo hareketli bir limanı tasvir ediyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "harbour painting"
+ },
+ {
+  "w": "deprivation",
+  "ipa": "/ˌdeprɪˈveɪʃn/",
+  "pos": "isim",
+  "tr": "yoksunluk",
+  "syn": [
+   "lack",
+   "poverty",
+   "want"
+  ],
+  "ex": "Sleep deprivation affects memory.",
+  "exTr": "Uykusuzluk hafızayı etkiler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tired person night"
+ },
+ {
+  "w": "detect",
+  "ipa": "/dɪˈtekt/",
+  "pos": "fiil",
+  "tr": "tespit etmek, saptamak",
+  "syn": [
+   "discover",
+   "notice",
+   "identify"
+  ],
+  "ex": "Dogs can detect certain diseases by smell.",
+  "exTr": "Köpekler bazı hastalıkları kokuyla tespit edebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dog sniffing"
+ },
+ {
+  "w": "determine",
+  "ipa": "/dɪˈtɜːrmɪn/",
+  "pos": "fiil",
+  "tr": "belirlemek, saptamak",
+  "syn": [
+   "decide",
+   "establish",
+   "find out"
+  ],
+  "ex": "Genes determine the colour of our eyes.",
+  "exTr": "Genler gözlerimizin rengini belirler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "eyes close up"
+ },
+ {
+  "w": "devise",
+  "ipa": "/dɪˈvaɪz/",
+  "pos": "fiil",
+  "tr": "tasarlamak, icat etmek",
+  "syn": [
+   "invent",
+   "design",
+   "plan"
+  ],
+  "ex": "Engineers devised a new way to store energy.",
+  "exTr": "Mühendisler enerji depolamak için yeni bir yol tasarladı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "battery technology"
+ },
+ {
+  "w": "devote",
+  "ipa": "/dɪˈvoʊt/",
+  "pos": "fiil",
+  "tr": "adamak, ayırmak",
+  "syn": [
+   "dedicate",
+   "commit",
+   "allocate"
+  ],
+  "ex": "He devoted his weekends to research.",
+  "exTr": "Hafta sonlarını araştırmaya ayırdı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "weekend study"
+ },
+ {
+  "w": "dispose of",
+  "ipa": "/dɪˈspoʊz əv/",
+  "pos": "fiil",
+  "tr": "atmak, bertaraf etmek",
+  "syn": [
+   "get rid of",
+   "discard",
+   "throw away"
+  ],
+  "ex": "Batteries must be disposed of safely.",
+  "exTr": "Piller güvenli bir şekilde atılmalıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "battery recycling"
+ },
+ {
+  "w": "dispute",
+  "ipa": "/dɪˈspjuːt/",
+  "pos": "isim / fiil",
+  "tr": "anlaşmazlık; itiraz etmek",
+  "syn": [
+   "argument",
+   "disagreement; contest"
+  ],
+  "ex": "The two countries have a border dispute.",
+  "exTr": "İki ülkenin sınır anlaşmazlığı var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "border fence"
+ },
+ {
+  "w": "distinguish",
+  "ipa": "/dɪˈstɪŋɡwɪʃ/",
+  "pos": "fiil",
+  "tr": "ayırt etmek",
+  "syn": [
+   "differentiate",
+   "tell apart",
+   "discriminate"
+  ],
+  "ex": "Some people cannot distinguish red from green.",
+  "exTr": "Bazı insanlar kırmızıyı yeşilden ayırt edemez.",
+  "cat": "academic",
+  "f": 3,
+  "img": "red green apples"
+ },
+ {
+  "w": "distort",
+  "ipa": "/dɪˈstɔːrt/",
+  "pos": "fiil",
+  "tr": "çarpıtmak, bozmak",
+  "syn": [
+   "twist",
+   "misrepresent",
+   "warp"
+  ],
+  "ex": "The media sometimes distorts the facts.",
+  "exTr": "Medya bazen gerçekleri çarpıtır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "distorted mirror"
+ },
+ {
+  "w": "domestic",
+  "ipa": "/dəˈmestɪk/",
+  "pos": "sıfat",
+  "tr": "yerli, iç; evcil",
+  "syn": [
+   "national",
+   "internal; household"
+  ],
+  "ex": "Domestic flights were cancelled due to fog.",
+  "exTr": "Sis nedeniyle iç hat uçuşları iptal edildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "airplane fog"
+ },
+ {
+  "w": "dramatically",
+  "ipa": "/drəˈmætɪkli/",
+  "pos": "zarf",
+  "tr": "çarpıcı biçimde, büyük ölçüde",
+  "syn": [
+   "sharply",
+   "significantly",
+   "considerably"
+  ],
+  "ex": "The number of tourists has risen dramatically.",
+  "exTr": "Turist sayısı çarpıcı biçimde arttı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "crowded beach"
+ },
+ {
+  "w": "durable",
+  "ipa": "/ˈdʊrəbl/",
+  "pos": "sıfat",
+  "tr": "dayanıklı",
+  "syn": [
+   "long-lasting",
+   "sturdy",
+   "tough"
+  ],
+  "ex": "Stone is more durable than wood.",
+  "exTr": "Taş ahşaptan daha dayanıklıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "stone wall"
+ },
+ {
+  "w": "elaborate",
+  "ipa": "/ɪˈlæbərət/",
+  "pos": "sıfat / fiil",
+  "tr": "ayrıntılı; detaylandırmak",
+  "syn": [
+   "detailed",
+   "complex; expand"
+  ],
+  "ex": "They made elaborate plans for the trip.",
+  "exTr": "Gezi için ayrıntılı planlar yaptılar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "travel planning map"
+ },
+ {
+  "w": "elderly",
+  "ipa": "/ˈeldərli/",
+  "pos": "sıfat",
+  "tr": "yaşlı",
+  "syn": [
+   "old",
+   "aged",
+   "senior"
+  ],
+  "ex": "Elderly people are more vulnerable to the flu.",
+  "exTr": "Yaşlılar gribe karşı daha savunmasızdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "elderly couple"
+ },
+ {
+  "w": "eligible",
+  "ipa": "/ˈelɪdʒəbl/",
+  "pos": "sıfat",
+  "tr": "uygun, hak sahibi",
+  "syn": [
+   "qualified",
+   "entitled",
+   "suitable"
+  ],
+  "ex": "Students over 18 are eligible for the scholarship.",
+  "exTr": "18 yaş üstü öğrenciler bursa başvurabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "scholarship student"
+ },
+ {
+  "w": "embrace",
+  "ipa": "/ɪmˈbreɪs/",
+  "pos": "fiil",
+  "tr": "benimsemek; kucaklamak",
+  "syn": [
+   "adopt",
+   "accept; hug"
+  ],
+  "ex": "Young people quickly embrace new technology.",
+  "exTr": "Gençler yeni teknolojiyi hızla benimser.",
+  "cat": "academic",
+  "f": 2,
+  "img": "teens smartphones"
+ },
+ {
+  "w": "encounter",
+  "ipa": "/ɪnˈkaʊntər/",
+  "pos": "fiil / isim",
+  "tr": "karşılaşmak; karşılaşma",
+  "syn": [
+   "meet",
+   "face",
+   "come across"
+  ],
+  "ex": "Explorers encountered many dangers in the jungle.",
+  "exTr": "Kâşifler ormanda birçok tehlikeyle karşılaştı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "jungle explorer"
+ },
+ {
+  "w": "endangered",
+  "ipa": "/ɪnˈdeɪndʒərd/",
+  "pos": "sıfat",
+  "tr": "nesli tehlikede olan",
+  "syn": [
+   "threatened",
+   "at risk"
+  ],
+  "ex": "The snow leopard is an endangered species.",
+  "exTr": "Kar leoparı nesli tehlikede olan bir türdür.",
+  "cat": "academic",
+  "f": 3,
+  "img": "snow leopard"
+ },
+ {
+  "w": "endure",
+  "ipa": "/ɪnˈdʊr/",
+  "pos": "fiil",
+  "tr": "katlanmak, dayanmak",
+  "syn": [
+   "bear",
+   "tolerate",
+   "withstand"
+  ],
+  "ex": "Camels can endure long periods without water.",
+  "exTr": "Develer uzun süre susuzluğa dayanabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "camel caravan"
+ },
+ {
+  "w": "enforce",
+  "ipa": "/ɪnˈfɔːrs/",
+  "pos": "fiil",
+  "tr": "uygulamak, yürürlüğe koymak",
+  "syn": [
+   "impose",
+   "apply",
+   "implement"
+  ],
+  "ex": "The police enforce traffic laws.",
+  "exTr": "Polis trafik kurallarını uygular.",
+  "cat": "academic",
+  "f": 2,
+  "img": "traffic police"
+ },
+ {
+  "w": "enrich",
+  "ipa": "/ɪnˈrɪtʃ/",
+  "pos": "fiil",
+  "tr": "zenginleştirmek",
+  "syn": [
+   "enhance",
+   "improve",
+   "enlarge"
+  ],
+  "ex": "Travel enriches our understanding of other cultures.",
+  "exTr": "Seyahat diğer kültürleri anlayışımızı zenginleştirir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "travel culture market"
+ },
+ {
+  "w": "entail",
+  "ipa": "/ɪnˈteɪl/",
+  "pos": "fiil",
+  "tr": "gerektirmek, içermek",
+  "syn": [
+   "involve",
+   "require",
+   "necessitate"
+  ],
+  "ex": "The job entails a lot of travelling.",
+  "exTr": "İş çok fazla seyahat gerektiriyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "business travel"
+ },
+ {
+  "w": "equivalent",
+  "ipa": "/ɪˈkwɪvələnt/",
+  "pos": "sıfat / isim",
+  "tr": "eşdeğer, denk",
+  "syn": [
+   "equal",
+   "comparable",
+   "corresponding"
+  ],
+  "ex": "One kilometre is equivalent to 1,000 metres.",
+  "exTr": "Bir kilometre 1.000 metreye eşittir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "ruler measure"
+ },
+ {
+  "w": "eradicate",
+  "ipa": "/ɪˈrædɪkeɪt/",
+  "pos": "fiil",
+  "tr": "kökünü kazımak, yok etmek",
+  "syn": [
+   "eliminate",
+   "wipe out",
+   "abolish"
+  ],
+  "ex": "Smallpox was eradicated in 1980.",
+  "exTr": "Çiçek hastalığı 1980'de yok edildi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "vaccination"
+ },
+ {
+  "w": "establish",
+  "ipa": "/ɪˈstæblɪʃ/",
+  "pos": "fiil",
+  "tr": "kurmak; kanıtlamak",
+  "syn": [
+   "found",
+   "set up; prove"
+  ],
+  "ex": "The university was established in 1453.",
+  "exTr": "Üniversite 1453'te kuruldu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "old university"
+ },
+ {
+  "w": "estimate",
+  "ipa": "/ˈestɪmeɪt/",
+  "pos": "fiil / isim",
+  "tr": "tahmin etmek; tahmin",
+  "syn": [
+   "calculate",
+   "assess; approximation"
+  ],
+  "ex": "Scientists estimate that the Earth is 4.5 billion years old.",
+  "exTr": "Bilim insanları Dünya'nın 4,5 milyar yaşında olduğunu tahmin ediyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "earth globe"
+ },
+ {
+  "w": "ethical",
+  "ipa": "/ˈeθɪkl/",
+  "pos": "sıfat",
+  "tr": "etik, ahlaki",
+  "syn": [
+   "moral",
+   "principled",
+   "right"
+  ],
+  "ex": "Animal testing raises ethical questions.",
+  "exTr": "Hayvan deneyleri etik sorular doğurur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "lab mouse"
+ },
+ {
+  "w": "excessive",
+  "ipa": "/ɪkˈsesɪv/",
+  "pos": "sıfat",
+  "tr": "aşırı",
+  "syn": [
+   "extreme",
+   "too much",
+   "undue"
+  ],
+  "ex": "Excessive screen time can harm sleep.",
+  "exTr": "Aşırı ekran süresi uykuya zarar verebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "phone at night"
+ },
+ {
+  "w": "exhibit",
+  "ipa": "/ɪɡˈzɪbɪt/",
+  "pos": "fiil / isim",
+  "tr": "sergilemek, göstermek; sergi",
+  "syn": [
+   "display",
+   "show; exhibition"
+  ],
+  "ex": "Patients exhibited symptoms of fatigue.",
+  "exTr": "Hastalar yorgunluk belirtileri gösterdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "art exhibition"
+ },
+ {
+  "w": "explicit",
+  "ipa": "/ɪkˈsplɪsɪt/",
+  "pos": "sıfat",
+  "tr": "açık, net",
+  "syn": [
+   "clear",
+   "direct",
+   "plain"
+  ],
+  "ex": "The instructions were explicit.",
+  "exTr": "Talimatlar açıktı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "instruction manual"
+ },
+ {
+  "w": "exposure",
+  "ipa": "/ɪkˈspoʊʒər/",
+  "pos": "isim",
+  "tr": "maruz kalma",
+  "syn": [
+   "contact",
+   "subjection"
+  ],
+  "ex": "Long exposure to the sun can damage the skin.",
+  "exTr": "Güneşe uzun süre maruz kalmak cilde zarar verebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sunbathing beach"
+ },
+ {
+  "w": "extensive",
+  "ipa": "/ɪkˈstensɪv/",
+  "pos": "sıfat",
+  "tr": "geniş, kapsamlı",
+  "syn": [
+   "wide",
+   "broad",
+   "comprehensive"
+  ],
+  "ex": "The fire caused extensive damage.",
+  "exTr": "Yangın büyük çapta hasara yol açtı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "burnt forest"
+ },
+ {
+  "w": "extract",
+  "ipa": "/ɪkˈstrækt/",
+  "pos": "fiil",
+  "tr": "çıkarmak, elde etmek",
+  "syn": [
+   "remove",
+   "take out",
+   "obtain"
+  ],
+  "ex": "Oil is extracted from olives.",
+  "exTr": "Yağ zeytinden elde edilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "olive oil"
+ },
+ {
+  "w": "fatal",
+  "ipa": "/ˈfeɪtl/",
+  "pos": "sıfat",
+  "tr": "ölümcül",
+  "syn": [
+   "deadly",
+   "lethal",
+   "mortal"
+  ],
+  "ex": "The disease can be fatal if untreated.",
+  "exTr": "Hastalık tedavi edilmezse ölümcül olabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hospital bed"
+ },
+ {
+  "w": "flaw",
+  "ipa": "/flɔː/",
+  "pos": "isim",
+  "tr": "kusur",
+  "syn": [
+   "defect",
+   "fault",
+   "weakness"
+  ],
+  "ex": "There is a serious flaw in the design.",
+  "exTr": "Tasarımda ciddi bir kusur var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "cracked glass"
+ },
+ {
+  "w": "forecast",
+  "ipa": "/ˈfɔːrkæst/",
+  "pos": "isim / fiil",
+  "tr": "tahmin; tahmin etmek",
+  "syn": [
+   "prediction; predict"
+  ],
+  "ex": "The weather forecast says it will rain tomorrow.",
+  "exTr": "Hava tahmini yarın yağmur yağacağını söylüyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "weather rain clouds"
+ },
+ {
+  "w": "foster",
+  "ipa": "/ˈfɑːstər/",
+  "pos": "fiil",
+  "tr": "teşvik etmek, geliştirmek",
+  "syn": [
+   "encourage",
+   "promote",
+   "nurture"
+  ],
+  "ex": "Teachers should foster creativity.",
+  "exTr": "Öğretmenler yaratıcılığı teşvik etmelidir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "children painting"
+ },
+ {
+  "w": "fulfil",
+  "ipa": "/fʊlˈfɪl/",
+  "pos": "fiil",
+  "tr": "yerine getirmek, gerçekleştirmek",
+  "syn": [
+   "achieve",
+   "carry out",
+   "satisfy"
+  ],
+  "ex": "She fulfilled her dream of becoming a pilot.",
+  "exTr": "Pilot olma hayalini gerçekleştirdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "pilot cockpit"
+ },
+ {
+  "w": "genuine",
+  "ipa": "/ˈdʒenjuɪn/",
+  "pos": "sıfat",
+  "tr": "gerçek, samimi",
+  "syn": [
+   "real",
+   "authentic",
+   "sincere"
+  ],
+  "ex": "He showed genuine interest in the project.",
+  "exTr": "Projeye gerçek bir ilgi gösterdi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "genuine smile"
+ },
+ {
+  "w": "gradually",
+  "ipa": "/ˈɡrædʒuəli/",
+  "pos": "zarf",
+  "tr": "yavaş yavaş, kademeli olarak",
+  "syn": [
+   "slowly",
+   "steadily",
+   "little by little"
+  ],
+  "ex": "The ice gradually melted.",
+  "exTr": "Buz yavaş yavaş eridi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "melting ice"
+ },
+ {
+  "w": "guarantee",
+  "ipa": "/ˌɡærənˈtiː/",
+  "pos": "fiil / isim",
+  "tr": "garanti etmek; garanti",
+  "syn": [
+   "ensure",
+   "promise; warranty"
+  ],
+  "ex": "Money does not guarantee happiness.",
+  "exTr": "Para mutluluğu garanti etmez.",
+  "cat": "academic",
+  "f": 3,
+  "img": "money happiness"
+ },
+ {
+  "w": "harsh",
+  "ipa": "/hɑːrʃ/",
+  "pos": "sıfat",
+  "tr": "sert, acımasız",
+  "syn": [
+   "severe",
+   "cruel",
+   "tough"
+  ],
+  "ex": "Few plants survive the harsh Arctic winter.",
+  "exTr": "Sert Kuzey Kutbu kışında çok az bitki hayatta kalır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "arctic winter"
+ },
+ {
+  "w": "heritage",
+  "ipa": "/ˈherɪtɪdʒ/",
+  "pos": "isim",
+  "tr": "miras",
+  "syn": [
+   "legacy",
+   "tradition",
+   "inheritance"
+  ],
+  "ex": "Istanbul is rich in cultural heritage.",
+  "exTr": "İstanbul kültürel miras açısından zengindir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hagia sophia"
+ },
+ {
+  "w": "highlight",
+  "ipa": "/ˈhaɪlaɪt/",
+  "pos": "fiil",
+  "tr": "vurgulamak, öne çıkarmak",
+  "syn": [
+   "emphasize",
+   "stress",
+   "underline"
+  ],
+  "ex": "The study highlights the dangers of smoking.",
+  "exTr": "Çalışma sigaranın tehlikelerini vurguluyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "highlighter"
+ },
+ {
+  "w": "hostile",
+  "ipa": "/ˈhɑːstl/",
+  "pos": "sıfat",
+  "tr": "düşmanca, elverişsiz",
+  "syn": [
+   "unfriendly",
+   "aggressive",
+   "adverse"
+  ],
+  "ex": "Mars has a hostile environment for life.",
+  "exTr": "Mars yaşam için elverişsiz bir ortama sahiptir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "mars surface"
+ },
+ {
+  "w": "illustrate",
+  "ipa": "/ˈɪləstreɪt/",
+  "pos": "fiil",
+  "tr": "örneklerle açıklamak, resimlemek",
+  "syn": [
+   "demonstrate",
+   "show",
+   "explain"
+  ],
+  "ex": "This example illustrates the problem clearly.",
+  "exTr": "Bu örnek sorunu açıkça gösteriyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "illustration drawing"
+ },
+ {
+  "w": "immigrant",
+  "ipa": "/ˈɪmɪɡrənt/",
+  "pos": "isim",
+  "tr": "göçmen",
+  "syn": [
+   "migrant",
+   "newcomer",
+   "settler"
+  ],
+  "ex": "Many immigrants arrived in the city after the war.",
+  "exTr": "Savaştan sonra şehre birçok göçmen geldi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "train station crowd"
+ },
+ {
+  "w": "impact",
+  "ipa": "/ˈɪmpækt/",
+  "pos": "isim / fiil",
+  "tr": "etki; etkilemek",
+  "syn": [
+   "effect",
+   "influence; affect"
+  ],
+  "ex": "Social media has a huge impact on young people.",
+  "exTr": "Sosyal medyanın gençler üzerinde büyük bir etkisi var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "social media phone"
+ },
+ {
+  "w": "impair",
+  "ipa": "/ɪmˈper/",
+  "pos": "fiil",
+  "tr": "bozmak, zayıflatmak",
+  "syn": [
+   "damage",
+   "weaken",
+   "harm"
+  ],
+  "ex": "Alcohol impairs judgement.",
+  "exTr": "Alkol muhakemeyi bozar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "blurry vision"
+ },
+ {
+  "w": "implication",
+  "ipa": "/ˌɪmplɪˈkeɪʃn/",
+  "pos": "isim",
+  "tr": "sonuç, etki; ima",
+  "syn": [
+   "consequence",
+   "effect; suggestion"
+  ],
+  "ex": "The findings have important implications for medicine.",
+  "exTr": "Bulguların tıp açısından önemli sonuçları var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "medical research"
+ },
+ {
+  "w": "incentive",
+  "ipa": "/ɪnˈsentɪv/",
+  "pos": "isim",
+  "tr": "teşvik",
+  "syn": [
+   "motivation",
+   "encouragement",
+   "stimulus"
+  ],
+  "ex": "Tax incentives encourage people to buy electric cars.",
+  "exTr": "Vergi teşvikleri insanları elektrikli araba almaya özendiriyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "electric car"
+ },
+ {
+  "w": "incidence",
+  "ipa": "/ˈɪnsɪdəns/",
+  "pos": "isim",
+  "tr": "görülme sıklığı",
+  "syn": [
+   "rate",
+   "frequency",
+   "occurrence"
+  ],
+  "ex": "The incidence of asthma has increased.",
+  "exTr": "Astımın görülme sıklığı arttı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "inhaler"
+ },
+ {
+  "w": "incorporate",
+  "ipa": "/ɪnˈkɔːrpəreɪt/",
+  "pos": "fiil",
+  "tr": "dahil etmek, katmak",
+  "syn": [
+   "include",
+   "integrate",
+   "combine"
+  ],
+  "ex": "The new design incorporates solar panels.",
+  "exTr": "Yeni tasarım güneş panellerini içeriyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "house solar roof"
+ },
+ {
+  "w": "indicate",
+  "ipa": "/ˈɪndɪkeɪt/",
+  "pos": "fiil",
+  "tr": "göstermek, işaret etmek",
+  "syn": [
+   "show",
+   "suggest",
+   "point to"
+  ],
+  "ex": "Studies indicate that coffee may protect the liver.",
+  "exTr": "Çalışmalar kahvenin karaciğeri koruyabileceğini gösteriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "coffee cup"
+ },
+ {
+  "w": "indigenous",
+  "ipa": "/ɪnˈdɪdʒənəs/",
+  "pos": "sıfat",
+  "tr": "yerli, doğal",
+  "syn": [
+   "native",
+   "original",
+   "local"
+  ],
+  "ex": "Kangaroos are indigenous to Australia.",
+  "exTr": "Kangurular Avustralya'ya özgüdür.",
+  "cat": "academic",
+  "f": 2,
+  "img": "kangaroo"
+ },
+ {
+  "w": "inevitably",
+  "ipa": "/ɪnˈevɪtəbli/",
+  "pos": "zarf",
+  "tr": "kaçınılmaz olarak",
+  "syn": [
+   "unavoidably",
+   "necessarily",
+   "surely"
+  ],
+  "ex": "Prices will inevitably rise.",
+  "exTr": "Fiyatlar kaçınılmaz olarak yükselecek.",
+  "cat": "academic",
+  "f": 2,
+  "img": "rising arrow"
+ },
+ {
+  "w": "infer",
+  "ipa": "/ɪnˈfɜːr/",
+  "pos": "fiil",
+  "tr": "sonuç çıkarmak",
+  "syn": [
+   "deduce",
+   "conclude",
+   "derive"
+  ],
+  "ex": "What can we infer from these results?",
+  "exTr": "Bu sonuçlardan ne çıkarabiliriz?",
+  "cat": "academic",
+  "f": 2,
+  "img": "detective notes"
+ },
+ {
+  "w": "inferior",
+  "ipa": "/ɪnˈfɪriər/",
+  "pos": "sıfat",
+  "tr": "daha düşük, aşağı",
+  "syn": [
+   "lower",
+   "poorer",
+   "second-rate"
+  ],
+  "ex": "Cheap products are often of inferior quality.",
+  "exTr": "Ucuz ürünler genellikle daha düşük kalitededir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "broken product"
+ },
+ {
+  "w": "influence",
+  "ipa": "/ˈɪnfluəns/",
+  "pos": "isim / fiil",
+  "tr": "etki; etkilemek",
+  "syn": [
+   "effect",
+   "impact; affect"
+  ],
+  "ex": "Parents have a strong influence on their children.",
+  "exTr": "Ebeveynlerin çocukları üzerinde güçlü bir etkisi vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "parent child"
+ },
+ {
+  "w": "insight",
+  "ipa": "/ˈɪnsaɪt/",
+  "pos": "isim",
+  "tr": "kavrayış, içgörü",
+  "syn": [
+   "understanding",
+   "perception",
+   "awareness"
+  ],
+  "ex": "The book offers insight into human behaviour.",
+  "exTr": "Kitap insan davranışına dair bir içgörü sunuyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "open book light"
+ },
+ {
+  "w": "insist",
+  "ipa": "/ɪnˈsɪst/",
+  "pos": "fiil",
+  "tr": "ısrar etmek",
+  "syn": [
+   "demand",
+   "maintain",
+   "persist"
+  ],
+  "ex": "She insisted on paying for dinner.",
+  "exTr": "Akşam yemeğini ödemekte ısrar etti.",
+  "cat": "academic",
+  "f": 2,
+  "img": "restaurant dinner"
+ },
+ {
+  "w": "instance",
+  "ipa": "/ˈɪnstəns/",
+  "pos": "isim",
+  "tr": "örnek, durum",
+  "syn": [
+   "example",
+   "case",
+   "occurrence"
+  ],
+  "ex": "For instance, bees communicate by dancing.",
+  "exTr": "Örneğin arılar dans ederek iletişim kurar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "honey bees hive"
+ },
+ {
+  "w": "intention",
+  "ipa": "/ɪnˈtenʃn/",
+  "pos": "isim",
+  "tr": "niyet, amaç",
+  "syn": [
+   "aim",
+   "purpose",
+   "plan"
+  ],
+  "ex": "He had no intention of leaving the city.",
+  "exTr": "Şehirden ayrılmaya hiç niyeti yoktu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "city street person"
+ },
+ {
+  "w": "interpret",
+  "ipa": "/ɪnˈtɜːrprɪt/",
+  "pos": "fiil",
+  "tr": "yorumlamak; tercüme etmek",
+  "syn": [
+   "explain",
+   "understand; translate"
+  ],
+  "ex": "Scientists interpret the data differently.",
+  "exTr": "Bilim insanları verileri farklı yorumluyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "data charts"
+ },
+ {
+  "w": "intrinsic",
+  "ipa": "/ɪnˈtrɪnsɪk/",
+  "pos": "sıfat",
+  "tr": "özünde olan, içsel",
+  "syn": [
+   "inherent",
+   "natural",
+   "essential"
+  ],
+  "ex": "Nature has intrinsic value.",
+  "exTr": "Doğanın kendinde bir değeri vardır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "forest stream"
+ },
+ {
+  "w": "invariably",
+  "ipa": "/ɪnˈveriəbli/",
+  "pos": "zarf",
+  "tr": "her zaman, değişmez şekilde",
+  "syn": [
+   "always",
+   "constantly",
+   "without exception"
+  ],
+  "ex": "Overfishing invariably leads to the collapse of fish stocks.",
+  "exTr": "Aşırı avlanma her zaman balık stoklarının çökmesine yol açar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "fishing boat"
+ },
+ {
+  "w": "investigate",
+  "ipa": "/ɪnˈvestɪɡeɪt/",
+  "pos": "fiil",
+  "tr": "araştırmak, soruşturmak",
+  "syn": [
+   "examine",
+   "explore",
+   "look into"
+  ],
+  "ex": "Scientists are investigating the cause of the outbreak.",
+  "exTr": "Bilim insanları salgının nedenini araştırıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "scientist microscope"
+ },
+ {
+  "w": "isolate",
+  "ipa": "/ˈaɪsəleɪt/",
+  "pos": "fiil",
+  "tr": "izole etmek, ayırmak",
+  "syn": [
+   "separate",
+   "detach",
+   "quarantine"
+  ],
+  "ex": "Patients with the virus were isolated.",
+  "exTr": "Virüslü hastalar izole edildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "isolated island"
+ },
+ {
+  "w": "justify",
+  "ipa": "/ˈdʒʌstɪfaɪ/",
+  "pos": "fiil",
+  "tr": "haklı çıkarmak, gerekçelendirmek",
+  "syn": [
+   "defend",
+   "explain",
+   "warrant"
+  ],
+  "ex": "Nothing can justify violence.",
+  "exTr": "Hiçbir şey şiddeti haklı çıkaramaz.",
+  "cat": "academic",
+  "f": 2,
+  "img": "justice scale"
+ },
+ {
+  "w": "legitimate",
+  "ipa": "/lɪˈdʒɪtɪmət/",
+  "pos": "sıfat",
+  "tr": "meşru, yasal; haklı",
+  "syn": [
+   "lawful",
+   "legal; valid"
+  ],
+  "ex": "They have a legitimate reason to complain.",
+  "exTr": "Şikâyet etmek için haklı bir nedenleri var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "law books"
+ },
+ {
+  "w": "likewise",
+  "ipa": "/ˈlaɪkwaɪz/",
+  "pos": "zarf",
+  "tr": "aynı şekilde",
+  "syn": [
+   "similarly",
+   "also",
+   "in the same way"
+  ],
+  "ex": "Cats need exercise; likewise, dogs need daily walks.",
+  "exTr": "Kedilerin egzersize ihtiyacı vardır; aynı şekilde köpeklerin de günlük yürüyüşe.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dog walking"
+ },
+ {
+  "w": "maintain",
+  "ipa": "/meɪnˈteɪn/",
+  "pos": "fiil",
+  "tr": "sürdürmek, korumak; iddia etmek",
+  "syn": [
+   "keep",
+   "preserve; claim"
+  ],
+  "ex": "It is important to maintain a healthy weight.",
+  "exTr": "Sağlıklı bir kiloyu korumak önemlidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "healthy lifestyle"
+ },
+ {
+  "w": "manipulate",
+  "ipa": "/məˈnɪpjuleɪt/",
+  "pos": "fiil",
+  "tr": "manipüle etmek, yönlendirmek",
+  "syn": [
+   "control",
+   "influence",
+   "exploit"
+  ],
+  "ex": "Advertisers try to manipulate our emotions.",
+  "exTr": "Reklamcılar duygularımızı yönlendirmeye çalışır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "puppet strings"
+ },
+ {
+  "w": "marginal",
+  "ipa": "/ˈmɑːrdʒɪnl/",
+  "pos": "sıfat",
+  "tr": "küçük, önemsiz; sınırda",
+  "syn": [
+   "small",
+   "minor",
+   "slight"
+  ],
+  "ex": "There was only a marginal improvement.",
+  "exTr": "Sadece küçük bir iyileşme oldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "small plant growth"
+ },
+ {
+  "w": "merely",
+  "ipa": "/ˈmɪrli/",
+  "pos": "zarf",
+  "tr": "sadece, yalnızca",
+  "syn": [
+   "only",
+   "just",
+   "simply"
+  ],
+  "ex": "This is merely the beginning.",
+  "exTr": "Bu sadece başlangıç.",
+  "cat": "academic",
+  "f": 3,
+  "img": "start line"
+ },
+ {
+  "w": "migration",
+  "ipa": "/maɪˈɡreɪʃn/",
+  "pos": "isim",
+  "tr": "göç",
+  "syn": [
+   "movement",
+   "relocation"
+  ],
+  "ex": "Bird migration is triggered by changes in daylight.",
+  "exTr": "Kuş göçü gün ışığındaki değişikliklerle tetiklenir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "migrating birds"
+ },
+ {
+  "w": "moderate",
+  "ipa": "/ˈmɑːdərət/",
+  "pos": "sıfat",
+  "tr": "ılımlı, orta derecede",
+  "syn": [
+   "average",
+   "reasonable",
+   "mild"
+  ],
+  "ex": "Moderate exercise is good for the heart.",
+  "exTr": "Orta derecede egzersiz kalbe iyi gelir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "cycling park"
+ },
+ {
+  "w": "monitor",
+  "ipa": "/ˈmɑːnɪtər/",
+  "pos": "fiil",
+  "tr": "izlemek, takip etmek",
+  "syn": [
+   "observe",
+   "track",
+   "watch"
+  ],
+  "ex": "Doctors monitor the patient's heart rate.",
+  "exTr": "Doktorlar hastanın kalp atışını izliyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "heart monitor"
+ },
+ {
+  "w": "mutual",
+  "ipa": "/ˈmjuːtʃuəl/",
+  "pos": "sıfat",
+  "tr": "karşılıklı, ortak",
+  "syn": [
+   "shared",
+   "common",
+   "reciprocal"
+  ],
+  "ex": "Friendship is based on mutual trust.",
+  "exTr": "Arkadaşlık karşılıklı güvene dayanır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "friends together"
+ },
+ {
+  "w": "neglect",
+  "ipa": "/nɪˈɡlekt/",
+  "pos": "fiil / isim",
+  "tr": "ihmal etmek; ihmal",
+  "syn": [
+   "ignore",
+   "disregard; negligence"
+  ],
+  "ex": "The old building was neglected for years.",
+  "exTr": "Eski bina yıllarca ihmal edildi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "neglected building"
+ },
+ {
+  "w": "negligible",
+  "ipa": "/ˈneɡlɪdʒəbl/",
+  "pos": "sıfat",
+  "tr": "önemsiz, ihmal edilebilir",
+  "syn": [
+   "insignificant",
+   "trivial",
+   "minor"
+  ],
+  "ex": "The risk is negligible.",
+  "exTr": "Risk önemsizdir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "tiny ant"
+ },
+ {
+  "w": "numerous",
+  "ipa": "/ˈnuːmərəs/",
+  "pos": "sıfat",
+  "tr": "çok sayıda",
+  "syn": [
+   "many",
+   "countless",
+   "a lot of"
+  ],
+  "ex": "Numerous studies have confirmed the link.",
+  "exTr": "Çok sayıda çalışma bağlantıyı doğruladı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "many books"
+ },
+ {
+  "w": "objective",
+  "ipa": "/əbˈdʒektɪv/",
+  "pos": "isim / sıfat",
+  "tr": "amaç; nesnel",
+  "syn": [
+   "goal",
+   "aim; impartial"
+  ],
+  "ex": "The main objective is to reduce poverty.",
+  "exTr": "Ana amaç yoksulluğu azaltmaktır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "target goal"
+ },
+ {
+  "w": "occupy",
+  "ipa": "/ˈɑːkjupaɪ/",
+  "pos": "fiil",
+  "tr": "işgal etmek, kaplamak; meşgul etmek",
+  "syn": [
+   "fill",
+   "take up; capture"
+  ],
+  "ex": "Forests occupy a third of the country.",
+  "exTr": "Ormanlar ülkenin üçte birini kaplar.",
+  "cat": "academic",
+  "f": 2,
+  "img": "forest aerial"
+ },
+ {
+  "w": "occur",
+  "ipa": "/əˈkɜːr/",
+  "pos": "fiil",
+  "tr": "meydana gelmek",
+  "syn": [
+   "happen",
+   "take place",
+   "arise"
+  ],
+  "ex": "Earthquakes occur frequently in Türkiye.",
+  "exTr": "Türkiye'de depremler sık meydana gelir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "seismograph"
+ },
+ {
+  "w": "offspring",
+  "ipa": "/ˈɔːfsprɪŋ/",
+  "pos": "isim",
+  "tr": "yavru, döl",
+  "syn": [
+   "young",
+   "children",
+   "descendants"
+  ],
+  "ex": "Birds feed their offspring with insects.",
+  "exTr": "Kuşlar yavrularını böceklerle besler.",
+  "cat": "academic",
+  "f": 2,
+  "img": "bird feeding chicks"
+ },
+ {
+  "w": "ongoing",
+  "ipa": "/ˈɑːnɡoʊɪŋ/",
+  "pos": "sıfat",
+  "tr": "devam eden, süregelen",
+  "syn": [
+   "continuing",
+   "current",
+   "in progress"
+  ],
+  "ex": "The investigation is ongoing.",
+  "exTr": "Soruşturma devam ediyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "construction work"
+ },
+ {
+  "w": "outcome",
+  "ipa": "/ˈaʊtkʌm/",
+  "pos": "isim",
+  "tr": "sonuç",
+  "syn": [
+   "result",
+   "consequence",
+   "effect"
+  ],
+  "ex": "Nobody can predict the outcome of the election.",
+  "exTr": "Seçimin sonucunu kimse tahmin edemez.",
+  "cat": "academic",
+  "f": 3,
+  "img": "ballot box"
+ },
+ {
+  "w": "overcome",
+  "ipa": "/ˌoʊvərˈkʌm/",
+  "pos": "fiil",
+  "tr": "üstesinden gelmek",
+  "syn": [
+   "conquer",
+   "defeat",
+   "get over"
+  ],
+  "ex": "She finally managed to overcome her fear of flying.",
+  "exTr": "Sonunda uçma korkusunu yenmeyi başardı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "airplane window view"
+ },
+ {
+  "w": "overlook",
+  "ipa": "/ˌoʊvərˈlʊk/",
+  "pos": "fiil",
+  "tr": "gözden kaçırmak; yukarıdan bakmak",
+  "syn": [
+   "miss",
+   "ignore; face"
+  ],
+  "ex": "Small details are often overlooked.",
+  "exTr": "Küçük ayrıntılar genellikle gözden kaçırılır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "balcony view city"
+ },
+ {
+  "w": "participate",
+  "ipa": "/pɑːrˈtɪsɪpeɪt/",
+  "pos": "fiil",
+  "tr": "katılmak",
+  "syn": [
+   "take part",
+   "join",
+   "engage"
+  ],
+  "ex": "Over 1,000 people participated in the study.",
+  "exTr": "Çalışmaya 1.000'den fazla kişi katıldı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "group participants"
+ },
+ {
+  "w": "perceive",
+  "ipa": "/pərˈsiːv/",
+  "pos": "fiil",
+  "tr": "algılamak, fark etmek",
+  "syn": [
+   "notice",
+   "sense",
+   "see"
+  ],
+  "ex": "Bees can perceive ultraviolet light.",
+  "exTr": "Arılar ultraviyole ışığı algılayabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bee flower ultraviolet"
+ },
+ {
+  "w": "perspective",
+  "ipa": "/pərˈspektɪv/",
+  "pos": "isim",
+  "tr": "bakış açısı, perspektif",
+  "syn": [
+   "viewpoint",
+   "outlook",
+   "angle"
+  ],
+  "ex": "Travel gives you a new perspective on life.",
+  "exTr": "Seyahat hayata yeni bir bakış açısı kazandırır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "road perspective"
+ },
+ {
+  "w": "phenomenon",
+  "ipa": "/fəˈnɑːmɪnən/",
+  "pos": "isim",
+  "tr": "olgu, fenomen",
+  "syn": [
+   "event",
+   "occurrence",
+   "happening"
+  ],
+  "ex": "The northern lights are a natural phenomenon.",
+  "exTr": "Kuzey ışıkları doğal bir olgudur.",
+  "cat": "academic",
+  "f": 3,
+  "img": "northern lights"
+ },
+ {
+  "w": "pose",
+  "ipa": "/poʊz/",
+  "pos": "fiil",
+  "tr": "(tehdit, soru) oluşturmak, yöneltmek",
+  "syn": [
+   "present",
+   "cause",
+   "raise"
+  ],
+  "ex": "Plastic waste poses a threat to marine life.",
+  "exTr": "Plastik atıklar deniz yaşamı için tehdit oluşturuyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "plastic ocean turtle"
+ },
+ {
+  "w": "potential",
+  "ipa": "/pəˈtenʃl/",
+  "pos": "sıfat / isim",
+  "tr": "olası; potansiyel",
+  "syn": [
+   "possible; capability"
+  ],
+  "ex": "Solar power has huge potential in Türkiye.",
+  "exTr": "Güneş enerjisinin Türkiye'de büyük potansiyeli var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "solar farm"
+ },
+ {
+  "w": "precede",
+  "ipa": "/prɪˈsiːd/",
+  "pos": "fiil",
+  "tr": "önce gelmek",
+  "syn": [
+   "come before",
+   "go before"
+  ],
+  "ex": "A loud noise preceded the explosion.",
+  "exTr": "Patlamadan önce yüksek bir ses duyuldu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "lightning thunder"
+ },
+ {
+  "w": "predict",
+  "ipa": "/prɪˈdɪkt/",
+  "pos": "fiil",
+  "tr": "tahmin etmek, öngörmek",
+  "syn": [
+   "forecast",
+   "foresee",
+   "anticipate"
+  ],
+  "ex": "It is impossible to predict earthquakes accurately.",
+  "exTr": "Depremleri doğru bir şekilde tahmin etmek imkânsızdır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "crystal ball"
+ },
+ {
+  "w": "preserve",
+  "ipa": "/prɪˈzɜːrv/",
+  "pos": "fiil",
+  "tr": "korumak, muhafaza etmek",
+  "syn": [
+   "protect",
+   "conserve",
+   "save"
+  ],
+  "ex": "Salt was used to preserve meat.",
+  "exTr": "Eti korumak için tuz kullanılırdı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "salt preserved food"
+ },
+ {
+  "w": "presume",
+  "ipa": "/prɪˈzuːm/",
+  "pos": "fiil",
+  "tr": "varsaymak, farz etmek",
+  "syn": [
+   "assume",
+   "suppose",
+   "believe"
+  ],
+  "ex": "I presume you have read the report.",
+  "exTr": "Raporu okuduğunu varsayıyorum.",
+  "cat": "academic",
+  "f": 2,
+  "img": "reading report"
+ },
+ {
+  "w": "prevail",
+  "ipa": "/prɪˈveɪl/",
+  "pos": "fiil",
+  "tr": "hâkim olmak, galip gelmek",
+  "syn": [
+   "win",
+   "triumph",
+   "dominate"
+  ],
+  "ex": "Justice will prevail in the end.",
+  "exTr": "Sonunda adalet galip gelecek.",
+  "cat": "academic",
+  "f": 2,
+  "img": "courthouse"
+ },
+ {
+  "w": "primarily",
+  "ipa": "/praɪˈmerəli/",
+  "pos": "zarf",
+  "tr": "başlıca, öncelikle",
+  "syn": [
+   "mainly",
+   "mostly",
+   "chiefly"
+  ],
+  "ex": "The disease primarily affects children.",
+  "exTr": "Hastalık öncelikle çocukları etkiler.",
+  "cat": "academic",
+  "f": 3,
+  "img": "children playing"
+ },
+ {
+  "w": "principle",
+  "ipa": "/ˈprɪnsəpl/",
+  "pos": "isim",
+  "tr": "ilke, prensip",
+  "syn": [
+   "rule",
+   "law",
+   "belief"
+  ],
+  "ex": "The machine works on a simple principle.",
+  "exTr": "Makine basit bir ilkeye göre çalışır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "gears machine"
+ },
+ {
+  "w": "prior to",
+  "ipa": "/ˈpraɪər tuː/",
+  "pos": "edat",
+  "tr": "-den önce",
+  "syn": [
+   "before",
+   "ahead of"
+  ],
+  "ex": "Prior to the 1900s, most people lived in rural areas.",
+  "exTr": "1900'lerden önce çoğu insan kırsal bölgelerde yaşıyordu.",
+  "cat": "academic",
+  "f": 3,
+  "img": "rural village old"
+ },
+ {
+  "w": "priority",
+  "ipa": "/praɪˈɔːrəti/",
+  "pos": "isim",
+  "tr": "öncelik",
+  "syn": [
+   "preference",
+   "precedence"
+  ],
+  "ex": "Safety is our top priority.",
+  "exTr": "Güvenlik en önemli önceliğimizdir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "safety first sign"
+ },
+ {
+  "w": "proceed",
+  "ipa": "/proʊˈsiːd/",
+  "pos": "fiil",
+  "tr": "devam etmek, ilerlemek",
+  "syn": [
+   "continue",
+   "go on",
+   "advance"
+  ],
+  "ex": "Passengers should proceed to gate 5.",
+  "exTr": "Yolcular 5 numaralı kapıya ilerlemelidir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "airport gate"
+ },
+ {
+  "w": "prolong",
+  "ipa": "/prəˈlɔːŋ/",
+  "pos": "fiil",
+  "tr": "uzatmak",
+  "syn": [
+   "extend",
+   "lengthen",
+   "stretch"
+  ],
+  "ex": "Regular exercise may prolong life.",
+  "exTr": "Düzenli egzersiz ömrü uzatabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "old man running"
+ },
+ {
+  "w": "promote",
+  "ipa": "/prəˈmoʊt/",
+  "pos": "fiil",
+  "tr": "teşvik etmek, desteklemek; terfi ettirmek",
+  "syn": [
+   "encourage",
+   "support; upgrade"
+  ],
+  "ex": "The campaign promotes healthy eating.",
+  "exTr": "Kampanya sağlıklı beslenmeyi teşvik ediyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "healthy food"
+ },
+ {
+  "w": "prompt",
+  "ipa": "/prɑːmpt/",
+  "pos": "fiil / sıfat",
+  "tr": "sebep olmak, teşvik etmek; hızlı",
+  "syn": [
+   "cause",
+   "provoke; quick"
+  ],
+  "ex": "The crisis prompted the government to act.",
+  "exTr": "Kriz hükümeti harekete geçmeye sevk etti.",
+  "cat": "academic",
+  "f": 3,
+  "img": "emergency meeting"
+ },
+ {
+  "w": "pronounced",
+  "ipa": "/prəˈnaʊnst/",
+  "pos": "sıfat",
+  "tr": "belirgin",
+  "syn": [
+   "noticeable",
+   "distinct",
+   "marked"
+  ],
+  "ex": "The effect was more pronounced in older people.",
+  "exTr": "Etki yaşlı insanlarda daha belirgindi.",
+  "cat": "academic",
+  "f": 2,
+  "img": "elderly person"
+ },
+ {
+  "w": "prospect",
+  "ipa": "/ˈprɑːspekt/",
+  "pos": "isim",
+  "tr": "olasılık, beklenti",
+  "syn": [
+   "possibility",
+   "chance",
+   "outlook"
+  ],
+  "ex": "There is little prospect of peace in the region.",
+  "exTr": "Bölgede barış olasılığı düşük.",
+  "cat": "academic",
+  "f": 2,
+  "img": "horizon view"
+ },
+ {
+  "w": "provoke",
+  "ipa": "/prəˈvoʊk/",
+  "pos": "fiil",
+  "tr": "kışkırtmak, yol açmak",
+  "syn": [
+   "cause",
+   "trigger",
+   "incite"
+  ],
+  "ex": "The decision provoked anger among workers.",
+  "exTr": "Karar işçiler arasında öfkeye yol açtı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "protest crowd"
+ },
+ {
+  "w": "pursuit",
+  "ipa": "/pərˈsuːt/",
+  "pos": "isim",
+  "tr": "peşinde koşma, arayış",
+  "syn": [
+   "search",
+   "quest",
+   "chase"
+  ],
+  "ex": "The pursuit of happiness is a basic human right.",
+  "exTr": "Mutluluk arayışı temel bir insan hakkıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "person running sunset"
+ },
+ {
+  "w": "random",
+  "ipa": "/ˈrændəm/",
+  "pos": "sıfat",
+  "tr": "rastgele",
+  "syn": [
+   "arbitrary",
+   "chance",
+   "haphazard"
+  ],
+  "ex": "Participants were chosen at random.",
+  "exTr": "Katılımcılar rastgele seçildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dice"
+ },
+ {
+  "w": "rapid",
+  "ipa": "/ˈræpɪd/",
+  "pos": "sıfat",
+  "tr": "hızlı",
+  "syn": [
+   "fast",
+   "quick",
+   "swift"
+  ],
+  "ex": "The city experienced rapid growth.",
+  "exTr": "Şehir hızlı bir büyüme yaşadı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "city timelapse"
+ },
+ {
+  "w": "rarely",
+  "ipa": "/ˈrerli/",
+  "pos": "zarf",
+  "tr": "nadiren",
+  "syn": [
+   "seldom",
+   "hardly ever",
+   "infrequently"
+  ],
+  "ex": "Snow rarely falls in Antalya.",
+  "exTr": "Antalya'ya nadiren kar yağar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "antalya coast"
+ },
+ {
+  "w": "rational",
+  "ipa": "/ˈræʃənl/",
+  "pos": "sıfat",
+  "tr": "akılcı, mantıklı",
+  "syn": [
+   "logical",
+   "reasonable",
+   "sensible"
+  ],
+  "ex": "Humans do not always make rational decisions.",
+  "exTr": "İnsanlar her zaman akılcı kararlar vermez.",
+  "cat": "academic",
+  "f": 2,
+  "img": "chess game"
+ },
+ {
+  "w": "reckless",
+  "ipa": "/ˈrekləs/",
+  "pos": "sıfat",
+  "tr": "pervasız, dikkatsiz",
+  "syn": [
+   "careless",
+   "rash",
+   "irresponsible"
+  ],
+  "ex": "Reckless driving causes many accidents.",
+  "exTr": "Pervasız sürüş birçok kazaya neden olur.",
+  "cat": "academic",
+  "f": 2,
+  "img": "car speeding"
+ },
+ {
+  "w": "recover",
+  "ipa": "/rɪˈkʌvər/",
+  "pos": "fiil",
+  "tr": "iyileşmek; geri almak",
+  "syn": [
+   "heal",
+   "get better; regain"
+  ],
+  "ex": "The economy is slowly recovering.",
+  "exTr": "Ekonomi yavaş yavaş iyileşiyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "green sprout"
+ },
+ {
+  "w": "refrain from",
+  "ipa": "/rɪˈfreɪn frʌm/",
+  "pos": "fiil",
+  "tr": "-den kaçınmak",
+  "syn": [
+   "avoid",
+   "abstain",
+   "stop"
+  ],
+  "ex": "Please refrain from smoking.",
+  "exTr": "Lütfen sigara içmekten kaçının.",
+  "cat": "academic",
+  "f": 2,
+  "img": "no smoking"
+ },
+ {
+  "w": "regardless of",
+  "ipa": "/rɪˈɡɑːrdləs əv/",
+  "pos": "edat",
+  "tr": "-e bakmaksızın",
+  "syn": [
+   "irrespective of",
+   "despite"
+  ],
+  "ex": "Everyone has the right to education regardless of income.",
+  "exTr": "Gelire bakılmaksızın herkesin eğitim hakkı vardır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "classroom diverse"
+ },
+ {
+  "w": "reinforce",
+  "ipa": "/ˌriːɪnˈfɔːrs/",
+  "pos": "fiil",
+  "tr": "güçlendirmek, pekiştirmek",
+  "syn": [
+   "strengthen",
+   "support",
+   "bolster"
+  ],
+  "ex": "Repetition reinforces learning.",
+  "exTr": "Tekrar öğrenmeyi pekiştirir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "flashcards study"
+ },
+ {
+  "w": "reject",
+  "ipa": "/rɪˈdʒekt/",
+  "pos": "fiil",
+  "tr": "reddetmek",
+  "syn": [
+   "refuse",
+   "decline",
+   "turn down"
+  ],
+  "ex": "The proposal was rejected by the committee.",
+  "exTr": "Teklif komite tarafından reddedildi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "rejected stamp"
+ },
+ {
+  "w": "relevant",
+  "ipa": "/ˈreləvənt/",
+  "pos": "sıfat",
+  "tr": "ilgili, alakalı",
+  "syn": [
+   "related",
+   "pertinent",
+   "applicable"
+  ],
+  "ex": "Please include only relevant information.",
+  "exTr": "Lütfen yalnızca ilgili bilgileri ekleyin.",
+  "cat": "academic",
+  "f": 3,
+  "img": "document folder"
+ },
+ {
+  "w": "reliable",
+  "ipa": "/rɪˈlaɪəbl/",
+  "pos": "sıfat",
+  "tr": "güvenilir",
+  "syn": [
+   "dependable",
+   "trustworthy",
+   "sound"
+  ],
+  "ex": "We need a reliable source of energy.",
+  "exTr": "Güvenilir bir enerji kaynağına ihtiyacımız var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "power lines"
+ },
+ {
+  "w": "remedy",
+  "ipa": "/ˈremədi/",
+  "pos": "isim / fiil",
+  "tr": "çare, ilaç; düzeltmek",
+  "syn": [
+   "cure",
+   "treatment; fix"
+  ],
+  "ex": "Honey is a traditional remedy for coughs.",
+  "exTr": "Bal öksürük için geleneksel bir çaredir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "honey jar"
+ },
+ {
+  "w": "remote",
+  "ipa": "/rɪˈmoʊt/",
+  "pos": "sıfat",
+  "tr": "uzak, ücra",
+  "syn": [
+   "distant",
+   "isolated",
+   "faraway"
+  ],
+  "ex": "Many remote villages have no internet access.",
+  "exTr": "Birçok ücra köyde internet erişimi yok.",
+  "cat": "academic",
+  "f": 3,
+  "img": "remote mountain village"
+ },
+ {
+  "w": "replace",
+  "ipa": "/rɪˈpleɪs/",
+  "pos": "fiil",
+  "tr": "yerini almak, değiştirmek",
+  "syn": [
+   "substitute",
+   "take the place of"
+  ],
+  "ex": "Robots may replace humans in many jobs.",
+  "exTr": "Robotlar pek çok işte insanların yerini alabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "robot worker"
+ },
+ {
+  "w": "represent",
+  "ipa": "/ˌreprɪˈzent/",
+  "pos": "fiil",
+  "tr": "temsil etmek",
+  "syn": [
+   "stand for",
+   "symbolize",
+   "act for"
+  ],
+  "ex": "The dove represents peace.",
+  "exTr": "Güvercin barışı temsil eder.",
+  "cat": "academic",
+  "f": 3,
+  "img": "white dove"
+ },
+ {
+  "w": "require",
+  "ipa": "/rɪˈkwaɪər/",
+  "pos": "fiil",
+  "tr": "gerektirmek",
+  "syn": [
+   "need",
+   "demand",
+   "call for"
+  ],
+  "ex": "The job requires good communication skills.",
+  "exTr": "İş iyi iletişim becerileri gerektiriyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "job interview"
+ },
+ {
+  "w": "resemble",
+  "ipa": "/rɪˈzembl/",
+  "pos": "fiil",
+  "tr": "benzemek",
+  "syn": [
+   "look like",
+   "be similar to"
+  ],
+  "ex": "Dolphins resemble fish, but they are mammals.",
+  "exTr": "Yunuslar balığa benzer ama memelidir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "dolphins jumping"
+ },
+ {
+  "w": "reside",
+  "ipa": "/rɪˈzaɪd/",
+  "pos": "fiil",
+  "tr": "ikamet etmek, oturmak",
+  "syn": [
+   "live",
+   "dwell",
+   "stay"
+  ],
+  "ex": "Most of the population resides in cities.",
+  "exTr": "Nüfusun çoğu şehirlerde yaşıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "apartment buildings"
+ },
+ {
+  "w": "resist",
+  "ipa": "/rɪˈzɪst/",
+  "pos": "fiil",
+  "tr": "direnmek, karşı koymak",
+  "syn": [
+   "oppose",
+   "withstand",
+   "fight"
+  ],
+  "ex": "Some bacteria can resist antibiotics.",
+  "exTr": "Bazı bakteriler antibiyotiklere direnebilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "bacteria petri"
+ },
+ {
+  "w": "resolve",
+  "ipa": "/rɪˈzɑːlv/",
+  "pos": "fiil",
+  "tr": "çözmek, karara bağlamak",
+  "syn": [
+   "solve",
+   "settle",
+   "sort out"
+  ],
+  "ex": "The two sides resolved their differences.",
+  "exTr": "İki taraf anlaşmazlıklarını çözdü.",
+  "cat": "academic",
+  "f": 3,
+  "img": "handshake agreement"
+ },
+ {
+  "w": "resource",
+  "ipa": "/ˈriːsɔːrs/",
+  "pos": "isim",
+  "tr": "kaynak",
+  "syn": [
+   "supply",
+   "reserve",
+   "asset"
+  ],
+  "ex": "Water is a precious natural resource.",
+  "exTr": "Su değerli bir doğal kaynaktır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "river valley"
+ },
+ {
+  "w": "retain",
+  "ipa": "/rɪˈteɪn/",
+  "pos": "fiil",
+  "tr": "tutmak, korumak, elde tutmak",
+  "syn": [
+   "keep",
+   "hold",
+   "preserve"
+  ],
+  "ex": "Clay soil retains water well.",
+  "exTr": "Killi toprak suyu iyi tutar.",
+  "cat": "academic",
+  "f": 3,
+  "img": "wet soil"
+ },
+ {
+  "w": "reverse",
+  "ipa": "/rɪˈvɜːrs/",
+  "pos": "fiil / sıfat",
+  "tr": "tersine çevirmek; ters",
+  "syn": [
+   "undo",
+   "invert; opposite"
+  ],
+  "ex": "It may be too late to reverse the damage.",
+  "exTr": "Hasarı geri çevirmek için çok geç olabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "reverse arrow"
+ },
+ {
+  "w": "scope",
+  "ipa": "/skoʊp/",
+  "pos": "isim",
+  "tr": "kapsam, alan",
+  "syn": [
+   "range",
+   "extent",
+   "scale"
+  ],
+  "ex": "This question is beyond the scope of the study.",
+  "exTr": "Bu soru çalışmanın kapsamı dışında.",
+  "cat": "academic",
+  "f": 2,
+  "img": "telescope"
+ },
+ {
+  "w": "scrutiny",
+  "ipa": "/ˈskruːtəni/",
+  "pos": "isim",
+  "tr": "yakından inceleme",
+  "syn": [
+   "examination",
+   "inspection",
+   "analysis"
+  ],
+  "ex": "The plan came under public scrutiny.",
+  "exTr": "Plan kamuoyunun yakın incelemesine maruz kaldı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "magnifier document"
+ },
+ {
+  "w": "seek",
+  "ipa": "/siːk/",
+  "pos": "fiil",
+  "tr": "aramak, peşinde olmak",
+  "syn": [
+   "look for",
+   "search for",
+   "pursue"
+  ],
+  "ex": "Many people seek medical advice online.",
+  "exTr": "Birçok kişi internetten tıbbi tavsiye arıyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "laptop search"
+ },
+ {
+  "w": "seemingly",
+  "ipa": "/ˈsiːmɪŋli/",
+  "pos": "zarf",
+  "tr": "görünüşe göre",
+  "syn": [
+   "apparently",
+   "outwardly",
+   "ostensibly"
+  ],
+  "ex": "The task seemed simple, but it was seemingly endless.",
+  "exTr": "Görev basit görünüyordu ama görünüşe göre bitmek bilmiyordu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "endless road"
+ },
+ {
+  "w": "shortage",
+  "ipa": "/ˈʃɔːrtɪdʒ/",
+  "pos": "isim",
+  "tr": "kıtlık, eksiklik",
+  "syn": [
+   "lack",
+   "deficiency",
+   "scarcity"
+  ],
+  "ex": "There is a shortage of doctors in rural areas.",
+  "exTr": "Kırsal bölgelerde doktor eksikliği var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "empty clinic"
+ },
+ {
+  "w": "shrink",
+  "ipa": "/ʃrɪŋk/",
+  "pos": "fiil",
+  "tr": "küçülmek, daralmak",
+  "syn": [
+   "contract",
+   "decrease",
+   "reduce"
+  ],
+  "ex": "Glaciers are shrinking all over the world.",
+  "exTr": "Buzullar dünyanın her yerinde küçülüyor.",
+  "cat": "academic",
+  "f": 3,
+  "img": "glacier"
+ },
+ {
+  "w": "similarly",
+  "ipa": "/ˈsɪmələrli/",
+  "pos": "zarf",
+  "tr": "benzer şekilde",
+  "syn": [
+   "likewise",
+   "in the same way",
+   "equally"
+  ],
+  "ex": "Similarly, cats sleep for most of the day.",
+  "exTr": "Benzer şekilde kediler günün çoğunu uyuyarak geçirir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sleeping cat"
+ },
+ {
+  "w": "solely",
+  "ipa": "/ˈsoʊlli/",
+  "pos": "zarf",
+  "tr": "yalnızca, sadece",
+  "syn": [
+   "only",
+   "exclusively",
+   "entirely"
+  ],
+  "ex": "The decision was based solely on cost.",
+  "exTr": "Karar yalnızca maliyete dayanıyordu.",
+  "cat": "academic",
+  "f": 2,
+  "img": "calculator money"
+ },
+ {
+  "w": "specify",
+  "ipa": "/ˈspesɪfaɪ/",
+  "pos": "fiil",
+  "tr": "belirtmek",
+  "syn": [
+   "state",
+   "define",
+   "indicate"
+  ],
+  "ex": "The contract specifies the delivery date.",
+  "exTr": "Sözleşme teslim tarihini belirtiyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "contract document"
+ },
+ {
+  "w": "stable",
+  "ipa": "/ˈsteɪbl/",
+  "pos": "sıfat",
+  "tr": "istikrarlı, sabit",
+  "syn": [
+   "steady",
+   "secure",
+   "firm"
+  ],
+  "ex": "The patient's condition is stable.",
+  "exTr": "Hastanın durumu stabil.",
+  "cat": "academic",
+  "f": 3,
+  "img": "stacked stones balance"
+ },
+ {
+  "w": "stimulate",
+  "ipa": "/ˈstɪmjuleɪt/",
+  "pos": "fiil",
+  "tr": "uyarmak, canlandırmak",
+  "syn": [
+   "encourage",
+   "boost",
+   "arouse"
+  ],
+  "ex": "Lower taxes may stimulate the economy.",
+  "exTr": "Düşük vergiler ekonomiyi canlandırabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "busy shopping street"
+ },
+ {
+  "w": "strategy",
+  "ipa": "/ˈstrætədʒi/",
+  "pos": "isim",
+  "tr": "strateji",
+  "syn": [
+   "plan",
+   "policy",
+   "approach"
+  ],
+  "ex": "We need a new strategy to fight obesity.",
+  "exTr": "Obeziteyle mücadele için yeni bir stratejiye ihtiyacımız var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "chess strategy"
+ },
+ {
+  "w": "subsidy",
+  "ipa": "/ˈsʌbsədi/",
+  "pos": "isim",
+  "tr": "sübvansiyon, devlet desteği",
+  "syn": [
+   "grant",
+   "aid",
+   "funding"
+  ],
+  "ex": "Farmers receive subsidies from the government.",
+  "exTr": "Çiftçiler hükümetten destek alıyor.",
+  "cat": "academic",
+  "f": 2,
+  "img": "farmer tractor"
+ },
+ {
+  "w": "substitute",
+  "ipa": "/ˈsʌbstɪtuːt/",
+  "pos": "isim / fiil",
+  "tr": "ikame; yerine koymak",
+  "syn": [
+   "replacement; replace"
+  ],
+  "ex": "Honey can be used as a substitute for sugar.",
+  "exTr": "Bal şekerin yerine kullanılabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "honey spoon"
+ },
+ {
+  "w": "subtle",
+  "ipa": "/ˈsʌtl/",
+  "pos": "sıfat",
+  "tr": "ince, belli belirsiz",
+  "syn": [
+   "slight",
+   "delicate",
+   "faint"
+  ],
+  "ex": "There is a subtle difference between the two words.",
+  "exTr": "İki kelime arasında ince bir fark var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "subtle colors"
+ },
+ {
+  "w": "successive",
+  "ipa": "/səkˈsesɪv/",
+  "pos": "sıfat",
+  "tr": "ardışık, art arda",
+  "syn": [
+   "consecutive",
+   "sequential"
+  ],
+  "ex": "The team won three successive matches.",
+  "exTr": "Takım art arda üç maç kazandı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "trophy"
+ },
+ {
+  "w": "surpass",
+  "ipa": "/sərˈpæs/",
+  "pos": "fiil",
+  "tr": "geçmek, aşmak",
+  "syn": [
+   "exceed",
+   "outdo",
+   "beat"
+  ],
+  "ex": "Sales surpassed all expectations.",
+  "exTr": "Satışlar tüm beklentileri aştı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "rising chart"
+ },
+ {
+  "w": "surplus",
+  "ipa": "/ˈsɜːrplʌs/",
+  "pos": "isim",
+  "tr": "fazla, artık",
+  "syn": [
+   "excess",
+   "extra",
+   "remainder"
+  ],
+  "ex": "The country has a surplus of wheat.",
+  "exTr": "Ülkenin buğday fazlası var.",
+  "cat": "academic",
+  "f": 2,
+  "img": "grain silo"
+ },
+ {
+  "w": "survive",
+  "ipa": "/sərˈvaɪv/",
+  "pos": "fiil",
+  "tr": "hayatta kalmak",
+  "syn": [
+   "live through",
+   "endure",
+   "outlast"
+  ],
+  "ex": "Cacti can survive with very little water.",
+  "exTr": "Kaktüsler çok az suyla hayatta kalabilir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "cactus desert"
+ },
+ {
+  "w": "suspend",
+  "ipa": "/səˈspend/",
+  "pos": "fiil",
+  "tr": "askıya almak, durdurmak",
+  "syn": [
+   "postpone",
+   "halt",
+   "interrupt"
+  ],
+  "ex": "The match was suspended due to rain.",
+  "exTr": "Maç yağmur nedeniyle askıya alındı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "rainy stadium"
+ },
+ {
+  "w": "tackle",
+  "ipa": "/ˈtækl/",
+  "pos": "fiil",
+  "tr": "ele almak, uğraşmak",
+  "syn": [
+   "deal with",
+   "address",
+   "handle"
+  ],
+  "ex": "The government must tackle unemployment.",
+  "exTr": "Hükümet işsizlikle mücadele etmeli.",
+  "cat": "academic",
+  "f": 3,
+  "img": "job search"
+ },
+ {
+  "w": "temporary",
+  "ipa": "/ˈtempəreri/",
+  "pos": "sıfat",
+  "tr": "geçici",
+  "syn": [
+   "short-term",
+   "provisional",
+   "brief"
+  ],
+  "ex": "The bridge is a temporary solution.",
+  "exTr": "Köprü geçici bir çözümdür.",
+  "cat": "academic",
+  "f": 3,
+  "img": "temporary bridge"
+ },
+ {
+  "w": "tendency",
+  "ipa": "/ˈtendənsi/",
+  "pos": "isim",
+  "tr": "eğilim",
+  "syn": [
+   "inclination",
+   "trend",
+   "tendency"
+  ],
+  "ex": "People have a tendency to overeat during holidays.",
+  "exTr": "İnsanlar tatillerde fazla yeme eğilimindedir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "holiday feast"
+ },
+ {
+  "w": "thereby",
+  "ipa": "/ˌðerˈbaɪ/",
+  "pos": "zarf",
+  "tr": "böylece, bu suretle",
+  "syn": [
+   "thus",
+   "so",
+   "as a result"
+  ],
+  "ex": "He trained daily, thereby improving his speed.",
+  "exTr": "Her gün antrenman yaptı ve böylece hızını artırdı.",
+  "cat": "academic",
+  "f": 3,
+  "img": "sprinter training"
+ },
+ {
+  "w": "thrive",
+  "ipa": "/θraɪv/",
+  "pos": "fiil",
+  "tr": "gelişmek, serpilmek",
+  "syn": [
+   "flourish",
+   "prosper",
+   "grow"
+  ],
+  "ex": "Tomatoes thrive in warm weather.",
+  "exTr": "Domatesler sıcak havada iyi gelişir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "tomato plants"
+ },
+ {
+  "w": "transform",
+  "ipa": "/trænsˈfɔːrm/",
+  "pos": "fiil",
+  "tr": "dönüştürmek",
+  "syn": [
+   "change",
+   "convert",
+   "alter"
+  ],
+  "ex": "Technology has transformed the way we work.",
+  "exTr": "Teknoloji çalışma şeklimizi dönüştürdü.",
+  "cat": "academic",
+  "f": 3,
+  "img": "modern office"
+ },
+ {
+  "w": "transmit",
+  "ipa": "/trænzˈmɪt/",
+  "pos": "fiil",
+  "tr": "iletmek, bulaştırmak",
+  "syn": [
+   "send",
+   "pass on",
+   "spread"
+  ],
+  "ex": "Mosquitoes transmit malaria.",
+  "exTr": "Sivrisinekler sıtma bulaştırır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "mosquito"
+ },
+ {
+  "w": "trend",
+  "ipa": "/trend/",
+  "pos": "isim",
+  "tr": "eğilim, trend",
+  "syn": [
+   "tendency",
+   "pattern",
+   "movement"
+  ],
+  "ex": "There is a growing trend towards online shopping.",
+  "exTr": "İnternetten alışverişe yönelik artan bir eğilim var.",
+  "cat": "academic",
+  "f": 3,
+  "img": "online shopping"
+ },
+ {
+  "w": "unanimous",
+  "ipa": "/juˈnænɪməs/",
+  "pos": "sıfat",
+  "tr": "oybirliğiyle, hemfikir",
+  "syn": [
+   "united",
+   "in agreement"
+  ],
+  "ex": "The decision was unanimous.",
+  "exTr": "Karar oybirliğiyle alındı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "hands raised vote"
+ },
+ {
+  "w": "uniform",
+  "ipa": "/ˈjuːnɪfɔːrm/",
+  "pos": "sıfat / isim",
+  "tr": "tekdüze, aynı; üniforma",
+  "syn": [
+   "consistent",
+   "even; outfit"
+  ],
+  "ex": "The temperature is uniform throughout the room.",
+  "exTr": "Sıcaklık oda boyunca aynıdır.",
+  "cat": "academic",
+  "f": 2,
+  "img": "uniform pattern"
+ },
+ {
+  "w": "valid",
+  "ipa": "/ˈvælɪd/",
+  "pos": "sıfat",
+  "tr": "geçerli",
+  "syn": [
+   "legitimate",
+   "sound",
+   "acceptable"
+  ],
+  "ex": "Your passport is valid for ten years.",
+  "exTr": "Pasaportun on yıl geçerlidir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "passport"
+ },
+ {
+  "w": "vary",
+  "ipa": "/ˈveri/",
+  "pos": "fiil",
+  "tr": "değişmek, farklılık göstermek",
+  "syn": [
+   "differ",
+   "change",
+   "fluctuate"
+  ],
+  "ex": "Prices vary from shop to shop.",
+  "exTr": "Fiyatlar dükkândan dükkâna değişir.",
+  "cat": "academic",
+  "f": 3,
+  "img": "market stalls"
+ },
+ {
+  "w": "verify",
+  "ipa": "/ˈverɪfaɪ/",
+  "pos": "fiil",
+  "tr": "doğrulamak",
+  "syn": [
+   "confirm",
+   "check",
+   "prove"
+  ],
+  "ex": "Scientists verified the results with a second test.",
+  "exTr": "Bilim insanları sonuçları ikinci bir testle doğruladı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "check mark"
+ },
+ {
+  "w": "widespread",
+  "ipa": "/ˈwaɪdspred/",
+  "pos": "sıfat",
+  "tr": "yaygın",
+  "syn": [
+   "common",
+   "extensive",
+   "prevalent"
+  ],
+  "ex": "The use of mobile phones is widespread.",
+  "exTr": "Cep telefonu kullanımı yaygındır.",
+  "cat": "academic",
+  "f": 3,
+  "img": "people with phones"
+ },
+ {
+  "w": "withdraw",
+  "ipa": "/wɪðˈdrɔː/",
+  "pos": "fiil",
+  "tr": "geri çekmek, çekilmek",
+  "syn": [
+   "remove",
+   "take back",
+   "retreat"
+  ],
+  "ex": "The company had to withdraw the product from the market.",
+  "exTr": "Şirket ürünü piyasadan çekmek zorunda kaldı.",
+  "cat": "academic",
+  "f": 2,
+  "img": "empty shelves"
+ },
+ {
+  "w": "withstand",
+  "ipa": "/wɪðˈstænd/",
+  "pos": "fiil",
+  "tr": "dayanmak, karşı koymak",
+  "syn": [
+   "resist",
+   "endure",
+   "survive"
+  ],
+  "ex": "The building can withstand strong earthquakes.",
+  "exTr": "Bina güçlü depremlere dayanabilir.",
+  "cat": "academic",
+  "f": 2,
+  "img": "skyscraper"
+ },
+ {
+  "w": "yield",
+  "ipa": "/jiːld/",
+  "pos": "fiil / isim",
+  "tr": "vermek, sağlamak; ürün, verim",
+  "syn": [
+   "produce",
+   "provide; crop"
+  ],
+  "ex": "The experiment yielded surprising results.",
+  "exTr": "Deney şaşırtıcı sonuçlar verdi.",
+  "cat": "academic",
+  "f": 3,
+  "img": "wheat harvest"
+ },
+ {
   "w": "account for",
   "ipa": "/əˈkaʊnt fɔːr/",
   "pos": "fiil",
@@ -3648,6 +7689,1790 @@
   "cat": "phrasal",
   "f": 3,
   "img": "climbing rope"
+ },
+ {
+  "w": "back up",
+  "ipa": "/bæk ʌp/",
+  "pos": "fiil",
+  "tr": "desteklemek; yedeklemek",
+  "syn": [
+   "support",
+   "confirm",
+   "reinforce"
+  ],
+  "ex": "The theory is backed up by strong evidence.",
+  "exTr": "Teori güçlü kanıtlarla destekleniyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "data backup server"
+ },
+ {
+  "w": "bear out",
+  "ipa": "/beər aʊt/",
+  "pos": "fiil",
+  "tr": "doğrulamak",
+  "syn": [
+   "confirm",
+   "support",
+   "verify"
+  ],
+  "ex": "Later studies bore out his predictions.",
+  "exTr": "Sonraki çalışmalar onun tahminlerini doğruladı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "research papers desk"
+ },
+ {
+  "w": "blow up",
+  "ipa": "/bloʊ ʌp/",
+  "pos": "fiil",
+  "tr": "patlamak, havaya uçurmak",
+  "syn": [
+   "explode",
+   "detonate",
+   "burst"
+  ],
+  "ex": "The old bridge was blown up during the war.",
+  "exTr": "Eski köprü savaş sırasında havaya uçuruldu.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "explosion smoke"
+ },
+ {
+  "w": "break into",
+  "ipa": "/breɪk ˈɪntuː/",
+  "pos": "fiil",
+  "tr": "zorla girmek",
+  "syn": [
+   "burgle",
+   "force entry",
+   "raid"
+  ],
+  "ex": "Thieves broke into the museum at night.",
+  "exTr": "Hırsızlar gece müzeye zorla girdi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "museum night"
+ },
+ {
+  "w": "break up",
+  "ipa": "/breɪk ʌp/",
+  "pos": "fiil",
+  "tr": "dağılmak, parçalanmak; ayrılmak",
+  "syn": [
+   "split",
+   "disintegrate",
+   "separate"
+  ],
+  "ex": "The ship broke up in the storm.",
+  "exTr": "Gemi fırtınada parçalandı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "stormy sea ship"
+ },
+ {
+  "w": "bring down",
+  "ipa": "/brɪŋ daʊn/",
+  "pos": "fiil",
+  "tr": "düşürmek, azaltmak; devirmek",
+  "syn": [
+   "reduce",
+   "lower",
+   "overthrow"
+  ],
+  "ex": "New technology brought down the cost of solar panels.",
+  "exTr": "Yeni teknoloji güneş panellerinin maliyetini düşürdü.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "solar panels field"
+ },
+ {
+  "w": "bring out",
+  "ipa": "/brɪŋ aʊt/",
+  "pos": "fiil",
+  "tr": "ortaya çıkarmak; piyasaya sürmek",
+  "syn": [
+   "reveal",
+   "release",
+   "launch"
+  ],
+  "ex": "The company brought out a new vaccine last year.",
+  "exTr": "Şirket geçen yıl yeni bir aşı piyasaya sürdü.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "product launch stage"
+ },
+ {
+  "w": "build up",
+  "ipa": "/bɪld ʌp/",
+  "pos": "fiil",
+  "tr": "biriktirmek, artırmak, güçlendirmek",
+  "syn": [
+   "accumulate",
+   "increase",
+   "develop"
+  ],
+  "ex": "Plaque builds up in the arteries over time.",
+  "exTr": "Zamanla atardamarlarda plak birikir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "stacked stones"
+ },
+ {
+  "w": "call for",
+  "ipa": "/kɔːl fɔːr/",
+  "pos": "fiil",
+  "tr": "gerektirmek; talep etmek",
+  "syn": [
+   "require",
+   "demand",
+   "need"
+  ],
+  "ex": "The situation calls for urgent action.",
+  "exTr": "Durum acil eylem gerektiriyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "protest crowd signs"
+ },
+ {
+  "w": "calm down",
+  "ipa": "/kɑːm daʊn/",
+  "pos": "fiil",
+  "tr": "sakinleşmek",
+  "syn": [
+   "relax",
+   "settle",
+   "quieten"
+  ],
+  "ex": "The markets calmed down after the announcement.",
+  "exTr": "Duyurunun ardından piyasalar sakinleşti.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "calm lake morning"
+ },
+ {
+  "w": "carry on",
+  "ipa": "/ˈkæri ɑːn/",
+  "pos": "fiil",
+  "tr": "devam etmek",
+  "syn": [
+   "continue",
+   "proceed",
+   "keep on"
+  ],
+  "ex": "Scientists carried on their research despite the cuts.",
+  "exTr": "Bilim insanları kesintilere rağmen araştırmalarına devam etti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "scientist microscope"
+ },
+ {
+  "w": "catch up with",
+  "ipa": "/kætʃ ʌp wɪð/",
+  "pos": "fiil",
+  "tr": "yetişmek, arayı kapatmak",
+  "syn": [
+   "reach",
+   "draw level with",
+   "overtake"
+  ],
+  "ex": "Developing countries are catching up with rich nations.",
+  "exTr": "Gelişmekte olan ülkeler zengin ülkelerle arayı kapatıyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "runners race track"
+ },
+ {
+  "w": "check out",
+  "ipa": "/tʃek aʊt/",
+  "pos": "fiil",
+  "tr": "incelemek, kontrol etmek; çıkış yapmak",
+  "syn": [
+   "examine",
+   "inspect",
+   "investigate"
+  ],
+  "ex": "Doctors checked out every possible cause.",
+  "exTr": "Doktorlar her olası nedeni inceledi.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "doctor checkup"
+ },
+ {
+  "w": "come about",
+  "ipa": "/kʌm əˈbaʊt/",
+  "pos": "fiil",
+  "tr": "meydana gelmek, olmak",
+  "syn": [
+   "happen",
+   "occur",
+   "arise"
+  ],
+  "ex": "Nobody knows how the change came about.",
+  "exTr": "Değişimin nasıl meydana geldiğini kimse bilmiyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "changing seasons tree"
+ },
+ {
+  "w": "come down with",
+  "ipa": "/kʌm daʊn wɪð/",
+  "pos": "fiil",
+  "tr": "(hastalığa) yakalanmak",
+  "syn": [
+   "catch",
+   "contract",
+   "develop"
+  ],
+  "ex": "Half the class came down with the flu.",
+  "exTr": "Sınıfın yarısı gripten yattı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "sick in bed tea"
+ },
+ {
+  "w": "come up",
+  "ipa": "/kʌm ʌp/",
+  "pos": "fiil",
+  "tr": "gündeme gelmek; ortaya çıkmak",
+  "syn": [
+   "arise",
+   "emerge",
+   "crop up"
+  ],
+  "ex": "The issue came up at the meeting.",
+  "exTr": "Konu toplantıda gündeme geldi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "meeting room table"
+ },
+ {
+  "w": "count on",
+  "ipa": "/kaʊnt ɑːn/",
+  "pos": "fiil",
+  "tr": "güvenmek, bel bağlamak",
+  "syn": [
+   "rely on",
+   "depend on",
+   "trust"
+  ],
+  "ex": "Farmers cannot count on regular rainfall anymore.",
+  "exTr": "Çiftçiler artık düzenli yağışa bel bağlayamıyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "farmer dry field"
+ },
+ {
+  "w": "cut back on",
+  "ipa": "/kʌt bæk ɑːn/",
+  "pos": "fiil",
+  "tr": "kısmak, azaltmak",
+  "syn": [
+   "reduce",
+   "decrease",
+   "curb"
+  ],
+  "ex": "The government cut back on public spending.",
+  "exTr": "Hükümet kamu harcamalarını kıstı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "scissors budget"
+ },
+ {
+  "w": "cut off",
+  "ipa": "/kʌt ɔːf/",
+  "pos": "fiil",
+  "tr": "kesmek; (bağlantıyı) koparmak",
+  "syn": [
+   "disconnect",
+   "isolate",
+   "sever"
+  ],
+  "ex": "The flood cut off several villages.",
+  "exTr": "Sel birkaç köyün bağlantısını kesti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "flooded road village"
+ },
+ {
+  "w": "die down",
+  "ipa": "/daɪ daʊn/",
+  "pos": "fiil",
+  "tr": "azalmak, dinmek",
+  "syn": [
+   "subside",
+   "fade",
+   "decrease"
+  ],
+  "ex": "The wind died down by morning.",
+  "exTr": "Rüzgar sabaha doğru dindi.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "calm sea dawn"
+ },
+ {
+  "w": "drop out",
+  "ipa": "/drɑːp aʊt/",
+  "pos": "fiil",
+  "tr": "(okulu) bırakmak, ayrılmak",
+  "syn": [
+   "quit",
+   "withdraw",
+   "leave"
+  ],
+  "ex": "Many students drop out of school to work.",
+  "exTr": "Birçok öğrenci çalışmak için okulu bırakıyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "empty classroom"
+ },
+ {
+  "w": "end up",
+  "ipa": "/end ʌp/",
+  "pos": "fiil",
+  "tr": "sonunda ... olmak, varmak",
+  "syn": [
+   "finish",
+   "wind up",
+   "result"
+  ],
+  "ex": "Most plastic ends up in the ocean.",
+  "exTr": "Plastiğin çoğu sonunda okyanusa ulaşıyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "plastic ocean"
+ },
+ {
+  "w": "fall apart",
+  "ipa": "/fɔːl əˈpɑːrt/",
+  "pos": "fiil",
+  "tr": "dağılmak, çökmek",
+  "syn": [
+   "collapse",
+   "disintegrate",
+   "break down"
+  ],
+  "ex": "The old system fell apart after the reforms.",
+  "exTr": "Eski sistem reformların ardından çöktü.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "crumbling old building"
+ },
+ {
+  "w": "fall through",
+  "ipa": "/fɔːl θruː/",
+  "pos": "fiil",
+  "tr": "suya düşmek, gerçekleşmemek",
+  "syn": [
+   "fail",
+   "collapse",
+   "come to nothing"
+  ],
+  "ex": "The deal fell through at the last minute.",
+  "exTr": "Anlaşma son dakikada suya düştü.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "torn contract"
+ },
+ {
+  "w": "fill in",
+  "ipa": "/fɪl ɪn/",
+  "pos": "fiil",
+  "tr": "doldurmak (form); yerine bakmak",
+  "syn": [
+   "complete",
+   "fill out; substitute"
+  ],
+  "ex": "Participants filled in a short questionnaire.",
+  "exTr": "Katılımcılar kısa bir anket doldurdu.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "filling form pen"
+ },
+ {
+  "w": "find out",
+  "ipa": "/faɪnd aʊt/",
+  "pos": "fiil",
+  "tr": "öğrenmek, keşfetmek",
+  "syn": [
+   "discover",
+   "learn",
+   "detect"
+  ],
+  "ex": "Scientists found out how the virus spreads.",
+  "exTr": "Bilim insanları virüsün nasıl yayıldığını keşfetti.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "magnifying glass discovery"
+ },
+ {
+  "w": "get across",
+  "ipa": "/ɡet əˈkrɔːs/",
+  "pos": "fiil",
+  "tr": "anlatmak, iletmek",
+  "syn": [
+   "convey",
+   "communicate",
+   "put across"
+  ],
+  "ex": "The poster gets across a simple message.",
+  "exTr": "Poster basit bir mesaj iletiyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "poster wall message"
+ },
+ {
+  "w": "get along with",
+  "ipa": "/ɡet əˈlɔːŋ wɪð/",
+  "pos": "fiil",
+  "tr": "iyi geçinmek",
+  "syn": [
+   "get on with",
+   "relate to",
+   "be friendly"
+  ],
+  "ex": "She gets along with all her colleagues.",
+  "exTr": "Tüm iş arkadaşlarıyla iyi geçinir.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "friends laughing"
+ },
+ {
+  "w": "get over",
+  "ipa": "/ɡet ˈoʊvər/",
+  "pos": "fiil",
+  "tr": "atlatmak, iyileşmek",
+  "syn": [
+   "recover from",
+   "overcome",
+   "get through"
+  ],
+  "ex": "It took him months to get over the illness.",
+  "exTr": "Hastalığı atlatması aylar sürdü.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "recovery sunrise walk"
+ },
+ {
+  "w": "give away",
+  "ipa": "/ɡɪv əˈweɪ/",
+  "pos": "fiil",
+  "tr": "bağışlamak, dağıtmak; ele vermek",
+  "syn": [
+   "donate",
+   "distribute; reveal"
+  ],
+  "ex": "He gave away most of his fortune.",
+  "exTr": "Servetinin çoğunu bağışladı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "donation box"
+ },
+ {
+  "w": "give in",
+  "ipa": "/ɡɪv ɪn/",
+  "pos": "fiil",
+  "tr": "pes etmek, boyun eğmek",
+  "syn": [
+   "surrender",
+   "yield",
+   "submit"
+  ],
+  "ex": "The government finally gave in to public pressure.",
+  "exTr": "Hükümet sonunda kamuoyu baskısına boyun eğdi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "white flag"
+ },
+ {
+  "w": "give out",
+  "ipa": "/ɡɪv aʊt/",
+  "pos": "fiil",
+  "tr": "dağıtmak; tükenmek",
+  "syn": [
+   "distribute",
+   "hand out; run out"
+  ],
+  "ex": "Volunteers gave out food to the refugees.",
+  "exTr": "Gönüllüler mültecilere yiyecek dağıttı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "volunteers food aid"
+ },
+ {
+  "w": "go off",
+  "ipa": "/ɡoʊ ɔːf/",
+  "pos": "fiil",
+  "tr": "patlamak; çalmak (alarm); bozulmak",
+  "syn": [
+   "explode",
+   "ring",
+   "spoil"
+  ],
+  "ex": "The alarm went off at six.",
+  "exTr": "Alarm saat altıda çaldı.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "alarm clock"
+ },
+ {
+  "w": "go on",
+  "ipa": "/ɡoʊ ɑːn/",
+  "pos": "fiil",
+  "tr": "devam etmek; olmak",
+  "syn": [
+   "continue",
+   "proceed",
+   "happen"
+  ],
+  "ex": "The debate went on for hours.",
+  "exTr": "Tartışma saatlerce sürdü.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "debate hall"
+ },
+ {
+  "w": "go up",
+  "ipa": "/ɡoʊ ʌp/",
+  "pos": "fiil",
+  "tr": "artmak, yükselmek",
+  "syn": [
+   "rise",
+   "increase",
+   "climb"
+  ],
+  "ex": "Sea levels are going up every year.",
+  "exTr": "Deniz seviyeleri her yıl yükseliyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "rising sea coast"
+ },
+ {
+  "w": "hand out",
+  "ipa": "/hænd aʊt/",
+  "pos": "fiil",
+  "tr": "dağıtmak",
+  "syn": [
+   "distribute",
+   "give out",
+   "circulate"
+  ],
+  "ex": "The teacher handed out the exam papers.",
+  "exTr": "Öğretmen sınav kağıtlarını dağıttı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "exam papers desk"
+ },
+ {
+  "w": "hand over",
+  "ipa": "/hænd ˈoʊvər/",
+  "pos": "fiil",
+  "tr": "teslim etmek, devretmek",
+  "syn": [
+   "transfer",
+   "surrender",
+   "deliver"
+  ],
+  "ex": "He handed over the company to his son.",
+  "exTr": "Şirketi oğluna devretti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "handshake keys"
+ },
+ {
+  "w": "hold on",
+  "ipa": "/hoʊld ɑːn/",
+  "pos": "fiil",
+  "tr": "beklemek; tutunmak, dayanmak",
+  "syn": [
+   "wait",
+   "persist",
+   "cling"
+  ],
+  "ex": "The climbers held on until help arrived.",
+  "exTr": "Dağcılar yardım gelene kadar dayandı.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "climber rope"
+ },
+ {
+  "w": "hold up",
+  "ipa": "/hoʊld ʌp/",
+  "pos": "fiil",
+  "tr": "geciktirmek; dayanmak",
+  "syn": [
+   "delay",
+   "hinder; endure"
+  ],
+  "ex": "Heavy traffic held up the ambulance.",
+  "exTr": "Yoğun trafik ambulansı geciktirdi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "traffic jam city"
+ },
+ {
+  "w": "keep on",
+  "ipa": "/kiːp ɑːn/",
+  "pos": "fiil",
+  "tr": "devam etmek, sürdürmek",
+  "syn": [
+   "continue",
+   "persist",
+   "carry on"
+  ],
+  "ex": "Prices keep on rising.",
+  "exTr": "Fiyatlar artmaya devam ediyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "rising graph"
+ },
+ {
+  "w": "keep out",
+  "ipa": "/kiːp aʊt/",
+  "pos": "fiil",
+  "tr": "dışarıda tutmak, sokmamak",
+  "syn": [
+   "exclude",
+   "bar",
+   "block"
+  ],
+  "ex": "The fence keeps out wild animals.",
+  "exTr": "Çit vahşi hayvanları dışarıda tutuyor.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "wooden fence field"
+ },
+ {
+  "w": "leave out",
+  "ipa": "/liːv aʊt/",
+  "pos": "fiil",
+  "tr": "dışarıda bırakmak, atlamak",
+  "syn": [
+   "omit",
+   "exclude",
+   "skip"
+  ],
+  "ex": "Important details were left out of the report.",
+  "exTr": "Rapordan önemli ayrıntılar çıkarılmıştı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "blank page report"
+ },
+ {
+  "w": "let down",
+  "ipa": "/let daʊn/",
+  "pos": "fiil",
+  "tr": "hayal kırıklığına uğratmak",
+  "syn": [
+   "disappoint",
+   "fail"
+  ],
+  "ex": "The new policy let down many voters.",
+  "exTr": "Yeni politika birçok seçmeni hayal kırıklığına uğrattı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "disappointed person"
+ },
+ {
+  "w": "live on",
+  "ipa": "/lɪv ɑːn/",
+  "pos": "fiil",
+  "tr": "ile geçinmek, ... ile beslenmek",
+  "syn": [
+   "subsist on",
+   "survive on"
+  ],
+  "ex": "Koalas live on eucalyptus leaves.",
+  "exTr": "Koalalar okaliptüs yaprağıyla beslenir.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "koala eucalyptus"
+ },
+ {
+  "w": "live up to",
+  "ipa": "/lɪv ʌp tuː/",
+  "pos": "fiil",
+  "tr": "(beklentiyi) karşılamak",
+  "syn": [
+   "meet",
+   "fulfil",
+   "match"
+  ],
+  "ex": "The film did not live up to expectations.",
+  "exTr": "Film beklentileri karşılamadı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "cinema screen"
+ },
+ {
+  "w": "look after",
+  "ipa": "/lʊk ˈæftər/",
+  "pos": "fiil",
+  "tr": "bakmak, ilgilenmek",
+  "syn": [
+   "take care of",
+   "care for",
+   "tend"
+  ],
+  "ex": "Nurses look after patients day and night.",
+  "exTr": "Hemşireler gece gündüz hastalarla ilgilenir.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "nurse patient"
+ },
+ {
+  "w": "look for",
+  "ipa": "/lʊk fɔːr/",
+  "pos": "fiil",
+  "tr": "aramak",
+  "syn": [
+   "search for",
+   "seek",
+   "hunt for"
+  ],
+  "ex": "Astronomers are looking for signs of life on Mars.",
+  "exTr": "Gökbilimciler Mars'ta yaşam izleri arıyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "mars surface"
+ },
+ {
+  "w": "look forward to",
+  "ipa": "/lʊk ˈfɔːrwərd tuː/",
+  "pos": "fiil",
+  "tr": "dört gözle beklemek",
+  "syn": [
+   "anticipate",
+   "await eagerly"
+  ],
+  "ex": "We look forward to the results of the study.",
+  "exTr": "Çalışmanın sonuçlarını dört gözle bekliyoruz.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "waiting window"
+ },
+ {
+  "w": "look over",
+  "ipa": "/lʊk ˈoʊvər/",
+  "pos": "fiil",
+  "tr": "gözden geçirmek",
+  "syn": [
+   "review",
+   "examine",
+   "check"
+  ],
+  "ex": "Could you look over my essay?",
+  "exTr": "Makalemi gözden geçirebilir misin?",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "essay review pen"
+ },
+ {
+  "w": "look up",
+  "ipa": "/lʊk ʌp/",
+  "pos": "fiil",
+  "tr": "(sözlükte) bakmak; iyiye gitmek",
+  "syn": [
+   "consult",
+   "search; improve"
+  ],
+  "ex": "Look up any unknown words in a dictionary.",
+  "exTr": "Bilinmeyen kelimelere sözlükten bakın.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "dictionary open"
+ },
+ {
+  "w": "make out",
+  "ipa": "/meɪk aʊt/",
+  "pos": "fiil",
+  "tr": "seçebilmek, anlamak",
+  "syn": [
+   "discern",
+   "distinguish",
+   "understand"
+  ],
+  "ex": "I could hardly make out the words in the fog.",
+  "exTr": "Sisin içinde kelimeleri zar zor seçebildim.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "fog road sign"
+ },
+ {
+  "w": "make use of",
+  "ipa": "/meɪk juːs əv/",
+  "pos": "fiil",
+  "tr": "faydalanmak, kullanmak",
+  "syn": [
+   "use",
+   "utilize",
+   "exploit"
+  ],
+  "ex": "Plants make use of sunlight to produce food.",
+  "exTr": "Bitkiler besin üretmek için güneş ışığından faydalanır.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "sunlight plants"
+ },
+ {
+  "w": "pass on",
+  "ipa": "/pæs ɑːn/",
+  "pos": "fiil",
+  "tr": "aktarmak, iletmek; bulaştırmak",
+  "syn": [
+   "transmit",
+   "convey",
+   "hand down"
+  ],
+  "ex": "Parents pass on genes to their children.",
+  "exTr": "Ebeveynler genleri çocuklarına aktarır.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "family generations"
+ },
+ {
+  "w": "pay off",
+  "ipa": "/peɪ ɔːf/",
+  "pos": "fiil",
+  "tr": "karşılığını vermek; (borcu) ödemek",
+  "syn": [
+   "succeed",
+   "be worthwhile; repay"
+  ],
+  "ex": "All the hard work finally paid off.",
+  "exTr": "Tüm sıkı çalışmanın sonunda karşılığı alındı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "graduation celebration"
+ },
+ {
+  "w": "pick up",
+  "ipa": "/pɪk ʌp/",
+  "pos": "fiil",
+  "tr": "öğrenmek (kendiliğinden); almak; artmak",
+  "syn": [
+   "learn",
+   "acquire; collect; improve"
+  ],
+  "ex": "Children pick up languages quickly.",
+  "exTr": "Çocuklar dilleri çabucak kapar.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "child learning"
+ },
+ {
+  "w": "point to",
+  "ipa": "/pɔɪnt tuː/",
+  "pos": "fiil",
+  "tr": "işaret etmek, göstermek",
+  "syn": [
+   "indicate",
+   "suggest",
+   "signal"
+  ],
+  "ex": "The evidence points to a genetic cause.",
+  "exTr": "Kanıtlar genetik bir nedene işaret ediyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "pointing finger map"
+ },
+ {
+  "w": "put aside",
+  "ipa": "/pʊt əˈsaɪd/",
+  "pos": "fiil",
+  "tr": "bir kenara koymak, biriktirmek; göz ardı etmek",
+  "syn": [
+   "save",
+   "reserve; disregard"
+  ],
+  "ex": "They put aside their differences to work together.",
+  "exTr": "Birlikte çalışmak için farklılıklarını bir kenara koydular.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "coins jar savings"
+ },
+ {
+  "w": "put away",
+  "ipa": "/pʊt əˈweɪ/",
+  "pos": "fiil",
+  "tr": "kaldırmak, yerine koymak",
+  "syn": [
+   "store",
+   "stow",
+   "tidy"
+  ],
+  "ex": "Put away your phones during the exam.",
+  "exTr": "Sınav sırasında telefonlarınızı kaldırın.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "tidy shelf"
+ },
+ {
+  "w": "put down",
+  "ipa": "/pʊt daʊn/",
+  "pos": "fiil",
+  "tr": "bastırmak; yazmak; aşağılamak",
+  "syn": [
+   "suppress",
+   "crush; note"
+  ],
+  "ex": "The army put down the rebellion.",
+  "exTr": "Ordu isyanı bastırdı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "soldiers march"
+ },
+ {
+  "w": "put on",
+  "ipa": "/pʊt ɑːn/",
+  "pos": "fiil",
+  "tr": "giymek; (kilo) almak; sahnelemek",
+  "syn": [
+   "wear; gain; stage"
+  ],
+  "ex": "He put on weight after quitting sport.",
+  "exTr": "Sporu bırakınca kilo aldı.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "scale weight"
+ },
+ {
+  "w": "put up",
+  "ipa": "/pʊt ʌp/",
+  "pos": "fiil",
+  "tr": "dikmek, inşa etmek; konaklatmak; artırmak",
+  "syn": [
+   "erect",
+   "build; accommodate; raise"
+  ],
+  "ex": "They put up new houses near the river.",
+  "exTr": "Nehrin yakınına yeni evler diktiler.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "house construction"
+ },
+ {
+  "w": "run into",
+  "ipa": "/rʌn ˈɪntuː/",
+  "pos": "fiil",
+  "tr": "karşılaşmak, rastlamak",
+  "syn": [
+   "encounter",
+   "meet",
+   "come across"
+  ],
+  "ex": "The project ran into serious difficulties.",
+  "exTr": "Proje ciddi zorluklarla karşılaştı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "obstacle road"
+ },
+ {
+  "w": "see to",
+  "ipa": "/siː tuː/",
+  "pos": "fiil",
+  "tr": "ilgilenmek, halletmek",
+  "syn": [
+   "deal with",
+   "handle",
+   "take care of"
+  ],
+  "ex": "An engineer will see to the problem.",
+  "exTr": "Bir mühendis sorunla ilgilenecek.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "engineer repair"
+ },
+ {
+  "w": "set aside",
+  "ipa": "/set əˈsaɪd/",
+  "pos": "fiil",
+  "tr": "ayırmak; göz ardı etmek",
+  "syn": [
+   "reserve",
+   "allocate; disregard"
+  ],
+  "ex": "The city set aside land for a new park.",
+  "exTr": "Şehir yeni bir park için arazi ayırdı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "city park aerial"
+ },
+ {
+  "w": "set back",
+  "ipa": "/set bæk/",
+  "pos": "fiil",
+  "tr": "geciktirmek, geriletmek",
+  "syn": [
+   "delay",
+   "hinder",
+   "hold up"
+  ],
+  "ex": "The war set back the economy by decades.",
+  "exTr": "Savaş ekonomiyi on yıllarca geriletti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "ruins city"
+ },
+ {
+  "w": "set out",
+  "ipa": "/set aʊt/",
+  "pos": "fiil",
+  "tr": "yola çıkmak; ortaya koymak, açıklamak",
+  "syn": [
+   "depart; present",
+   "explain"
+  ],
+  "ex": "The report sets out a clear plan.",
+  "exTr": "Rapor net bir plan ortaya koyuyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "hiker trail start"
+ },
+ {
+  "w": "settle down",
+  "ipa": "/ˈsetl daʊn/",
+  "pos": "fiil",
+  "tr": "yerleşmek; sakinleşmek",
+  "syn": [
+   "settle",
+   "establish oneself; calm"
+  ],
+  "ex": "Many immigrants settled down in the cities.",
+  "exTr": "Birçok göçmen şehirlere yerleşti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "small town houses"
+ },
+ {
+  "w": "show off",
+  "ipa": "/ʃoʊ ɔːf/",
+  "pos": "fiil",
+  "tr": "gösteriş yapmak",
+  "syn": [
+   "boast",
+   "flaunt",
+   "brag"
+  ],
+  "ex": "He likes to show off his new car.",
+  "exTr": "Yeni arabasıyla hava atmayı sever.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "sports car"
+ },
+ {
+  "w": "sort out",
+  "ipa": "/sɔːrt aʊt/",
+  "pos": "fiil",
+  "tr": "halletmek, çözmek; ayıklamak",
+  "syn": [
+   "resolve",
+   "settle; organize"
+  ],
+  "ex": "The two sides sorted out their differences.",
+  "exTr": "İki taraf anlaşmazlıklarını çözdü.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "sorting boxes"
+ },
+ {
+  "w": "speed up",
+  "ipa": "/spiːd ʌp/",
+  "pos": "fiil",
+  "tr": "hızlandırmak",
+  "syn": [
+   "accelerate",
+   "quicken",
+   "hasten"
+  ],
+  "ex": "Heat speeds up chemical reactions.",
+  "exTr": "Isı kimyasal tepkimeleri hızlandırır.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "speed light trails"
+ },
+ {
+  "w": "stand for",
+  "ipa": "/stænd fɔːr/",
+  "pos": "fiil",
+  "tr": "temsil etmek, ... anlamına gelmek",
+  "syn": [
+   "represent",
+   "mean",
+   "symbolize"
+  ],
+  "ex": "DNA stands for deoxyribonucleic acid.",
+  "exTr": "DNA deoksiribonükleik asit anlamına gelir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "dna helix"
+ },
+ {
+  "w": "stand out",
+  "ipa": "/stænd aʊt/",
+  "pos": "fiil",
+  "tr": "göze çarpmak, öne çıkmak",
+  "syn": [
+   "be noticeable",
+   "excel",
+   "be prominent"
+  ],
+  "ex": "One result stands out from the rest.",
+  "exTr": "Bir sonuç diğerlerinden öne çıkıyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "red tulip among white"
+ },
+ {
+  "w": "stick to",
+  "ipa": "/stɪk tuː/",
+  "pos": "fiil",
+  "tr": "bağlı kalmak, sadık kalmak",
+  "syn": [
+   "adhere to",
+   "keep to",
+   "follow"
+  ],
+  "ex": "Patients must stick to the treatment plan.",
+  "exTr": "Hastalar tedavi planına bağlı kalmalı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "medicine schedule"
+ },
+ {
+  "w": "take after",
+  "ipa": "/teɪk ˈæftər/",
+  "pos": "fiil",
+  "tr": "(birine) çekmek, benzemek",
+  "syn": [
+   "resemble",
+   "look like"
+  ],
+  "ex": "She takes after her mother.",
+  "exTr": "O annesine çekmiş.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "mother daughter"
+ },
+ {
+  "w": "take apart",
+  "ipa": "/teɪk əˈpɑːrt/",
+  "pos": "fiil",
+  "tr": "parçalarına ayırmak, sökmek",
+  "syn": [
+   "dismantle",
+   "disassemble"
+  ],
+  "ex": "The engineers took apart the engine.",
+  "exTr": "Mühendisler motoru söktü.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "engine parts"
+ },
+ {
+  "w": "take off",
+  "ipa": "/teɪk ɔːf/",
+  "pos": "fiil",
+  "tr": "havalanmak; hızla başarı kazanmak; çıkarmak",
+  "syn": [
+   "depart",
+   "lift off; succeed"
+  ],
+  "ex": "Online learning took off during the pandemic.",
+  "exTr": "Çevrimiçi eğitim pandemi döneminde hızla yayıldı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "airplane takeoff"
+ },
+ {
+  "w": "take on",
+  "ipa": "/teɪk ɑːn/",
+  "pos": "fiil",
+  "tr": "üstlenmek; işe almak",
+  "syn": [
+   "undertake",
+   "assume; hire"
+  ],
+  "ex": "Women took on new roles in society.",
+  "exTr": "Kadınlar toplumda yeni roller üstlendi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "woman engineer"
+ },
+ {
+  "w": "take place",
+  "ipa": "/teɪk pleɪs/",
+  "pos": "fiil",
+  "tr": "gerçekleşmek, yer almak",
+  "syn": [
+   "happen",
+   "occur"
+  ],
+  "ex": "Most chemical reactions take place in water.",
+  "exTr": "Çoğu kimyasal tepkime suda gerçekleşir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "chemistry beaker"
+ },
+ {
+  "w": "take part in",
+  "ipa": "/teɪk pɑːrt ɪn/",
+  "pos": "fiil",
+  "tr": "katılmak",
+  "syn": [
+   "participate in",
+   "join",
+   "engage in"
+  ],
+  "ex": "Over 500 people took part in the survey.",
+  "exTr": "Ankete 500'den fazla kişi katıldı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "group survey people"
+ },
+ {
+  "w": "tear down",
+  "ipa": "/ter daʊn/",
+  "pos": "fiil",
+  "tr": "yıkmak",
+  "syn": [
+   "demolish",
+   "destroy",
+   "pull down"
+  ],
+  "ex": "They tore down the old stadium.",
+  "exTr": "Eski stadyumu yıktılar.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "demolition building"
+ },
+ {
+  "w": "think over",
+  "ipa": "/θɪŋk ˈoʊvər/",
+  "pos": "fiil",
+  "tr": "üzerinde iyice düşünmek",
+  "syn": [
+   "consider",
+   "ponder",
+   "reflect on"
+  ],
+  "ex": "Think over the offer before you decide.",
+  "exTr": "Karar vermeden önce teklifi iyice düşün.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "thinking window"
+ },
+ {
+  "w": "throw away",
+  "ipa": "/θroʊ əˈweɪ/",
+  "pos": "fiil",
+  "tr": "atmak, çöpe atmak; harcamak",
+  "syn": [
+   "discard",
+   "dispose of; waste"
+  ],
+  "ex": "We throw away a third of the food we buy.",
+  "exTr": "Satın aldığımız yiyeceklerin üçte birini çöpe atıyoruz.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "food waste bin"
+ },
+ {
+  "w": "try out",
+  "ipa": "/traɪ aʊt/",
+  "pos": "fiil",
+  "tr": "denemek",
+  "syn": [
+   "test",
+   "experiment with",
+   "trial"
+  ],
+  "ex": "Doctors are trying out a new treatment.",
+  "exTr": "Doktorlar yeni bir tedavi deniyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "doctor trial"
+ },
+ {
+  "w": "turn out",
+  "ipa": "/tɜːrn aʊt/",
+  "pos": "fiil",
+  "tr": "ortaya çıkmak, ... olduğu anlaşılmak",
+  "syn": [
+   "prove",
+   "emerge",
+   "transpire"
+  ],
+  "ex": "The rumour turned out to be false.",
+  "exTr": "Söylentinin yanlış olduğu ortaya çıktı.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "surprise reveal"
+ },
+ {
+  "w": "turn up",
+  "ipa": "/tɜːrn ʌp/",
+  "pos": "fiil",
+  "tr": "gelmek, ortaya çıkmak; (sesi) açmak",
+  "syn": [
+   "arrive",
+   "appear; increase"
+  ],
+  "ex": "Only ten people turned up for the meeting.",
+  "exTr": "Toplantıya yalnızca on kişi geldi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "empty chairs meeting"
+ },
+ {
+  "w": "use up",
+  "ipa": "/juːz ʌp/",
+  "pos": "fiil",
+  "tr": "tüketmek, bitirmek",
+  "syn": [
+   "consume",
+   "exhaust",
+   "deplete"
+  ],
+  "ex": "We are using up the planet's resources.",
+  "exTr": "Gezegenin kaynaklarını tüketiyoruz.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "empty battery"
+ },
+ {
+  "w": "wear out",
+  "ipa": "/wer aʊt/",
+  "pos": "fiil",
+  "tr": "aşınmak, eskimek; çok yormak",
+  "syn": [
+   "deteriorate",
+   "wear away; exhaust"
+  ],
+  "ex": "Joints wear out with age.",
+  "exTr": "Eklemler yaşla birlikte aşınır.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "worn shoes"
+ },
+ {
+  "w": "write down",
+  "ipa": "/raɪt daʊn/",
+  "pos": "fiil",
+  "tr": "not etmek, yazmak",
+  "syn": [
+   "note",
+   "record",
+   "jot down"
+  ],
+  "ex": "Write down your goals every morning.",
+  "exTr": "Hedeflerini her sabah yaz.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "notebook writing"
+ },
+ {
+  "w": "bring back",
+  "ipa": "/brɪŋ bæk/",
+  "pos": "fiil",
+  "tr": "geri getirmek; hatırlatmak",
+  "syn": [
+   "restore",
+   "return; recall"
+  ],
+  "ex": "The song brings back childhood memories.",
+  "exTr": "Şarkı çocukluk anılarını geri getiriyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "old photos memories"
+ },
+ {
+  "w": "bring forward",
+  "ipa": "/brɪŋ ˈfɔːrwərd/",
+  "pos": "fiil",
+  "tr": "öne almak; (fikir) ortaya atmak",
+  "syn": [
+   "advance; propose",
+   "put forward"
+  ],
+  "ex": "The meeting was brought forward to Monday.",
+  "exTr": "Toplantı pazartesiye öne alındı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "calendar planner"
+ },
+ {
+  "w": "close down",
+  "ipa": "/kloʊz daʊn/",
+  "pos": "fiil",
+  "tr": "kapatmak (işyeri)",
+  "syn": [
+   "shut down",
+   "close"
+  ],
+  "ex": "Many factories closed down during the crisis.",
+  "exTr": "Krizde birçok fabrika kapandı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "closed factory"
+ },
+ {
+  "w": "come out",
+  "ipa": "/kʌm aʊt/",
+  "pos": "fiil",
+  "tr": "ortaya çıkmak; yayımlanmak",
+  "syn": [
+   "emerge",
+   "be published",
+   "be released"
+  ],
+  "ex": "The results of the study came out last week.",
+  "exTr": "Çalışmanın sonuçları geçen hafta yayımlandı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "newspaper print"
+ },
+ {
+  "w": "come up against",
+  "ipa": "/kʌm ʌp əˈɡenst/",
+  "pos": "fiil",
+  "tr": "(zorlukla) karşılaşmak",
+  "syn": [
+   "face",
+   "encounter",
+   "confront"
+  ],
+  "ex": "Reformers came up against strong opposition.",
+  "exTr": "Reformcular güçlü bir muhalefetle karşılaştı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "wall obstacle"
+ },
+ {
+  "w": "cut out",
+  "ipa": "/kʌt aʊt/",
+  "pos": "fiil",
+  "tr": "çıkarmak, kesip atmak; bırakmak",
+  "syn": [
+   "remove",
+   "eliminate; give up"
+  ],
+  "ex": "Doctors advised him to cut out sugar.",
+  "exTr": "Doktorlar ona şekeri bırakmasını tavsiye etti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "sugar cubes"
+ },
+ {
+  "w": "do without",
+  "ipa": "/duː wɪˈðaʊt/",
+  "pos": "fiil",
+  "tr": "... olmadan idare etmek",
+  "syn": [
+   "manage without",
+   "forgo"
+  ],
+  "ex": "Few people can do without a phone today.",
+  "exTr": "Bugün pek az kişi telefonsuz idare edebilir.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "smartphone hand"
+ },
+ {
+  "w": "fall back on",
+  "ipa": "/fɔːl bæk ɑːn/",
+  "pos": "fiil",
+  "tr": "(son çare olarak) başvurmak",
+  "syn": [
+   "resort to",
+   "rely on",
+   "turn to"
+  ],
+  "ex": "Families fell back on their savings.",
+  "exTr": "Aileler birikimlerine başvurdu.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "savings piggy bank"
+ },
+ {
+  "w": "go along with",
+  "ipa": "/ɡoʊ əˈlɔːŋ wɪð/",
+  "pos": "fiil",
+  "tr": "kabul etmek, uymak",
+  "syn": [
+   "agree with",
+   "accept",
+   "comply with"
+  ],
+  "ex": "The board went along with the proposal.",
+  "exTr": "Yönetim kurulu teklifi kabul etti.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "boardroom agreement"
+ },
+ {
+  "w": "go over",
+  "ipa": "/ɡoʊ ˈoʊvər/",
+  "pos": "fiil",
+  "tr": "gözden geçirmek, incelemek",
+  "syn": [
+   "review",
+   "examine",
+   "check"
+  ],
+  "ex": "Let's go over the main points again.",
+  "exTr": "Ana noktaların üzerinden tekrar geçelim.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "notes review"
+ },
+ {
+  "w": "hang on",
+  "ipa": "/hæŋ ɑːn/",
+  "pos": "fiil",
+  "tr": "beklemek; sıkı tutunmak; bağlı olmak",
+  "syn": [
+   "wait; hold tightly; depend on"
+  ],
+  "ex": "Their future hangs on the decision.",
+  "exTr": "Gelecekleri bu karara bağlı.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "hanging bridge"
+ },
+ {
+  "w": "kick off",
+  "ipa": "/kɪk ɔːf/",
+  "pos": "fiil",
+  "tr": "başlamak, başlatmak",
+  "syn": [
+   "start",
+   "begin",
+   "launch"
+  ],
+  "ex": "The festival kicks off on Friday.",
+  "exTr": "Festival cuma günü başlıyor.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "festival lights"
+ },
+ {
+  "w": "lay down",
+  "ipa": "/leɪ daʊn/",
+  "pos": "fiil",
+  "tr": "(kural) koymak, belirlemek",
+  "syn": [
+   "establish",
+   "stipulate",
+   "set"
+  ],
+  "ex": "The law lays down strict safety rules.",
+  "exTr": "Yasa katı güvenlik kuralları koyuyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "law books gavel"
+ },
+ {
+  "w": "let in",
+  "ipa": "/let ɪn/",
+  "pos": "fiil",
+  "tr": "içeri almak",
+  "syn": [
+   "admit",
+   "allow in"
+  ],
+  "ex": "Large windows let in natural light.",
+  "exTr": "Büyük pencereler içeri doğal ışık alır.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "sunlight window room"
+ },
+ {
+  "w": "make for",
+  "ipa": "/meɪk fɔːr/",
+  "pos": "fiil",
+  "tr": "katkıda bulunmak; ... yönüne gitmek",
+  "syn": [
+   "contribute to",
+   "lead to; head for"
+  ],
+  "ex": "Clear rules make for a fair system.",
+  "exTr": "Net kurallar adil bir sisteme katkıda bulunur.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "balance scales"
+ },
+ {
+  "w": "open up",
+  "ipa": "/ˈoʊpən ʌp/",
+  "pos": "fiil",
+  "tr": "açılmak, açmak (fırsat)",
+  "syn": [
+   "create",
+   "unlock",
+   "reveal"
+  ],
+  "ex": "The discovery opened up new possibilities.",
+  "exTr": "Keşif yeni olasılıklar açtı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "open door light"
+ },
+ {
+  "w": "pull out",
+  "ipa": "/pʊl aʊt/",
+  "pos": "fiil",
+  "tr": "çekilmek, geri çekilmek",
+  "syn": [
+   "withdraw",
+   "leave",
+   "retreat"
+  ],
+  "ex": "The company pulled out of the market.",
+  "exTr": "Şirket piyasadan çekildi.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "empty office"
+ },
+ {
+  "w": "run down",
+  "ipa": "/rʌn daʊn/",
+  "pos": "fiil",
+  "tr": "azalmak, tükenmek; kötülemek",
+  "syn": [
+   "deplete; criticize"
+  ],
+  "ex": "The battery runs down quickly in the cold.",
+  "exTr": "Pil soğukta hızla tükenir.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "low battery"
+ },
+ {
+  "w": "set in",
+  "ipa": "/set ɪn/",
+  "pos": "fiil",
+  "tr": "başlamak (kötü bir şey), yerleşmek",
+  "syn": [
+   "begin",
+   "take hold"
+  ],
+  "ex": "Winter set in early that year.",
+  "exTr": "O yıl kış erken bastırdı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "winter snow forest"
+ },
+ {
+  "w": "shut down",
+  "ipa": "/ʃʌt daʊn/",
+  "pos": "fiil",
+  "tr": "kapatmak, durdurmak",
+  "syn": [
+   "close",
+   "stop",
+   "switch off"
+  ],
+  "ex": "Several nuclear plants were shut down.",
+  "exTr": "Birkaç nükleer santral kapatıldı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "nuclear power plant"
+ },
+ {
+  "w": "slow down",
+  "ipa": "/sloʊ daʊn/",
+  "pos": "fiil",
+  "tr": "yavaşlamak, yavaşlatmak",
+  "syn": [
+   "decelerate",
+   "reduce",
+   "delay"
+  ],
+  "ex": "Exercise may slow down ageing.",
+  "exTr": "Egzersiz yaşlanmayı yavaşlatabilir.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "snail slow"
+ },
+ {
+  "w": "step up",
+  "ipa": "/step ʌp/",
+  "pos": "fiil",
+  "tr": "artırmak, hızlandırmak",
+  "syn": [
+   "increase",
+   "intensify",
+   "boost"
+  ],
+  "ex": "Police stepped up security at the airport.",
+  "exTr": "Polis havalimanında güvenliği artırdı.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "airport security"
+ },
+ {
+  "w": "take into account",
+  "ipa": "/teɪk ˈɪntuː əˈkaʊnt/",
+  "pos": "fiil",
+  "tr": "hesaba katmak",
+  "syn": [
+   "consider",
+   "allow for",
+   "bear in mind"
+  ],
+  "ex": "The model takes into account the effect of wind.",
+  "exTr": "Model rüzgarın etkisini hesaba katıyor.",
+  "cat": "phrasal",
+  "f": 3,
+  "img": "calculator notes"
+ },
+ {
+  "w": "touch on",
+  "ipa": "/tʌtʃ ɑːn/",
+  "pos": "fiil",
+  "tr": "(konuya) değinmek",
+  "syn": [
+   "mention",
+   "refer to",
+   "raise"
+  ],
+  "ex": "The article only touches on the problem.",
+  "exTr": "Makale soruna yalnızca değiniyor.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "article reading"
+ },
+ {
+  "w": "weigh up",
+  "ipa": "/weɪ ʌp/",
+  "pos": "fiil",
+  "tr": "tartmak, değerlendirmek",
+  "syn": [
+   "assess",
+   "evaluate",
+   "consider"
+  ],
+  "ex": "Weigh up the pros and cons before you act.",
+  "exTr": "Harekete geçmeden önce artıları ve eksileri tart.",
+  "cat": "phrasal",
+  "f": 2,
+  "img": "scales balance"
+ },
+ {
+  "w": "wind up",
+  "ipa": "/waɪnd ʌp/",
+  "pos": "fiil",
+  "tr": "sona erdirmek; sonunda ... olmak",
+  "syn": [
+   "end",
+   "conclude; end up"
+  ],
+  "ex": "The meeting wound up at noon.",
+  "exTr": "Toplantı öğlen sona erdi.",
+  "cat": "phrasal",
+  "f": 1,
+  "img": "clock noon"
  },
  {
   "w": "photosynthesis",
@@ -4763,5 +10588,1795 @@
   "cat": "science",
   "f": 2,
   "img": "yogurt bowl"
+ },
+ {
+  "w": "acceleration",
+  "ipa": "/əkˌseləˈreɪʃn/",
+  "pos": "isim",
+  "tr": "ivme",
+  "syn": [
+   "speeding up"
+  ],
+  "ex": "Acceleration is the rate of change of velocity.",
+  "exTr": "İvme, hızdaki değişim oranıdır.",
+  "cat": "science",
+  "f": 3,
+  "img": "race car motion"
+ },
+ {
+  "w": "alloy",
+  "ipa": "/ˈælɔɪ/",
+  "pos": "isim",
+  "tr": "alaşım",
+  "syn": [
+   "mixture",
+   "blend"
+  ],
+  "ex": "Bronze is an alloy of copper and tin.",
+  "exTr": "Bronz, bakır ve kalay alaşımıdır.",
+  "cat": "science",
+  "f": 2,
+  "img": "metal bronze"
+ },
+ {
+  "w": "amino acid",
+  "ipa": "/əˌmiːnoʊ ˈæsɪd/",
+  "pos": "isim",
+  "tr": "amino asit",
+  "syn": [],
+  "ex": "Proteins are made of amino acids.",
+  "exTr": "Proteinler amino asitlerden oluşur.",
+  "cat": "science",
+  "f": 2,
+  "img": "protein molecule model"
+ },
+ {
+  "w": "antibiotic",
+  "ipa": "/ˌæntibaɪˈɑːtɪk/",
+  "pos": "isim",
+  "tr": "antibiyotik",
+  "syn": [],
+  "ex": "Antibiotics do not work against viruses.",
+  "exTr": "Antibiyotikler virüslere karşı etkili değildir.",
+  "cat": "science",
+  "f": 3,
+  "img": "pills capsules"
+ },
+ {
+  "w": "antibody",
+  "ipa": "/ˈæntibɑːdi/",
+  "pos": "isim",
+  "tr": "antikor",
+  "syn": [],
+  "ex": "The body produces antibodies to fight infection.",
+  "exTr": "Vücut enfeksiyonla savaşmak için antikor üretir.",
+  "cat": "science",
+  "f": 3,
+  "img": "blood cells microscope"
+ },
+ {
+  "w": "aquatic",
+  "ipa": "/əˈkwætɪk/",
+  "pos": "sıfat",
+  "tr": "suda yaşayan, suyla ilgili",
+  "syn": [
+   "marine",
+   "water-dwelling"
+  ],
+  "ex": "Many aquatic plants float on the surface.",
+  "exTr": "Birçok su bitkisi yüzeyde yüzer.",
+  "cat": "science",
+  "f": 2,
+  "img": "water lilies pond"
+ },
+ {
+  "w": "asteroid",
+  "ipa": "/ˈæstərɔɪd/",
+  "pos": "isim",
+  "tr": "asteroit",
+  "syn": [
+   "space rock",
+   "planetoid"
+  ],
+  "ex": "An asteroid may have wiped out the dinosaurs.",
+  "exTr": "Dinozorları bir asteroit yok etmiş olabilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "asteroid space"
+ },
+ {
+  "w": "bacterium",
+  "ipa": "/bækˈtɪriəm/",
+  "pos": "isim",
+  "tr": "bakteri (tekil)",
+  "syn": [
+   "microbe",
+   "germ"
+  ],
+  "ex": "A single bacterium can divide every twenty minutes.",
+  "exTr": "Tek bir bakteri her yirmi dakikada bölünebilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "bacteria petri dish"
+ },
+ {
+  "w": "biology",
+  "ipa": "/baɪˈɑːlədʒi/",
+  "pos": "isim",
+  "tr": "biyoloji",
+  "syn": [
+   "life science"
+  ],
+  "ex": "Biology is the study of living things.",
+  "exTr": "Biyoloji canlıları inceleyen bilimdir.",
+  "cat": "science",
+  "f": 2,
+  "img": "biology lab plants"
+ },
+ {
+  "w": "boiling point",
+  "ipa": "/ˈbɔɪlɪŋ pɔɪnt/",
+  "pos": "isim",
+  "tr": "kaynama noktası",
+  "syn": [],
+  "ex": "The boiling point of water falls at high altitude.",
+  "exTr": "Suyun kaynama noktası yüksek rakımda düşer.",
+  "cat": "science",
+  "f": 2,
+  "img": "boiling water pot"
+ },
+ {
+  "w": "calorie",
+  "ipa": "/ˈkæləri/",
+  "pos": "isim",
+  "tr": "kalori",
+  "syn": [
+   "energy unit"
+  ],
+  "ex": "An egg contains about 70 calories.",
+  "exTr": "Bir yumurta yaklaşık 70 kalori içerir.",
+  "cat": "science",
+  "f": 2,
+  "img": "healthy food plate"
+ },
+ {
+  "w": "carbohydrate",
+  "ipa": "/ˌkɑːrboʊˈhaɪdreɪt/",
+  "pos": "isim",
+  "tr": "karbonhidrat",
+  "syn": [],
+  "ex": "Bread and rice are rich in carbohydrates.",
+  "exTr": "Ekmek ve pirinç karbonhidrat bakımından zengindir.",
+  "cat": "science",
+  "f": 2,
+  "img": "bread rice"
+ },
+ {
+  "w": "carnivore",
+  "ipa": "/ˈkɑːrnɪvɔːr/",
+  "pos": "isim",
+  "tr": "etçil hayvan",
+  "syn": [
+   "meat-eater",
+   "predator"
+  ],
+  "ex": "Lions are carnivores that hunt in groups.",
+  "exTr": "Aslanlar grup halinde avlanan etçillerdir.",
+  "cat": "science",
+  "f": 2,
+  "img": "lion savanna"
+ },
+ {
+  "w": "cell membrane",
+  "ipa": "/sel ˈmembreɪn/",
+  "pos": "isim",
+  "tr": "hücre zarı",
+  "syn": [
+   "plasma membrane"
+  ],
+  "ex": "The cell membrane controls what enters the cell.",
+  "exTr": "Hücre zarı hücreye neyin gireceğini kontrol eder.",
+  "cat": "science",
+  "f": 2,
+  "img": "cell membrane microscope"
+ },
+ {
+  "w": "circulation",
+  "ipa": "/ˌsɜːrkjəˈleɪʃn/",
+  "pos": "isim",
+  "tr": "dolaşım",
+  "syn": [
+   "flow",
+   "blood flow"
+  ],
+  "ex": "Exercise improves blood circulation.",
+  "exTr": "Egzersiz kan dolaşımını iyileştirir.",
+  "cat": "science",
+  "f": 2,
+  "img": "heart blood vessels"
+ },
+ {
+  "w": "combustion",
+  "ipa": "/kəmˈbʌstʃən/",
+  "pos": "isim",
+  "tr": "yanma",
+  "syn": [
+   "burning",
+   "ignition"
+  ],
+  "ex": "Combustion releases heat and carbon dioxide.",
+  "exTr": "Yanma, ısı ve karbondioksit açığa çıkarır.",
+  "cat": "science",
+  "f": 2,
+  "img": "fire flames"
+ },
+ {
+  "w": "comet",
+  "ipa": "/ˈkɑːmɪt/",
+  "pos": "isim",
+  "tr": "kuyruklu yıldız",
+  "syn": [],
+  "ex": "A comet has a long, glowing tail.",
+  "exTr": "Kuyruklu yıldızın uzun, parlayan bir kuyruğu vardır.",
+  "cat": "science",
+  "f": 1,
+  "img": "comet night sky"
+ },
+ {
+  "w": "conductor",
+  "ipa": "/kənˈdʌktər/",
+  "pos": "isim",
+  "tr": "iletken",
+  "syn": [],
+  "ex": "Copper is a good conductor of electricity.",
+  "exTr": "Bakır iyi bir elektrik iletkenidir.",
+  "cat": "science",
+  "f": 2,
+  "img": "copper wires"
+ },
+ {
+  "w": "contagious",
+  "ipa": "/kənˈteɪdʒəs/",
+  "pos": "sıfat",
+  "tr": "bulaşıcı",
+  "syn": [
+   "infectious",
+   "communicable"
+  ],
+  "ex": "Measles is a highly contagious disease.",
+  "exTr": "Kızamık son derece bulaşıcı bir hastalıktır.",
+  "cat": "science",
+  "f": 3,
+  "img": "sneezing tissue"
+ },
+ {
+  "w": "coral reef",
+  "ipa": "/ˈkɔːrəl riːf/",
+  "pos": "isim",
+  "tr": "mercan resifi",
+  "syn": [
+   "reef"
+  ],
+  "ex": "Warming seas are killing coral reefs.",
+  "exTr": "Isınan denizler mercan resiflerini öldürüyor.",
+  "cat": "science",
+  "f": 2,
+  "img": "coral reef underwater"
+ },
+ {
+  "w": "crust",
+  "ipa": "/krʌst/",
+  "pos": "isim",
+  "tr": "yer kabuğu; kabuk",
+  "syn": [
+   "outer layer",
+   "shell"
+  ],
+  "ex": "The Earth's crust is thinnest under the oceans.",
+  "exTr": "Yer kabuğu okyanusların altında en incedir.",
+  "cat": "science",
+  "f": 2,
+  "img": "rocky earth layers"
+ },
+ {
+  "w": "crystal",
+  "ipa": "/ˈkrɪstl/",
+  "pos": "isim",
+  "tr": "kristal",
+  "syn": [],
+  "ex": "Salt forms cube-shaped crystals.",
+  "exTr": "Tuz küp şeklinde kristaller oluşturur.",
+  "cat": "science",
+  "f": 1,
+  "img": "crystal macro"
+ },
+ {
+  "w": "deforestation",
+  "ipa": "/diːˌfɔːrɪˈsteɪʃn/",
+  "pos": "isim",
+  "tr": "ormansızlaşma",
+  "syn": [
+   "clearing",
+   "logging"
+  ],
+  "ex": "Deforestation threatens thousands of species.",
+  "exTr": "Ormansızlaşma binlerce türü tehdit ediyor.",
+  "cat": "science",
+  "f": 3,
+  "img": "deforestation logging"
+ },
+ {
+  "w": "dehydration",
+  "ipa": "/ˌdiːhaɪˈdreɪʃn/",
+  "pos": "isim",
+  "tr": "susuzluk, vücudun su kaybı",
+  "syn": [
+   "water loss"
+  ],
+  "ex": "Dehydration can cause headaches and fatigue.",
+  "exTr": "Susuzluk baş ağrısı ve yorgunluğa yol açabilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "drinking water bottle"
+ },
+ {
+  "w": "digestion",
+  "ipa": "/daɪˈdʒestʃən/",
+  "pos": "isim",
+  "tr": "sindirim",
+  "syn": [],
+  "ex": "Fibre helps digestion.",
+  "exTr": "Lif sindirime yardımcı olur.",
+  "cat": "science",
+  "f": 2,
+  "img": "vegetables fibre"
+ },
+ {
+  "w": "dinosaur",
+  "ipa": "/ˈdaɪnəsɔːr/",
+  "pos": "isim",
+  "tr": "dinozor",
+  "syn": [],
+  "ex": "Birds evolved from small dinosaurs.",
+  "exTr": "Kuşlar küçük dinozorlardan evrimleşti.",
+  "cat": "science",
+  "f": 1,
+  "img": "dinosaur fossil"
+ },
+ {
+  "w": "disinfect",
+  "ipa": "/ˌdɪsɪnˈfekt/",
+  "pos": "fiil",
+  "tr": "dezenfekte etmek",
+  "syn": [
+   "sterilize",
+   "sanitize",
+   "clean"
+  ],
+  "ex": "Surgeons disinfect their hands before operating.",
+  "exTr": "Cerrahlar ameliyattan önce ellerini dezenfekte eder.",
+  "cat": "science",
+  "f": 2,
+  "img": "hand sanitizer"
+ },
+ {
+  "w": "DNA",
+  "ipa": "/ˌdiː en ˈeɪ/",
+  "pos": "isim",
+  "tr": "DNA",
+  "syn": [
+   "genetic material"
+  ],
+  "ex": "DNA carries the genetic code of every organism.",
+  "exTr": "DNA her organizmanın genetik kodunu taşır.",
+  "cat": "science",
+  "f": 3,
+  "img": "dna helix"
+ },
+ {
+  "w": "earthquake",
+  "ipa": "/ˈɜːrθkweɪk/",
+  "pos": "isim",
+  "tr": "deprem",
+  "syn": [
+   "quake",
+   "tremor",
+   "seism"
+  ],
+  "ex": "The earthquake damaged thousands of buildings.",
+  "exTr": "Deprem binlerce binaya zarar verdi.",
+  "cat": "science",
+  "f": 3,
+  "img": "earthquake cracks road"
+ },
+ {
+  "w": "eclipse",
+  "ipa": "/ɪˈklɪps/",
+  "pos": "isim",
+  "tr": "tutulma",
+  "syn": [],
+  "ex": "A solar eclipse happens when the Moon blocks the Sun.",
+  "exTr": "Ay, Güneş'i örttüğünde güneş tutulması olur.",
+  "cat": "science",
+  "f": 2,
+  "img": "solar eclipse"
+ },
+ {
+  "w": "electricity",
+  "ipa": "/ɪˌlekˈtrɪsəti/",
+  "pos": "isim",
+  "tr": "elektrik",
+  "syn": [
+   "power",
+   "current"
+  ],
+  "ex": "Wind turbines generate electricity.",
+  "exTr": "Rüzgar türbinleri elektrik üretir.",
+  "cat": "science",
+  "f": 2,
+  "img": "power lines sunset"
+ },
+ {
+  "w": "embryo",
+  "ipa": "/ˈembrioʊ/",
+  "pos": "isim",
+  "tr": "embriyo",
+  "syn": [
+   "fetus"
+  ],
+  "ex": "The embryo develops rapidly in the first weeks.",
+  "exTr": "Embriyo ilk haftalarda hızla gelişir.",
+  "cat": "science",
+  "f": 2,
+  "img": "embryo cells"
+ },
+ {
+  "w": "energy",
+  "ipa": "/ˈenərdʒi/",
+  "pos": "isim",
+  "tr": "enerji",
+  "syn": [
+   "power",
+   "force"
+  ],
+  "ex": "Energy cannot be created or destroyed.",
+  "exTr": "Enerji yoktan var edilemez ve yok edilemez.",
+  "cat": "science",
+  "f": 3,
+  "img": "energy light bulb"
+ },
+ {
+  "w": "equation",
+  "ipa": "/ɪˈkweɪʒn/",
+  "pos": "isim",
+  "tr": "denklem",
+  "syn": [
+   "formula"
+  ],
+  "ex": "Einstein's equation links mass and energy.",
+  "exTr": "Einstein'ın denklemi kütle ile enerjiyi ilişkilendirir.",
+  "cat": "science",
+  "f": 2,
+  "img": "equations chalkboard"
+ },
+ {
+  "w": "equator",
+  "ipa": "/ɪˈkweɪtər/",
+  "pos": "isim",
+  "tr": "ekvator",
+  "syn": [],
+  "ex": "Countries near the equator are hot all year.",
+  "exTr": "Ekvatora yakın ülkeler yıl boyu sıcaktır.",
+  "cat": "science",
+  "f": 1,
+  "img": "tropical rainforest"
+ },
+ {
+  "w": "experiment",
+  "ipa": "/ɪkˈsperɪmənt/",
+  "pos": "isim",
+  "tr": "deney",
+  "syn": [
+   "test",
+   "trial"
+  ],
+  "ex": "The experiment was repeated three times.",
+  "exTr": "Deney üç kez tekrarlandı.",
+  "cat": "science",
+  "f": 3,
+  "img": "lab experiment glassware"
+ },
+ {
+  "w": "extinction",
+  "ipa": "/ɪkˈstɪŋkʃn/",
+  "pos": "isim",
+  "tr": "nesli tükenme",
+  "syn": [
+   "dying out",
+   "disappearance"
+  ],
+  "ex": "Many frogs face extinction.",
+  "exTr": "Birçok kurbağa türü yok olma tehlikesiyle karşı karşıya.",
+  "cat": "science",
+  "f": 3,
+  "img": "frog rainforest"
+ },
+ {
+  "w": "fertilizer",
+  "ipa": "/ˈfɜːrtəlaɪzər/",
+  "pos": "isim",
+  "tr": "gübre",
+  "syn": [
+   "manure",
+   "compost"
+  ],
+  "ex": "Too much fertilizer pollutes rivers.",
+  "exTr": "Fazla gübre nehirleri kirletir.",
+  "cat": "science",
+  "f": 2,
+  "img": "farm field tractor"
+ },
+ {
+  "w": "fertile",
+  "ipa": "/ˈfɜːrtl/",
+  "pos": "sıfat",
+  "tr": "verimli, doğurgan",
+  "syn": [
+   "productive",
+   "fruitful",
+   "rich"
+  ],
+  "ex": "The Nile valley has very fertile soil.",
+  "exTr": "Nil vadisinin toprağı çok verimlidir.",
+  "cat": "science",
+  "f": 2,
+  "img": "fertile valley green"
+ },
+ {
+  "w": "fission",
+  "ipa": "/ˈfɪʃn/",
+  "pos": "isim",
+  "tr": "fisyon, bölünme",
+  "syn": [
+   "splitting"
+  ],
+  "ex": "Nuclear fission splits heavy atoms.",
+  "exTr": "Nükleer fisyon ağır atomları böler.",
+  "cat": "science",
+  "f": 2,
+  "img": "nuclear reactor"
+ },
+ {
+  "w": "fossil",
+  "ipa": "/ˈfɑːsl/",
+  "pos": "isim",
+  "tr": "fosil",
+  "syn": [
+   "remains",
+   "relic"
+  ],
+  "ex": "Scientists found fossils of ancient fish.",
+  "exTr": "Bilim insanları antik balık fosilleri buldu.",
+  "cat": "science",
+  "f": 2,
+  "img": "fossil rock"
+ },
+ {
+  "w": "fungus",
+  "ipa": "/ˈfʌŋɡəs/",
+  "pos": "isim",
+  "tr": "mantar (organizma)",
+  "syn": [
+   "mould",
+   "mushroom"
+  ],
+  "ex": "Penicillin comes from a fungus.",
+  "exTr": "Penisilin bir mantardan elde edilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "mushrooms forest"
+ },
+ {
+  "w": "galaxy",
+  "ipa": "/ˈɡæləksi/",
+  "pos": "isim",
+  "tr": "galaksi",
+  "syn": [
+   "star system"
+  ],
+  "ex": "Our galaxy contains billions of stars.",
+  "exTr": "Galaksimiz milyarlarca yıldız içerir.",
+  "cat": "science",
+  "f": 2,
+  "img": "galaxy stars"
+ },
+ {
+  "w": "genetic",
+  "ipa": "/dʒəˈnetɪk/",
+  "pos": "sıfat",
+  "tr": "genetik",
+  "syn": [
+   "hereditary",
+   "inherited"
+  ],
+  "ex": "Some diseases have a genetic cause.",
+  "exTr": "Bazı hastalıkların genetik bir nedeni vardır.",
+  "cat": "science",
+  "f": 3,
+  "img": "dna strands"
+ },
+ {
+  "w": "genome",
+  "ipa": "/ˈdʒiːnoʊm/",
+  "pos": "isim",
+  "tr": "genom",
+  "syn": [],
+  "ex": "The human genome contains about 20,000 genes.",
+  "exTr": "İnsan genomu yaklaşık 20.000 gen içerir.",
+  "cat": "science",
+  "f": 2,
+  "img": "genome sequencing"
+ },
+ {
+  "w": "glacier",
+  "ipa": "/ˈɡleɪʃər/",
+  "pos": "isim",
+  "tr": "buzul",
+  "syn": [
+   "ice sheet",
+   "ice field"
+  ],
+  "ex": "Glaciers are melting faster than ever.",
+  "exTr": "Buzullar her zamankinden hızlı eriyor.",
+  "cat": "science",
+  "f": 2,
+  "img": "glacier ice mountain"
+ },
+ {
+  "w": "global warming",
+  "ipa": "/ˌɡloʊbl ˈwɔːrmɪŋ/",
+  "pos": "isim",
+  "tr": "küresel ısınma",
+  "syn": [
+   "climate change"
+  ],
+  "ex": "Global warming is raising sea levels.",
+  "exTr": "Küresel ısınma deniz seviyelerini yükseltiyor.",
+  "cat": "science",
+  "f": 3,
+  "img": "melting ice"
+ },
+ {
+  "w": "heredity",
+  "ipa": "/həˈredəti/",
+  "pos": "isim",
+  "tr": "kalıtım",
+  "syn": [
+   "inheritance",
+   "genetics"
+  ],
+  "ex": "Heredity explains why children resemble their parents.",
+  "exTr": "Kalıtım, çocukların neden ebeveynlerine benzediğini açıklar.",
+  "cat": "science",
+  "f": 2,
+  "img": "family portrait"
+ },
+ {
+  "w": "herbivore",
+  "ipa": "/ˈhɜːrbɪvɔːr/",
+  "pos": "isim",
+  "tr": "otçul hayvan",
+  "syn": [
+   "plant-eater"
+  ],
+  "ex": "Elephants are the largest land herbivores.",
+  "exTr": "Filler en büyük kara otçullarıdır.",
+  "cat": "science",
+  "f": 2,
+  "img": "elephants grazing"
+ },
+ {
+  "w": "humidity",
+  "ipa": "/hjuːˈmɪdəti/",
+  "pos": "isim",
+  "tr": "nem",
+  "syn": [
+   "moisture",
+   "dampness"
+  ],
+  "ex": "High humidity makes the heat unbearable.",
+  "exTr": "Yüksek nem sıcağı dayanılmaz kılar.",
+  "cat": "science",
+  "f": 2,
+  "img": "humid rainforest mist"
+ },
+ {
+  "w": "hydrogen",
+  "ipa": "/ˈhaɪdrədʒən/",
+  "pos": "isim",
+  "tr": "hidrojen",
+  "syn": [],
+  "ex": "Hydrogen is the lightest element.",
+  "exTr": "Hidrojen en hafif elementtir.",
+  "cat": "science",
+  "f": 2,
+  "img": "hydrogen fuel"
+ },
+ {
+  "w": "immunity",
+  "ipa": "/ɪˈmjuːnəti/",
+  "pos": "isim",
+  "tr": "bağışıklık",
+  "syn": [
+   "resistance",
+   "protection"
+  ],
+  "ex": "Vaccines provide immunity against disease.",
+  "exTr": "Aşılar hastalığa karşı bağışıklık sağlar.",
+  "cat": "science",
+  "f": 3,
+  "img": "vaccine syringe"
+ },
+ {
+  "w": "infectious",
+  "ipa": "/ɪnˈfekʃəs/",
+  "pos": "sıfat",
+  "tr": "bulaşıcı, enfeksiyöz",
+  "syn": [
+   "contagious",
+   "communicable"
+  ],
+  "ex": "Tuberculosis is an infectious disease.",
+  "exTr": "Tüberküloz bulaşıcı bir hastalıktır.",
+  "cat": "science",
+  "f": 3,
+  "img": "hospital mask"
+ },
+ {
+  "w": "inherit",
+  "ipa": "/ɪnˈherɪt/",
+  "pos": "fiil",
+  "tr": "miras almak, kalıtımla almak",
+  "syn": [
+   "receive",
+   "be bequeathed"
+  ],
+  "ex": "Children inherit half their genes from each parent.",
+  "exTr": "Çocuklar genlerinin yarısını her ebeveynden alır.",
+  "cat": "science",
+  "f": 3,
+  "img": "parent child hands"
+ },
+ {
+  "w": "insulin",
+  "ipa": "/ˈɪnsəlɪn/",
+  "pos": "isim",
+  "tr": "insülin",
+  "syn": [],
+  "ex": "Insulin controls blood sugar levels.",
+  "exTr": "İnsülin kan şekeri düzeyini kontrol eder.",
+  "cat": "science",
+  "f": 2,
+  "img": "insulin injection"
+ },
+ {
+  "w": "invertebrate",
+  "ipa": "/ɪnˈvɜːrtɪbrət/",
+  "pos": "isim",
+  "tr": "omurgasız",
+  "syn": [],
+  "ex": "Insects are the most common invertebrates.",
+  "exTr": "Böcekler en yaygın omurgasızlardır.",
+  "cat": "science",
+  "f": 2,
+  "img": "insect macro"
+ },
+ {
+  "w": "kinetic energy",
+  "ipa": "/kɪˈnetɪk ˈenərdʒi/",
+  "pos": "isim",
+  "tr": "kinetik enerji",
+  "syn": [
+   "energy of motion"
+  ],
+  "ex": "A moving car has kinetic energy.",
+  "exTr": "Hareket eden bir arabanın kinetik enerjisi vardır.",
+  "cat": "science",
+  "f": 2,
+  "img": "moving car blur"
+ },
+ {
+  "w": "larva",
+  "ipa": "/ˈlɑːrvə/",
+  "pos": "isim",
+  "tr": "larva, kurtçuk",
+  "syn": [
+   "grub",
+   "caterpillar"
+  ],
+  "ex": "A caterpillar is the larva of a butterfly.",
+  "exTr": "Tırtıl, kelebeğin larvasıdır.",
+  "cat": "science",
+  "f": 1,
+  "img": "caterpillar leaf"
+ },
+ {
+  "w": "laser",
+  "ipa": "/ˈleɪzər/",
+  "pos": "isim",
+  "tr": "lazer",
+  "syn": [],
+  "ex": "Surgeons use lasers to correct vision.",
+  "exTr": "Cerrahlar görmeyi düzeltmek için lazer kullanır.",
+  "cat": "science",
+  "f": 1,
+  "img": "laser beam"
+ },
+ {
+  "w": "lava",
+  "ipa": "/ˈlɑːvə/",
+  "pos": "isim",
+  "tr": "lav",
+  "syn": [
+   "magma"
+  ],
+  "ex": "Lava flowed down the side of the volcano.",
+  "exTr": "Lav yanardağın yamacından aşağı aktı.",
+  "cat": "science",
+  "f": 1,
+  "img": "lava flow"
+ },
+ {
+  "w": "lung",
+  "ipa": "/lʌŋ/",
+  "pos": "isim",
+  "tr": "akciğer",
+  "syn": [],
+  "ex": "Smoking damages the lungs.",
+  "exTr": "Sigara akciğerlere zarar verir.",
+  "cat": "science",
+  "f": 2,
+  "img": "lungs anatomy"
+ },
+ {
+  "w": "mammal",
+  "ipa": "/ˈmæml/",
+  "pos": "isim",
+  "tr": "memeli",
+  "syn": [],
+  "ex": "Whales are mammals, not fish.",
+  "exTr": "Balinalar balık değil, memelidir.",
+  "cat": "science",
+  "f": 2,
+  "img": "whale ocean"
+ },
+ {
+  "w": "mass",
+  "ipa": "/mæs/",
+  "pos": "isim",
+  "tr": "kütle",
+  "syn": [
+   "weight",
+   "bulk"
+  ],
+  "ex": "Mass is measured in kilograms.",
+  "exTr": "Kütle kilogram cinsinden ölçülür.",
+  "cat": "science",
+  "f": 2,
+  "img": "weights scale"
+ },
+ {
+  "w": "medication",
+  "ipa": "/ˌmedɪˈkeɪʃn/",
+  "pos": "isim",
+  "tr": "ilaç (tedavisi)",
+  "syn": [
+   "medicine",
+   "drug"
+  ],
+  "ex": "Take the medication twice a day.",
+  "exTr": "İlacı günde iki kez alın.",
+  "cat": "science",
+  "f": 2,
+  "img": "medicine pills"
+ },
+ {
+  "w": "membrane",
+  "ipa": "/ˈmembreɪn/",
+  "pos": "isim",
+  "tr": "zar",
+  "syn": [
+   "layer",
+   "film",
+   "tissue"
+  ],
+  "ex": "A thin membrane surrounds each cell.",
+  "exTr": "Her hücreyi ince bir zar çevreler.",
+  "cat": "science",
+  "f": 2,
+  "img": "cell membrane"
+ },
+ {
+  "w": "meteorite",
+  "ipa": "/ˈmiːtiəraɪt/",
+  "pos": "isim",
+  "tr": "göktaşı",
+  "syn": [],
+  "ex": "The meteorite left a huge crater.",
+  "exTr": "Göktaşı büyük bir krater bıraktı.",
+  "cat": "science",
+  "f": 1,
+  "img": "crater meteor"
+ },
+ {
+  "w": "microscope",
+  "ipa": "/ˈmaɪkrəskoʊp/",
+  "pos": "isim",
+  "tr": "mikroskop",
+  "syn": [],
+  "ex": "Bacteria can only be seen under a microscope.",
+  "exTr": "Bakteriler yalnızca mikroskop altında görülebilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "microscope lab"
+ },
+ {
+  "w": "migrate",
+  "ipa": "/ˈmaɪɡreɪt/",
+  "pos": "fiil",
+  "tr": "göç etmek",
+  "syn": [
+   "move",
+   "travel",
+   "relocate"
+  ],
+  "ex": "Many birds migrate south in winter.",
+  "exTr": "Birçok kuş kışın güneye göç eder.",
+  "cat": "science",
+  "f": 3,
+  "img": "birds flock sky"
+ },
+ {
+  "w": "mineral",
+  "ipa": "/ˈmɪnərəl/",
+  "pos": "isim",
+  "tr": "mineral",
+  "syn": [],
+  "ex": "Calcium is an important mineral for bones.",
+  "exTr": "Kalsiyum kemikler için önemli bir mineraldir.",
+  "cat": "science",
+  "f": 2,
+  "img": "minerals rocks"
+ },
+ {
+  "w": "mitochondria",
+  "ipa": "/ˌmaɪtəˈkɑːndriə/",
+  "pos": "isim",
+  "tr": "mitokondri",
+  "syn": [],
+  "ex": "Mitochondria produce energy for the cell.",
+  "exTr": "Mitokondriler hücre için enerji üretir.",
+  "cat": "science",
+  "f": 2,
+  "img": "cell biology"
+ },
+ {
+  "w": "momentum",
+  "ipa": "/moʊˈmentəm/",
+  "pos": "isim",
+  "tr": "momentum; ivme, hız",
+  "syn": [
+   "impetus",
+   "force",
+   "drive"
+  ],
+  "ex": "The campaign gained momentum in the spring.",
+  "exTr": "Kampanya baharda ivme kazandı.",
+  "cat": "science",
+  "f": 2,
+  "img": "rolling ball"
+ },
+ {
+  "w": "neutron",
+  "ipa": "/ˈnuːtrɑːn/",
+  "pos": "isim",
+  "tr": "nötron",
+  "syn": [],
+  "ex": "The nucleus contains protons and neutrons.",
+  "exTr": "Çekirdek proton ve nötronlar içerir.",
+  "cat": "science",
+  "f": 2,
+  "img": "atom nucleus"
+ },
+ {
+  "w": "nucleus",
+  "ipa": "/ˈnuːkliəs/",
+  "pos": "isim",
+  "tr": "çekirdek",
+  "syn": [
+   "core",
+   "centre"
+  ],
+  "ex": "The nucleus contains the cell's DNA.",
+  "exTr": "Çekirdek hücrenin DNA'sını içerir.",
+  "cat": "science",
+  "f": 2,
+  "img": "cell nucleus"
+ },
+ {
+  "w": "nutrition",
+  "ipa": "/nuˈtrɪʃn/",
+  "pos": "isim",
+  "tr": "beslenme",
+  "syn": [
+   "nourishment",
+   "diet"
+  ],
+  "ex": "Good nutrition is vital for children.",
+  "exTr": "İyi beslenme çocuklar için hayati önem taşır.",
+  "cat": "science",
+  "f": 3,
+  "img": "fruits vegetables"
+ },
+ {
+  "w": "obesity",
+  "ipa": "/oʊˈbiːsəti/",
+  "pos": "isim",
+  "tr": "obezite",
+  "syn": [
+   "overweight",
+   "fatness"
+  ],
+  "ex": "Obesity increases the risk of heart disease.",
+  "exTr": "Obezite kalp hastalığı riskini artırır.",
+  "cat": "science",
+  "f": 3,
+  "img": "fast food"
+ },
+ {
+  "w": "organic",
+  "ipa": "/ɔːrˈɡænɪk/",
+  "pos": "sıfat",
+  "tr": "organik",
+  "syn": [
+   "natural",
+   "biological"
+  ],
+  "ex": "Organic matter enriches the soil.",
+  "exTr": "Organik madde toprağı zenginleştirir.",
+  "cat": "science",
+  "f": 2,
+  "img": "organic soil plants"
+ },
+ {
+  "w": "ozone layer",
+  "ipa": "/ˈoʊzoʊn ˌleɪər/",
+  "pos": "isim",
+  "tr": "ozon tabakası",
+  "syn": [],
+  "ex": "The ozone layer protects us from UV rays.",
+  "exTr": "Ozon tabakası bizi morötesi ışınlardan korur.",
+  "cat": "science",
+  "f": 2,
+  "img": "earth atmosphere space"
+ },
+ {
+  "w": "parasite",
+  "ipa": "/ˈpærəsaɪt/",
+  "pos": "isim",
+  "tr": "parazit, asalak",
+  "syn": [],
+  "ex": "Malaria is caused by a parasite.",
+  "exTr": "Sıtmaya bir parazit neden olur.",
+  "cat": "science",
+  "f": 2,
+  "img": "mosquito macro"
+ },
+ {
+  "w": "particle",
+  "ipa": "/ˈpɑːrtɪkl/",
+  "pos": "isim",
+  "tr": "parçacık, tanecik",
+  "syn": [
+   "fragment",
+   "speck",
+   "bit"
+  ],
+  "ex": "Dust particles float in the air.",
+  "exTr": "Toz parçacıkları havada süzülür.",
+  "cat": "science",
+  "f": 2,
+  "img": "dust particles light"
+ },
+ {
+  "w": "pathogen",
+  "ipa": "/ˈpæθədʒən/",
+  "pos": "isim",
+  "tr": "patojen, hastalık etkeni",
+  "syn": [
+   "germ",
+   "microbe"
+  ],
+  "ex": "Pathogens can spread through water.",
+  "exTr": "Patojenler su yoluyla yayılabilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "virus illustration"
+ },
+ {
+  "w": "pesticide",
+  "ipa": "/ˈpestɪsaɪd/",
+  "pos": "isim",
+  "tr": "böcek ilacı, tarım ilacı",
+  "syn": [
+   "insecticide",
+   "chemical"
+  ],
+  "ex": "Pesticides harm bees and other insects.",
+  "exTr": "Tarım ilaçları arılara ve diğer böceklere zarar verir.",
+  "cat": "science",
+  "f": 2,
+  "img": "crop spraying"
+ },
+ {
+  "w": "physics",
+  "ipa": "/ˈfɪzɪks/",
+  "pos": "isim",
+  "tr": "fizik",
+  "syn": [],
+  "ex": "Physics explains how the universe works.",
+  "exTr": "Fizik evrenin nasıl işlediğini açıklar.",
+  "cat": "science",
+  "f": 2,
+  "img": "physics equations"
+ },
+ {
+  "w": "placebo",
+  "ipa": "/pləˈsiːboʊ/",
+  "pos": "isim",
+  "tr": "plasebo",
+  "syn": [
+   "dummy pill"
+  ],
+  "ex": "Half the patients received a placebo.",
+  "exTr": "Hastaların yarısına plasebo verildi.",
+  "cat": "science",
+  "f": 2,
+  "img": "pills clinical trial"
+ },
+ {
+  "w": "planet",
+  "ipa": "/ˈplænɪt/",
+  "pos": "isim",
+  "tr": "gezegen",
+  "syn": [],
+  "ex": "Jupiter is the largest planet.",
+  "exTr": "Jüpiter en büyük gezegendir.",
+  "cat": "science",
+  "f": 2,
+  "img": "planet space"
+ },
+ {
+  "w": "pollen",
+  "ipa": "/ˈpɑːlən/",
+  "pos": "isim",
+  "tr": "polen, çiçek tozu",
+  "syn": [],
+  "ex": "Bees carry pollen from flower to flower.",
+  "exTr": "Arılar çiçekten çiçeğe polen taşır.",
+  "cat": "science",
+  "f": 2,
+  "img": "bee flower pollen"
+ },
+ {
+  "w": "pollutant",
+  "ipa": "/pəˈluːtənt/",
+  "pos": "isim",
+  "tr": "kirletici madde",
+  "syn": [
+   "contaminant",
+   "toxin"
+  ],
+  "ex": "Cars release harmful pollutants.",
+  "exTr": "Arabalar zararlı kirleticiler salar.",
+  "cat": "science",
+  "f": 2,
+  "img": "smog city"
+ },
+ {
+  "w": "pollution",
+  "ipa": "/pəˈluːʃn/",
+  "pos": "isim",
+  "tr": "kirlilik",
+  "syn": [
+   "contamination"
+  ],
+  "ex": "Air pollution causes millions of deaths.",
+  "exTr": "Hava kirliliği milyonlarca ölüme yol açar.",
+  "cat": "science",
+  "f": 3,
+  "img": "factory smoke"
+ },
+ {
+  "w": "population",
+  "ipa": "/ˌpɑːpjuˈleɪʃn/",
+  "pos": "isim",
+  "tr": "nüfus, popülasyon",
+  "syn": [
+   "inhabitants",
+   "people"
+  ],
+  "ex": "The bird population has fallen sharply.",
+  "exTr": "Kuş popülasyonu keskin biçimde azaldı.",
+  "cat": "science",
+  "f": 3,
+  "img": "crowd aerial"
+ },
+ {
+  "w": "proton",
+  "ipa": "/ˈproʊtɑːn/",
+  "pos": "isim",
+  "tr": "proton",
+  "syn": [],
+  "ex": "A proton carries a positive charge.",
+  "exTr": "Proton pozitif yük taşır.",
+  "cat": "science",
+  "f": 2,
+  "img": "atom illustration"
+ },
+ {
+  "w": "radioactive",
+  "ipa": "/ˌreɪdioʊˈæktɪv/",
+  "pos": "sıfat",
+  "tr": "radyoaktif",
+  "syn": [],
+  "ex": "Radioactive waste must be stored safely.",
+  "exTr": "Radyoaktif atıklar güvenli şekilde depolanmalıdır.",
+  "cat": "science",
+  "f": 2,
+  "img": "radiation warning"
+ },
+ {
+  "w": "rainforest",
+  "ipa": "/ˈreɪnfɔːrɪst/",
+  "pos": "isim",
+  "tr": "yağmur ormanı",
+  "syn": [
+   "jungle"
+  ],
+  "ex": "The Amazon is the largest rainforest.",
+  "exTr": "Amazon en büyük yağmur ormanıdır.",
+  "cat": "science",
+  "f": 2,
+  "img": "amazon rainforest"
+ },
+ {
+  "w": "recycle",
+  "ipa": "/ˌriːˈsaɪkl/",
+  "pos": "fiil",
+  "tr": "geri dönüştürmek",
+  "syn": [
+   "reuse",
+   "reprocess"
+  ],
+  "ex": "Glass can be recycled endlessly.",
+  "exTr": "Cam sonsuz kez geri dönüştürülebilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "recycling bins"
+ },
+ {
+  "w": "reproduction",
+  "ipa": "/ˌriːprəˈdʌkʃn/",
+  "pos": "isim",
+  "tr": "üreme",
+  "syn": [
+   "breeding",
+   "procreation"
+  ],
+  "ex": "Sexual reproduction increases genetic variety.",
+  "exTr": "Eşeyli üreme genetik çeşitliliği artırır.",
+  "cat": "science",
+  "f": 2,
+  "img": "bird nest eggs"
+ },
+ {
+  "w": "reptile",
+  "ipa": "/ˈreptaɪl/",
+  "pos": "isim",
+  "tr": "sürüngen",
+  "syn": [],
+  "ex": "Snakes and lizards are reptiles.",
+  "exTr": "Yılanlar ve kertenkeleler sürüngendir.",
+  "cat": "science",
+  "f": 1,
+  "img": "lizard rock"
+ },
+ {
+  "w": "respiration",
+  "ipa": "/ˌrespəˈreɪʃn/",
+  "pos": "isim",
+  "tr": "solunum",
+  "syn": [
+   "breathing"
+  ],
+  "ex": "Plants carry out respiration day and night.",
+  "exTr": "Bitkiler gece gündüz solunum yapar.",
+  "cat": "science",
+  "f": 2,
+  "img": "breath cold air"
+ },
+ {
+  "w": "satellite",
+  "ipa": "/ˈsætəlaɪt/",
+  "pos": "isim",
+  "tr": "uydu",
+  "syn": [
+   "moon",
+   "spacecraft"
+  ],
+  "ex": "Satellites help us forecast the weather.",
+  "exTr": "Uydular hava durumunu tahmin etmemize yardımcı olur.",
+  "cat": "science",
+  "f": 2,
+  "img": "satellite earth orbit"
+ },
+ {
+  "w": "skeleton",
+  "ipa": "/ˈskelɪtn/",
+  "pos": "isim",
+  "tr": "iskelet",
+  "syn": [
+   "framework",
+   "frame"
+  ],
+  "ex": "The human skeleton has 206 bones.",
+  "exTr": "İnsan iskeletinde 206 kemik vardır.",
+  "cat": "science",
+  "f": 1,
+  "img": "skeleton museum"
+ },
+ {
+  "w": "solar",
+  "ipa": "/ˈsoʊlər/",
+  "pos": "sıfat",
+  "tr": "güneşle ilgili, güneş",
+  "syn": [
+   "sun"
+  ],
+  "ex": "Solar power is getting cheaper.",
+  "exTr": "Güneş enerjisi ucuzluyor.",
+  "cat": "science",
+  "f": 2,
+  "img": "solar panels"
+ },
+ {
+  "w": "solid",
+  "ipa": "/ˈsɑːlɪd/",
+  "pos": "sıfat",
+  "tr": "katı; sağlam",
+  "syn": [
+   "firm",
+   "hard",
+   "rigid"
+  ],
+  "ex": "Ice is the solid form of water.",
+  "exTr": "Buz suyun katı halidir.",
+  "cat": "science",
+  "f": 2,
+  "img": "ice cubes"
+ },
+ {
+  "w": "sterile",
+  "ipa": "/ˈsterəl/",
+  "pos": "sıfat",
+  "tr": "steril, mikropsuz; kısır",
+  "syn": [
+   "sanitized",
+   "germ-free; infertile"
+  ],
+  "ex": "Surgical tools must be sterile.",
+  "exTr": "Cerrahi aletler steril olmalıdır.",
+  "cat": "science",
+  "f": 2,
+  "img": "surgical tools"
+ },
+ {
+  "w": "stimulus",
+  "ipa": "/ˈstɪmjələs/",
+  "pos": "isim",
+  "tr": "uyarıcı, uyaran",
+  "syn": [
+   "trigger",
+   "incentive"
+  ],
+  "ex": "The eye responds to the stimulus of light.",
+  "exTr": "Göz ışık uyarısına tepki verir.",
+  "cat": "science",
+  "f": 2,
+  "img": "eye close up"
+ },
+ {
+  "w": "telescope",
+  "ipa": "/ˈtelɪskoʊp/",
+  "pos": "isim",
+  "tr": "teleskop",
+  "syn": [],
+  "ex": "The telescope revealed distant galaxies.",
+  "exTr": "Teleskop uzak galaksileri ortaya çıkardı.",
+  "cat": "science",
+  "f": 2,
+  "img": "telescope night"
+ },
+ {
+  "w": "theory",
+  "ipa": "/ˈθɪri/",
+  "pos": "isim",
+  "tr": "kuram, teori",
+  "syn": [
+   "hypothesis",
+   "thesis"
+  ],
+  "ex": "Darwin's theory changed biology forever.",
+  "exTr": "Darwin'in kuramı biyolojiyi sonsuza dek değiştirdi.",
+  "cat": "science",
+  "f": 3,
+  "img": "old books library"
+ },
+ {
+  "w": "toxic",
+  "ipa": "/ˈtɑːksɪk/",
+  "pos": "sıfat",
+  "tr": "zehirli",
+  "syn": [
+   "poisonous",
+   "harmful"
+  ],
+  "ex": "Some mushrooms are highly toxic.",
+  "exTr": "Bazı mantarlar son derece zehirlidir.",
+  "cat": "science",
+  "f": 3,
+  "img": "poisonous mushroom"
+ },
+ {
+  "w": "transplant",
+  "ipa": "/ˈtrænsplænt/",
+  "pos": "isim",
+  "tr": "nakil",
+  "syn": [
+   "transfer",
+   "graft"
+  ],
+  "ex": "He needed a kidney transplant.",
+  "exTr": "Böbrek nakline ihtiyacı vardı.",
+  "cat": "science",
+  "f": 2,
+  "img": "surgery operating room"
+ },
+ {
+  "w": "tsunami",
+  "ipa": "/tsuːˈnɑːmi/",
+  "pos": "isim",
+  "tr": "tsunami, dev dalga",
+  "syn": [
+   "tidal wave"
+  ],
+  "ex": "The earthquake triggered a deadly tsunami.",
+  "exTr": "Deprem ölümcül bir tsunamiyi tetikledi.",
+  "cat": "science",
+  "f": 2,
+  "img": "giant wave"
+ },
+ {
+  "w": "tumour",
+  "ipa": "/ˈtuːmər/",
+  "pos": "isim",
+  "tr": "tümör, ur",
+  "syn": [
+   "growth",
+   "lump"
+  ],
+  "ex": "Doctors removed the tumour successfully.",
+  "exTr": "Doktorlar tümörü başarıyla çıkardı.",
+  "cat": "science",
+  "f": 2,
+  "img": "hospital scan"
+ },
+ {
+  "w": "ultraviolet",
+  "ipa": "/ˌʌltrəˈvaɪələt/",
+  "pos": "sıfat",
+  "tr": "morötesi",
+  "syn": [
+   "UV"
+  ],
+  "ex": "Ultraviolet light can damage the skin.",
+  "exTr": "Morötesi ışık cilde zarar verebilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "sun rays sky"
+ },
+ {
+  "w": "vertebrate",
+  "ipa": "/ˈvɜːrtɪbrət/",
+  "pos": "isim",
+  "tr": "omurgalı",
+  "syn": [],
+  "ex": "Fish were the first vertebrates.",
+  "exTr": "Balıklar ilk omurgalılardı.",
+  "cat": "science",
+  "f": 2,
+  "img": "fish underwater"
+ },
+ {
+  "w": "volume",
+  "ipa": "/ˈvɑːljuːm/",
+  "pos": "isim",
+  "tr": "hacim; ses düzeyi",
+  "syn": [
+   "capacity",
+   "amount"
+  ],
+  "ex": "Gas expands to fill any volume.",
+  "exTr": "Gaz herhangi bir hacmi dolduracak şekilde genişler.",
+  "cat": "science",
+  "f": 2,
+  "img": "measuring beaker"
+ },
+ {
+  "w": "weathering",
+  "ipa": "/ˈweðərɪŋ/",
+  "pos": "isim",
+  "tr": "aşınma (kayaçların)",
+  "syn": [
+   "erosion",
+   "wear"
+  ],
+  "ex": "Weathering slowly breaks down rocks.",
+  "exTr": "Aşınma kayaçları yavaş yavaş parçalar.",
+  "cat": "science",
+  "f": 2,
+  "img": "weathered rocks"
+ },
+ {
+  "w": "yeast",
+  "ipa": "/jiːst/",
+  "pos": "isim",
+  "tr": "maya",
+  "syn": [
+   "leaven",
+   "fungus"
+  ],
+  "ex": "Yeast makes bread rise.",
+  "exTr": "Maya ekmeği kabartır.",
+  "cat": "science",
+  "f": 1,
+  "img": "bread dough"
+ },
+ {
+  "w": "absorption",
+  "ipa": "/əbˈsɔːrpʃn/",
+  "pos": "isim",
+  "tr": "emilim",
+  "syn": [
+   "uptake",
+   "intake"
+  ],
+  "ex": "Vitamin D aids the absorption of calcium.",
+  "exTr": "D vitamini kalsiyum emilimine yardımcı olur.",
+  "cat": "science",
+  "f": 2,
+  "img": "sunlight vitamin"
+ },
+ {
+  "w": "allergy",
+  "ipa": "/ˈælərdʒi/",
+  "pos": "isim",
+  "tr": "alerji",
+  "syn": [
+   "sensitivity",
+   "intolerance"
+  ],
+  "ex": "Peanut allergy can be life-threatening.",
+  "exTr": "Fıstık alerjisi hayati tehlike oluşturabilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "peanuts"
+ },
+ {
+  "w": "anatomy",
+  "ipa": "/əˈnætəmi/",
+  "pos": "isim",
+  "tr": "anatomi",
+  "syn": [
+   "structure",
+   "physiology"
+  ],
+  "ex": "Medical students study human anatomy.",
+  "exTr": "Tıp öğrencileri insan anatomisini inceler.",
+  "cat": "science",
+  "f": 2,
+  "img": "anatomy model"
+ },
+ {
+  "w": "blood pressure",
+  "ipa": "/ˈblʌd ˌpreʃər/",
+  "pos": "isim",
+  "tr": "tansiyon, kan basıncı",
+  "syn": [],
+  "ex": "Salt can raise blood pressure.",
+  "exTr": "Tuz tansiyonu yükseltebilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "blood pressure monitor"
+ },
+ {
+  "w": "cancer",
+  "ipa": "/ˈkænsər/",
+  "pos": "isim",
+  "tr": "kanser",
+  "syn": [
+   "tumour",
+   "malignancy"
+  ],
+  "ex": "Early detection saves lives from cancer.",
+  "exTr": "Erken teşhis kanserden hayat kurtarır.",
+  "cat": "science",
+  "f": 3,
+  "img": "pink ribbon"
+ },
+ {
+  "w": "cardiovascular",
+  "ipa": "/ˌkɑːrdioʊˈvæskjələr/",
+  "pos": "sıfat",
+  "tr": "kalp-damar ile ilgili",
+  "syn": [],
+  "ex": "Running is good for cardiovascular health.",
+  "exTr": "Koşu kalp-damar sağlığı için iyidir.",
+  "cat": "science",
+  "f": 2,
+  "img": "running heart rate"
+ },
+ {
+  "w": "cholesterol",
+  "ipa": "/kəˈlestərɔːl/",
+  "pos": "isim",
+  "tr": "kolesterol",
+  "syn": [],
+  "ex": "Fried food raises cholesterol.",
+  "exTr": "Kızartma kolesterolü yükseltir.",
+  "cat": "science",
+  "f": 2,
+  "img": "fried food"
+ },
+ {
+  "w": "dementia",
+  "ipa": "/dɪˈmenʃə/",
+  "pos": "isim",
+  "tr": "bunama, demans",
+  "syn": [
+   "senility"
+  ],
+  "ex": "Dementia affects memory and thinking.",
+  "exTr": "Demans hafızayı ve düşünmeyi etkiler.",
+  "cat": "science",
+  "f": 2,
+  "img": "elderly hands"
+ },
+ {
+  "w": "diabetes",
+  "ipa": "/ˌdaɪəˈbiːtiːz/",
+  "pos": "isim",
+  "tr": "şeker hastalığı",
+  "syn": [],
+  "ex": "Diabetes is linked to poor diet.",
+  "exTr": "Şeker hastalığı kötü beslenmeyle bağlantılıdır.",
+  "cat": "science",
+  "f": 3,
+  "img": "glucose meter"
+ },
+ {
+  "w": "hygiene",
+  "ipa": "/ˈhaɪdʒiːn/",
+  "pos": "isim",
+  "tr": "hijyen, temizlik",
+  "syn": [
+   "cleanliness",
+   "sanitation"
+  ],
+  "ex": "Good hygiene prevents infection.",
+  "exTr": "İyi hijyen enfeksiyonu önler.",
+  "cat": "science",
+  "f": 2,
+  "img": "washing hands"
+ },
+ {
+  "w": "malnutrition",
+  "ipa": "/ˌmælnuːˈtrɪʃn/",
+  "pos": "isim",
+  "tr": "yetersiz beslenme",
+  "syn": [
+   "undernourishment"
+  ],
+  "ex": "Malnutrition affects millions of children.",
+  "exTr": "Yetersiz beslenme milyonlarca çocuğu etkiliyor.",
+  "cat": "science",
+  "f": 2,
+  "img": "empty bowl"
+ },
+ {
+  "w": "pandemic",
+  "ipa": "/pænˈdemɪk/",
+  "pos": "isim",
+  "tr": "pandemi, küresel salgın",
+  "syn": [
+   "global epidemic",
+   "outbreak"
+  ],
+  "ex": "The pandemic changed the way we work.",
+  "exTr": "Pandemi çalışma şeklimizi değiştirdi.",
+  "cat": "science",
+  "f": 3,
+  "img": "face masks crowd"
+ },
+ {
+  "w": "side effect",
+  "ipa": "/ˈsaɪd ɪˌfekt/",
+  "pos": "isim",
+  "tr": "yan etki",
+  "syn": [
+   "adverse effect",
+   "reaction"
+  ],
+  "ex": "Drowsiness is a common side effect.",
+  "exTr": "Uyuşukluk yaygın bir yan etkidir.",
+  "cat": "science",
+  "f": 2,
+  "img": "medicine label"
+ },
+ {
+  "w": "surgery",
+  "ipa": "/ˈsɜːrdʒəri/",
+  "pos": "isim",
+  "tr": "ameliyat, cerrahi",
+  "syn": [
+   "operation"
+  ],
+  "ex": "She recovered quickly after surgery.",
+  "exTr": "Ameliyattan sonra hızla iyileşti.",
+  "cat": "science",
+  "f": 2,
+  "img": "surgeons operating"
+ },
+ {
+  "w": "therapy",
+  "ipa": "/ˈθerəpi/",
+  "pos": "isim",
+  "tr": "terapi, tedavi",
+  "syn": [
+   "treatment",
+   "remedy"
+  ],
+  "ex": "Gene therapy may cure rare diseases.",
+  "exTr": "Gen terapisi nadir hastalıkları tedavi edebilir.",
+  "cat": "science",
+  "f": 2,
+  "img": "therapy session"
+ },
+ {
+  "w": "treatment",
+  "ipa": "/ˈtriːtmənt/",
+  "pos": "isim",
+  "tr": "tedavi",
+  "syn": [
+   "therapy",
+   "cure",
+   "care"
+  ],
+  "ex": "The new treatment reduced symptoms by half.",
+  "exTr": "Yeni tedavi semptomları yarı yarıya azalttı.",
+  "cat": "science",
+  "f": 3,
+  "img": "hospital care"
  }
 ]
