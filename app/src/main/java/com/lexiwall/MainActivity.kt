@@ -253,6 +253,37 @@ class MainActivity : Activity() {
         actions.addView(againBtn, LinearLayout.LayoutParams(0, dp(48f), 1f).apply { marginStart = dp(6f) })
         root.addView(actions)
 
+        val study = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, dp(10f), 0, 0) }
+        study.addView(button("📖  Kelimeyi çalış", false) {
+            startActivity(Intent(this, StudyActivity::class.java).putExtra("wordId", prefs.currentWordId))
+        }, LinearLayout.LayoutParams(0, dp(48f), 1f).apply { marginEnd = dp(6f) })
+        study.addView(button("🎯  Mini test", false) {
+            startActivity(Intent(this, StudyActivity::class.java).putExtra("quiz", true))
+        }, LinearLayout.LayoutParams(0, dp(48f), 1f).apply { marginStart = dp(6f) })
+        root.addView(study)
+
+        // Sınav
+        val exam = section("SINAV", root)
+        val examLabel = text("", 15.5f)
+        fun updateExamLabel() {
+            examLabel.text = Progress.countdownText(prefs) ?: "Sınav tarihi seçilmedi"
+        }
+        updateExamLabel()
+        exam.addView(examLabel.apply { setPadding(0, dp(8f), 0, dp(4f)) })
+        val examNames = arrayOf("YDS", "YÖKDİL", "YDS / YÖKDİL")
+        row("Sınav", null, spinner(examNames, examNames.indexOf(prefs.examName).coerceAtLeast(0)) {
+            prefs.examName = examNames[it]; updateExamLabel()
+        }, exam)
+        exam.addView(button("Sınav tarihini seç", false) {
+            val c = java.util.Calendar.getInstance()
+            if (prefs.examDate > 0) c.timeInMillis = prefs.examDate
+            android.app.DatePickerDialog(this, { _, y, m, d ->
+                val sel = java.util.Calendar.getInstance().apply { set(y, m, d, 9, 0, 0); set(java.util.Calendar.MILLISECOND, 0) }
+                prefs.examDate = sel.timeInMillis
+                updateExamLabel()
+            }, c.get(java.util.Calendar.YEAR), c.get(java.util.Calendar.MONTH), c.get(java.util.Calendar.DAY_OF_MONTH)).show()
+        }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44f)).apply { bottomMargin = dp(8f) })
+
         // Otomatik değişim
         val auto = section("OTOMATİK DEĞİŞİM", root)
         row("Otomatik değiştir", "Sen bir şey yapmadan kelime yenilenir", switch(prefs.autoEnabled) {

@@ -37,6 +37,7 @@ object WallpaperUpdater {
         }
         prefs.historyPos = pos
         prefs.currentWordId = word.id
+        Progress.touch(prefs, countWord = true)
         return word
     }
 
@@ -114,7 +115,8 @@ object WallpaperUpdater {
             photoFile(context).delete()
         }
 
-        val bmp = WallpaperRenderer.render(word, photo, credit, w, h, prefs.position, prefs.showTranslation)
+        val bmp = WallpaperRenderer.render(word, photo, credit, w, h, prefs.position, prefs.showTranslation,
+            Progress.countdownText(prefs))
         val wm = WallpaperManager.getInstance(context)
         // Birçok üretici (Samsung, Xiaomi vb.) birleşik bayrağı (SYSTEM|LOCK) yalnızca ana ekrana
         // uygular; bu yüzden ana ve kilit ekranını ayrı ayrı ayarlıyoruz.

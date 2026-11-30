@@ -131,7 +131,8 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
             gravity = Gravity.CENTER
             setShadowLayer(6f, 0f, 1f, 0x99000000.toInt())
             setPadding(0, dp(14f).toInt(), 0, 0)
-            text = "‹ önceki   ·   sonraki ›   ·   ↑ kapat   ·   karta dokun: uygulamayı aç"
+            text = listOfNotNull(Progress.countdownText(prefs)?.let { "⏳ $it" },
+                "‹ önceki   ·   sonraki ›   ·   ↑ kapat   ·   dokun: çalış").joinToString("\n")
         }
         bottom.addView(counter)
         root.addView(bottom, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM))
@@ -170,7 +171,8 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
         val position = 1
         worker.execute {
             val bmp = runCatching {
-                WallpaperRenderer.render(word, photo, "", w, h, position, prefs.showTranslation)
+                WallpaperRenderer.render(word, photo, "", w, h, position, prefs.showTranslation,
+                    Progress.countdownText(prefs))
             }.getOrNull()
             runOnUiThread {
                 if (isDestroyed || bmp == null) { busy = false; return@runOnUiThread }
@@ -234,7 +236,8 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
     private fun openApp() {
         val km = getSystemService(KeyguardManager::class.java)
         val go = {
-            startActivity(Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            startActivity(Intent(this, StudyActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                .putExtra("wordId", prefs.currentWordId))
             close()
         }
         if (km != null && km.isKeyguardLocked) {

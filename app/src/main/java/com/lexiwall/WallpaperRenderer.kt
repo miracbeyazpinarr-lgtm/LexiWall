@@ -43,6 +43,7 @@ object WallpaperRenderer {
         height: Int,
         position: Int,
         showTranslation: Boolean,
+        cornerText: String? = null,
     ): Bitmap {
         val w = width
         val h = height
@@ -163,7 +164,7 @@ object WallpaperRenderer {
         drawBadge(canvas, word.category.label.uppercase(TR), bx, y, badgeH, badgePaint,
             fill = 0x33FFFFFF, textColor = Color.WHITE)
         val brandPaint = TextPaint(badgePaint).apply { color = 0x99FFFFFF.toInt(); textSize = w * 0.027f }
-        val brand = "LexiWall"
+        val brand = cornerText ?: "LexiWall"
         canvas.drawText(brand, card.right - inner - brandPaint.measureText(brand),
             y + badgeH / 2 - (brandPaint.descent() + brandPaint.ascent()) / 2, brandPaint)
         y += badgeH + gapL

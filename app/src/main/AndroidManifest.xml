@@ -28,6 +28,12 @@
         </activity>
 
         <activity
+            android:name=".StudyActivity"
+            android:exported="false"
+            android:label="Çalış"
+            android:configChanges="orientation|screenSize|uiMode|density|keyboardHidden|screenLayout|smallestScreenSize|colorMode|fontScale" />
+
+        <activity
             android:name=".LockCardActivity"
             android:exported="false"
             android:showWhenLocked="true"

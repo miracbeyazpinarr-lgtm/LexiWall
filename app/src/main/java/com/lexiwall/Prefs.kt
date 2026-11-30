@@ -110,6 +110,31 @@ class Prefs(context: Context) {
         get() = sp.getLong("lastLock", 0L)
         set(v) = sp.edit().putLong("lastLock", v).apply()
 
+    /** Sınav tarihi (epoch ms, 0 = ayarlı değil) ve adı. */
+    var examDate: Long
+        get() = sp.getLong("examDate", 0L)
+        set(v) = sp.edit().putLong("examDate", v).apply()
+
+    var examName: String
+        get() = sp.getString("examName", "YDS") ?: "YDS"
+        set(v) = sp.edit().putString("examName", v).apply()
+
+    var streak: Int
+        get() = sp.getInt("streak", 0)
+        set(v) = sp.edit().putInt("streak", v).apply()
+
+    var lastActiveDay: Int
+        get() = sp.getInt("lastDay", 0)
+        set(v) = sp.edit().putInt("lastDay", v).apply()
+
+    var todayCount: Int
+        get() = sp.getInt("todayCount", 0)
+        set(v) = sp.edit().putInt("todayCount", v).apply()
+
+    var quizBest: Int
+        get() = sp.getInt("quizBest", 0)
+        set(v) = sp.edit().putInt("quizBest", v).apply()
+
     var deck: List<Int>
         get() = decodeList(sp.getString("deck", ""))
         set(v) = sp.edit().putString("deck", v.joinToString(",")).apply()
