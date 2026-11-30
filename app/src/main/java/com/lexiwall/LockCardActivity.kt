@@ -142,7 +142,7 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
             setShadowLayer(6f, 0f, 1f, 0x99000000.toInt())
             setPadding(0, dp(14f).toInt(), 0, 0)
             text = listOfNotNull(Progress.countdownText(prefs)?.let { "⏳ $it" },
-                "‹ önceki   ·   sonraki ›   ·   ↑ kapat   ·   dokun: çalış").joinToString("\n")
+                "‹ önceki   ·   sonraki ›   ·   ↑ kilidi aç   ·   dokun: çalış").joinToString("\n")
         }
         bottom.addView(counter)
         root.addView(bottom, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM))
@@ -157,7 +157,7 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
                     if (dx < 0) next() else previous()
                     return true
                 }
-                if (dy < -dp(80f) && abs(dy) > abs(dx)) { close(); return true }
+                if (dy < -dp(80f) && abs(dy) > abs(dx)) { unlock(); return true }
                 return false
             }
         })
@@ -261,6 +261,18 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
         } else {
             go()
         }
+    }
+
+    /**
+     * Yukarı kaydırınca sistem kilit ekranına düşmeden doğrudan kilit açmayı iste
+     * (parmak izi / şifre ekranı). Kilit yoksa ya da açılınca kart kapanır.
+     */
+    private fun unlock() {
+        val km = getSystemService(KeyguardManager::class.java)
+        if (km == null || !km.isKeyguardLocked) { close(); return }
+        km.requestDismissKeyguard(this, object : KeyguardManager.KeyguardDismissCallback() {
+            override fun onDismissSucceeded() { if (!isFinishing) close() }
+        })
     }
 
     private fun close() {
