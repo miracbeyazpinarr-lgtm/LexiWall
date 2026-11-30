@@ -7,6 +7,7 @@ import android.graphics.BitmapFactory
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import android.os.PowerManager
 import android.provider.Settings
@@ -14,7 +15,9 @@ import android.text.InputType
 import android.text.format.DateUtils
 import android.util.DisplayMetrics
 import android.util.TypedValue
+import android.view.GestureDetector
 import android.view.Gravity
+import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
 import android.widget.AdapterView
@@ -38,6 +41,7 @@ class MainActivity : Activity() {
     private lateinit var status: TextView
     private lateinit var stats: TextView
     private lateinit var nextBtn: Button
+    private lateinit var prevBtn: Button
     private var busy = false
 
     private val bg = 0xFF0E1320.toInt()
@@ -63,7 +67,20 @@ class MainActivity : Activity() {
         window.navigationBarColor = bg
         setContentView(buildUi())
         Scheduler.apply(this)
+        CardNotifier.ensureChannel(this)
+        if (prefs.lockCard && !CardNotifier.canPost(this) && Build.VERSION.SDK_INT >= 33) {
+            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 42)
+        }
         if (prefs.currentWordId < 0) changeNow()
+    }
+
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        showCurrentCard()
+    }
+
+    private fun showCurrentCard() {
+        WordRepository.byId(this, prefs.currentWordId)?.let { runCatching { CardNotifier.show(this, it) } }
     }
 
     override fun onResume() {
@@ -185,6 +202,17 @@ class MainActivity : Activity() {
             background = roundBg(cardBg, 22f)
             clipToOutline = true
         }
+        val detector = GestureDetector(this, object : GestureDetector.SimpleOnGestureListener() {
+            override fun onDown(e: MotionEvent) = true
+            override fun onFling(e1: MotionEvent?, e2: MotionEvent, vx: Float, vy: Float): Boolean {
+                val dx = e2.x - (e1?.x ?: e2.x)
+                if (kotlin.math.abs(dx) < dp(60f) || kotlin.math.abs(vx) < kotlin.math.abs(vy)) return false
+                if (dx < 0) changeNow() else goBack()
+                return true
+            }
+        })
+        @SuppressLint("ClickableViewAccessibility")
+        preview.setOnTouchListener { _, ev -> detector.onTouchEvent(ev) }
         val ph = (resources.displayMetrics.heightPixels * 0.55f).toInt()
         previewBox.addView(preview, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ph))
         root.addView(previewBox)
@@ -194,8 +222,15 @@ class MainActivity : Activity() {
         status = text("", 12.5f, textDim).apply { gravity = Gravity.CENTER; setPadding(0, dp(4f), 0, dp(10f)) }
         root.addView(status)
 
-        nextBtn = button("Yeni kelime göster", true) { changeNow() }
-        root.addView(nextBtn, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(52f)))
+        root.addView(text("Önizlemeyi sola kaydır: sonraki kelime · sağa kaydır: önceki kelime", 12f, textDim).apply {
+            gravity = Gravity.CENTER; setPadding(0, 0, 0, dp(8f))
+        })
+        val nav = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        prevBtn = button("◀  Önceki", false) { goBack() }
+        nextBtn = button("Sonraki kelime  ▶", true) { changeNow() }
+        nav.addView(prevBtn, LinearLayout.LayoutParams(0, dp(52f), 1f).apply { marginEnd = dp(6f) })
+        nav.addView(nextBtn, LinearLayout.LayoutParams(0, dp(52f), 1.6f).apply { marginStart = dp(6f) })
+        root.addView(nav)
 
         val actions = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, dp(10f), 0, 0) }
         val knowBtn = button("✓  Biliyorum", false) {
@@ -236,6 +271,13 @@ class MainActivity : Activity() {
         }, look)
         row("Örnek cümlenin çevirisi", "YDS çeviri soruları için faydalı", switch(prefs.showTranslation) {
             prefs.showTranslation = it; redraw()
+        }, look)
+        row("Kilit ekranında kelime kartı", "Önceki / Biliyorum / Sonraki düğmeleriyle", switch(prefs.lockCard) {
+            prefs.lockCard = it
+            if (it && !CardNotifier.canPost(this) && Build.VERSION.SDK_INT >= 33) {
+                requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 42)
+            }
+            if (it) showCurrentCard() else CardNotifier.cancel(this)
         }, look)
         row("İnternetten fotoğraf", "Kapalıysa şık renk geçişleri kullanılır", switch(prefs.useOnlineImages) {
             prefs.useOnlineImages = it
@@ -291,7 +333,7 @@ class MainActivity : Activity() {
         // Pil
         val battery = section("DÜZENLİ ÇALIŞMASI İÇİN", root)
         battery.addView(text(
-            "Bazı telefonlar (Xiaomi, Samsung, Huawei) pil tasarrufu için arka plandaki uygulamaları durdurur. Kelimeler değişmiyorsa LexiWall'u pil kısıtlamasından muaf tut.",
+            "Bazı telefonlar (Xiaomi, Samsung, Huawei) pil tasarrufu için arka plandaki uygulamaları durdurur. Kelimeler değişmiyorsa LexiWall'u pil kısıtlamasından muaf tut. Xiaomi'de ayrıca: Ayarlar > Uygulamalar > LexiWall > Otomatik başlatma'yı aç, Bildirimler > Kilit ekranı'nda göster'i seç ve Duvar kağıdı karuselini kapat.",
             13f, textDim,
         ).apply { setPadding(0, dp(6f), 0, dp(6f)) })
         battery.addView(button("Pil kısıtlamasını kaldır", false) { askBatteryExemption() },
@@ -311,6 +353,7 @@ class MainActivity : Activity() {
             val opts = BitmapFactory.Options().apply { inSampleSize = 1 }
             BitmapFactory.decodeFile(f.path, opts)?.let { preview.setImageBitmap(it) }
         }
+        prevBtn.alpha = if (WallpaperUpdater.canGoBack(prefs)) 1f else 0.4f
         val w = WordRepository.byId(this, prefs.currentWordId)
         wordInfo.text = if (w != null) "${w.word}  —  ${w.tr}" else "Henüz kelime gösterilmedi"
         if (!busy) {
@@ -330,6 +373,11 @@ class MainActivity : Activity() {
 
     private fun changeNow() = runTask("Yeni kelime hazırlanıyor…") { WallpaperUpdater.showNext(applicationContext) }
 
+    private fun goBack() {
+        if (!WallpaperUpdater.canGoBack(prefs)) { toast("Daha geride kelime yok"); return }
+        runTask("Önceki kelimeye dönülüyor…") { WallpaperUpdater.showPrevious(applicationContext) }
+    }
+
     private fun redraw() = runTask("Duvar kağıdı yeniden çiziliyor…") { WallpaperUpdater.redrawCurrent(applicationContext) }
 
     private fun runTask(msg: String, block: () -> Unit) {
@@ -337,6 +385,7 @@ class MainActivity : Activity() {
         busy = true
         nextBtn.isEnabled = false
         nextBtn.alpha = 0.6f
+        prevBtn.isEnabled = false
         status.text = msg
         executor.execute {
             val err = runCatching(block).exceptionOrNull()
@@ -346,6 +395,7 @@ class MainActivity : Activity() {
                 busy = false
                 nextBtn.isEnabled = true
                 nextBtn.alpha = 1f
+                prevBtn.isEnabled = true
                 if (err != null) toast("Olmadı: ${err.message}")
                 refresh()
             }

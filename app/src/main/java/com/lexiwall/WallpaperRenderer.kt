@@ -1,6 +1,7 @@
 package com.lexiwall
 
 import android.graphics.Bitmap
+import android.graphics.BlurMaskFilter
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.LinearGradient
@@ -143,11 +144,12 @@ object WallpaperRenderer {
         val radius = w * 0.055f
 
         // ---- Buzlu cam kart ----
-        drawFrostedCard(canvas, out, card, radius)
-        val border = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            style = Paint.Style.STROKE; strokeWidth = w * 0.0025f; color = 0x33FFFFFF
-        }
-        canvas.drawRoundRect(card, radius, radius, border)
+        // Buzlu cam için gölgesiz arka planın kopyası
+        val backdrop = out.copy(Bitmap.Config.ARGB_8888, false)
+        drawShadow(canvas, card, radius, w)
+        drawFrostedCard(canvas, backdrop, card, radius)
+        backdrop.recycle()
+        drawGlassBorder(canvas, card, radius, w)
 
         // ---- İçerik ----
         val x = card.left + inner
@@ -276,23 +278,65 @@ object WallpaperRenderer {
         glow(w * 0.3f, h * 0.45f, w * 0.5f, (style.accent and 0x00FFFFFF) or 0x18000000)
     }
 
+    /** Kartın altına yumuşak, kayık bir gölge çizer: kart arka plandan "kalkmış" görünür. */
+    private fun drawShadow(canvas: Canvas, card: RectF, radius: Float, w: Int) {
+        val blur = w * 0.06f
+        val p = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = 0x99000000.toInt()
+            maskFilter = BlurMaskFilter(blur, BlurMaskFilter.Blur.NORMAL)
+        }
+        val shadow = RectF(card).apply { offset(0f, w * 0.03f); inset(w * 0.01f, 0f) }
+        canvas.drawRoundRect(shadow, radius, radius, p)
+        val near = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = 0x55000000
+            maskFilter = BlurMaskFilter(w * 0.015f, BlurMaskFilter.Blur.NORMAL)
+        }
+        canvas.drawRoundRect(RectF(card).apply { offset(0f, w * 0.008f) }, radius, radius, near)
+    }
+
     private fun drawFrostedCard(canvas: Canvas, base: Bitmap, card: RectF, radius: Float) {
         val r = Rect(card.left.toInt(), card.top.toInt(), card.right.toInt(), card.bottom.toInt())
         r.intersect(0, 0, base.width, base.height)
+        val path = Path().apply { addRoundRect(card, radius, radius, Path.Direction.CW) }
         if (r.width() > 8 && r.height() > 8) {
             val region = Bitmap.createBitmap(base, r.left, r.top, r.width(), r.height())
-            // Küçültüp büyüterek ucuz bir bulanıklık (buzlu cam) efekti
-            val s1 = Bitmap.createScaledBitmap(region, maxOf(1, r.width() / 6), maxOf(1, r.height() / 6), true)
-            val s2 = Bitmap.createScaledBitmap(s1, maxOf(1, r.width() / 24), maxOf(1, r.height() / 24), true)
-            val u1 = Bitmap.createScaledBitmap(s2, maxOf(1, r.width() / 6), maxOf(1, r.height() / 6), true)
-            val path = Path().apply { addRoundRect(card, radius, radius, Path.Direction.CW) }
+            // Kademeli küçült-büyüt: yumuşak bir bulanıklık (buzlu cam) efekti
+            var cur = region
+            val steps = intArrayOf(3, 6, 12, 24, 40)
+            val small = ArrayList<Bitmap>()
+            for (d in steps) {
+                val b = Bitmap.createScaledBitmap(cur, maxOf(1, r.width() / d), maxOf(1, r.height() / d), true)
+                small += b; cur = b
+            }
+            for (d in steps.reversed().drop(1)) {
+                val b = Bitmap.createScaledBitmap(cur, maxOf(1, r.width() / d), maxOf(1, r.height() / d), true)
+                small += b; cur = b
+            }
             canvas.save()
             canvas.clipPath(path)
-            canvas.drawBitmap(u1, null, r, Paint(Paint.FILTER_BITMAP_FLAG))
+            canvas.drawBitmap(cur, null, r, Paint(Paint.FILTER_BITMAP_FLAG))
             canvas.restore()
-            region.recycle(); s1.recycle(); s2.recycle(); u1.recycle()
+            region.recycle(); small.forEach { it.recycle() }
         }
-        val tint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0x8C0B0F1A.toInt() }
+        val tint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0x99101522.toInt() }
         canvas.drawRoundRect(card, radius, radius, tint)
+        // Cam parlaklığı: üstten aşağı hafif beyaz ışık
+        val sheen = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            shader = LinearGradient(card.left, card.top, card.left + card.width() * 0.35f, card.top + card.height() * 0.6f,
+                0x26FFFFFF, 0x00FFFFFF, Shader.TileMode.CLAMP)
+        }
+        canvas.drawRoundRect(card, radius, radius, sheen)
+    }
+
+    /** Üst kenarda parlak, alta doğru sönen ince bir kenarlık. */
+    private fun drawGlassBorder(canvas: Canvas, card: RectF, radius: Float, w: Int) {
+        val p = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.STROKE
+            strokeWidth = w * 0.003f
+            shader = LinearGradient(0f, card.top, 0f, card.bottom,
+                intArrayOf(0x80FFFFFF.toInt(), 0x22FFFFFF, 0x14FFFFFF), floatArrayOf(0f, 0.4f, 1f), Shader.TileMode.CLAMP)
+        }
+        val half = p.strokeWidth / 2
+        canvas.drawRoundRect(RectF(card).apply { inset(half, half) }, radius, radius, p)
     }
 }

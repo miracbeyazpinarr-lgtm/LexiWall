@@ -17,13 +17,51 @@ object WallpaperUpdater {
     fun previewFile(context: Context) = File(context.filesDir, "preview.jpg")
     private fun photoFile(context: Context) = File(context.filesDir, "photo.jpg")
 
-    /** Yeni bir kelimeye geçer. */
+    private const val HISTORY_MAX = 200
+
+    /** Sonraki kelimeye geçer: geçmişte geri gidilmişse oradan ilerler, yoksa yeni kelime seçer. */
     fun showNext(context: Context): Word = synchronized(lock) {
         val prefs = Prefs(context)
-        val word = WordPicker.next(context, prefs)
+        val history = prefs.history.toMutableList()
+        var pos = prefs.historyPos.coerceIn(-1, history.size - 1)
+        val word: Word
+        val known = prefs.known
+        // Geçmişte ileride, hâlâ bilinmeyen bir kelime varsa ona git
+        var next: Word? = null
+        while (pos < history.size - 1 && next == null) {
+            pos++
+            next = WordRepository.byId(context, history[pos])?.takeIf { it.id !in known }
+        }
+        if (next != null) {
+            word = next
+        } else {
+            word = WordPicker.next(context, prefs)
+            history += word.id
+            while (history.size > HISTORY_MAX) history.removeAt(0)
+            pos = history.size - 1
+            prefs.history = history
+        }
+        prefs.historyPos = pos
         apply(context, prefs, word, reusePhoto = false)
         word
     }
+
+    /** Bir önceki kelimeye döner. Geçmişin başındaysa null döner. */
+    fun showPrevious(context: Context): Word? = synchronized(lock) {
+        val prefs = Prefs(context)
+        val history = prefs.history
+        var pos = prefs.historyPos.coerceAtMost(history.size - 1)
+        while (pos > 0) {
+            pos--
+            val w = WordRepository.byId(context, history[pos]) ?: continue
+            prefs.historyPos = pos
+            apply(context, prefs, w, reusePhoto = false)
+            return w
+        }
+        null
+    }
+
+    fun canGoBack(prefs: Prefs): Boolean = prefs.historyPos > 0
 
     /** Ayar değişince mevcut kelimeyi (aynı fotoğrafla) yeniden çizer. */
     fun redrawCurrent(context: Context): Word? = synchronized(lock) {
@@ -77,6 +115,7 @@ object WallpaperUpdater {
         prefs.lastChange = System.currentTimeMillis()
         prefs.lastError = ""
         prefs.shownCount = prefs.shownCount + 1
+        runCatching { CardNotifier.show(context, word) }
     }
 
     private fun save(bmp: Bitmap, file: File, quality: Int) {

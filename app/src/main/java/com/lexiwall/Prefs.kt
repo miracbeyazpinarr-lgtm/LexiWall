@@ -79,6 +79,19 @@ class Prefs(context: Context) {
         get() = decode(sp.getString("known", ""))
         set(v) = sp.edit().putString("known", v.joinToString(",")).apply()
 
+    /** Gösterilen kelimelerin geçmişi (geri dönebilmek için). */
+    var history: List<Int>
+        get() = decodeList(sp.getString("history", ""))
+        set(v) = sp.edit().putString("history", v.joinToString(",")).apply()
+
+    var historyPos: Int
+        get() = sp.getInt("historyPos", -1)
+        set(v) = sp.edit().putInt("historyPos", v).apply()
+
+    var lockCard: Boolean
+        get() = sp.getBoolean("lockCard", true)
+        set(v) = sp.edit().putBoolean("lockCard", v).apply()
+
     var deck: List<Int>
         get() = decodeList(sp.getString("deck", ""))
         set(v) = sp.edit().putString("deck", v.joinToString(",")).apply()

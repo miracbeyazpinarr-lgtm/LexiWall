@@ -8,5 +8,7 @@ import android.content.Intent
 class BootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         Scheduler.apply(context)
+        val prefs = Prefs(context)
+        WordRepository.byId(context, prefs.currentWordId)?.let { runCatching { CardNotifier.show(context, it) } }
     }
 }
