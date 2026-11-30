@@ -52,6 +52,8 @@ class MainActivity : Activity() {
 
     companion object {
         private val executor = Executors.newSingleThreadExecutor()
+        val OPACITIES = intArrayOf(90, 70, 50, 30, 15)
+        val OPACITY_LABELS = arrayOf("Koyu", "Buzlu cam", "Yarı saydam", "Saydam", "Çok saydam")
         val SPEECH_RATES = floatArrayOf(0.55f, 0.75f, 0.9f, 1.0f, 1.2f)
         val SPEECH_LABELS = arrayOf("Çok yavaş", "Yavaş", "Biraz yavaş", "Normal", "Hızlı")
         private val INTERVALS = intArrayOf(15, 30, 60, 120, 180, 360, 720, 1440)
@@ -304,6 +306,10 @@ class MainActivity : Activity() {
         row("Yazının yeri", "Saat veya simgelerle çakışırsa değiştir", spinner(arrayOf("Üstte", "Ortada", "Altta"), prefs.position) {
             if (prefs.position != it) { prefs.position = it; redraw() }
         }, look)
+        row("Kartın saydamlığı", "Düşük seçersen arkadaki fotoğraf kartın içinden görünür",
+            spinner(OPACITY_LABELS, OPACITIES.indexOfFirst { it == prefs.cardOpacity }.let { if (it < 0) 2 else it }) {
+                if (prefs.cardOpacity != OPACITIES[it]) { prefs.cardOpacity = OPACITIES[it]; redraw() }
+            }, look)
         row("Örnek cümlenin çevirisi", "YDS çeviri soruları için faydalı", switch(prefs.showTranslation) {
             prefs.showTranslation = it; redraw()
         }, look)

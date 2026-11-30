@@ -21,45 +21,60 @@ object ImageFetcher {
     private const val UA = "LexiWall/0.1 (Android; educational wallpaper app)"
 
     fun fetch(query: String, pexelsKey: String, targetW: Int, targetH: Int): FetchedImage? {
-        val candidates = mutableListOf<Pair<String, String>>() // url, credit
+        val candidates = mutableListOf<Cand>()
         if (pexelsKey.isNotBlank()) {
             runCatching { candidates += pexels(query, pexelsKey, targetW, targetH) }
         }
         if (candidates.isEmpty()) {
             runCatching { candidates += openverse(query, tall = true) }
-            if (candidates.size < 3) runCatching { candidates += openverse(query, tall = false) }
+            if (candidates.size < 8) runCatching { candidates += openverse(query, tall = false) }
         }
         if (candidates.isEmpty()) return null
-        // İlk sonuçlar genelde en alakalılar; aralarından rastgele seç ki her seferinde farklı olsun.
-        val pool = candidates.distinctBy { it.first }.take(8).shuffled()
-        for ((url, credit) in pool.take(4)) {
+        // Başlığı/etiketleri aramadaki kelimelerle en çok eşleşen fotoğrafları öne al;
+        // eşit puanlılar arasında rastgele seç ki her seferinde aynı fotoğraf gelmesin.
+        val terms = tokens(query)
+        val scored = candidates.distinctBy { it.url }.mapIndexed { i, c ->
+            val text = tokens(c.text)
+            val hits = terms.count { t -> text.any { it == t || it.startsWith(t) || t.startsWith(it) && it.length >= 4 } }
+            // Arama motorunun kendi sıralamasına da biraz ağırlık ver.
+            c to (hits * 10 - i).toDouble() + Math.random() * 6
+        }.sortedByDescending { it.second }.map { it.first }
+        for ((url, credit) in scored.take(5).map { it.url to it.credit }) {
             val bmp = runCatching { download(url, targetW, targetH) }.getOrNull()
             if (bmp != null) return FetchedImage(bmp, credit)
         }
         return null
     }
 
-    private fun pexels(query: String, key: String, w: Int, h: Int): List<Pair<String, String>> {
+    private class Cand(val url: String, val credit: String, val text: String)
+
+    private val STOP = setOf("the", "a", "an", "of", "and", "with", "in", "on", "at", "to", "for", "photo", "image")
+
+    private fun tokens(s: String): List<String> =
+        s.lowercase().split(Regex("[^a-z0-9]+")).filter { it.length > 2 && it !in STOP }
+            .map { it.removeSuffix("s") }
+
+    private fun pexels(query: String, key: String, w: Int, h: Int): List<Cand> {
         val url = "https://api.pexels.com/v1/search?orientation=portrait&per_page=15&query=" + enc(query)
         val json = JSONObject(getText(url, mapOf("Authorization" to key)))
         val photos = json.getJSONArray("photos")
-        val out = ArrayList<Pair<String, String>>()
+        val out = ArrayList<Cand>()
         for (i in 0 until photos.length()) {
             val p = photos.getJSONObject(i)
             val original = p.getJSONObject("src").getString("original")
             val sized = "$original?auto=compress&cs=tinysrgb&fit=crop&w=$w&h=$h"
-            out += sized to "Fotoğraf: ${p.optString("photographer")} / Pexels"
+            out += Cand(sized, "Fotoğraf: ${p.optString("photographer")} / Pexels", p.optString("alt") + " " + p.optString("url"))
         }
         return out
     }
 
-    private fun openverse(query: String, tall: Boolean): List<Pair<String, String>> {
+    private fun openverse(query: String, tall: Boolean): List<Cand> {
         val sb = StringBuilder("https://api.openverse.org/v1/images/?page_size=20&mature=false&category=photograph&q=")
         sb.append(enc(query))
         if (tall) sb.append("&aspect_ratio=tall")
         val json = JSONObject(getText(sb.toString(), emptyMap()))
         val results = json.getJSONArray("results")
-        val out = ArrayList<Pair<String, String>>()
+        val out = ArrayList<Cand>()
         for (i in 0 until results.length()) {
             val r = results.getJSONObject(i)
             val width = r.optInt("width", 0)
@@ -71,7 +86,10 @@ object ImageFetcher {
             val license = r.optString("license").uppercase()
             val version = r.optString("license_version")
             val lic = if (license == "CC0" || license == "PDM") license else "CC $license $version".trim()
-            out += url to "Fotoğraf: $creator · $lic · Openverse"
+            val tags = r.optJSONArray("tags")
+            val tagText = StringBuilder(r.optString("title"))
+            if (tags != null) for (t in 0 until tags.length()) tagText.append(' ').append(tags.optJSONObject(t)?.optString("name") ?: "")
+            out += Cand(url, "Fotoğraf: $creator · $lic · Openverse", tagText.toString())
         }
         return out
     }

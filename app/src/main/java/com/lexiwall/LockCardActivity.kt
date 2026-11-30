@@ -5,6 +5,9 @@ import android.animation.AnimatorListenerAdapter
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.app.KeyguardManager
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.IntentFilter
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Typeface
@@ -42,6 +45,7 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
     private var tts: TextToSpeech? = null
     private var ttsReady = false
     private var changed = false
+    private var unlockReceiver: BroadcastReceiver? = null
     private var busy = false
     private var w = 1080
     private var h = 2400
@@ -68,6 +72,7 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
         setContentView(buildUi())
         hideBars()
         tts = TextToSpeech(this, this)
+        listenForUnlock()
 
         val word = WordRepository.byId(this, prefs.currentWordId) ?: WallpaperUpdater.stepNext(this, prefs)
         renderInto(word, direction = 0)
@@ -95,22 +100,27 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
             val clockBox = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
                 gravity = Gravity.CENTER_HORIZONTAL
-                setPadding(0, dp(56f).toInt(), 0, 0)
+                setPadding(dp(24f).toInt(), dp(56f).toInt(), dp(24f).toInt(), 0)
             }
+            val centered = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+                .apply { gravity = Gravity.CENTER_HORIZONTAL }
             clockBox.addView(TextClock(this).apply {
                 format24Hour = "HH:mm"; format12Hour = "HH:mm"
-                textSize = 64f
+                gravity = Gravity.CENTER
+                includeFontPadding = false
+                textSize = 60f
                 setTextColor(0xFFFFFFFF.toInt())
                 typeface = Typeface.create("sans-serif-light", Typeface.NORMAL)
                 setShadowLayer(12f, 0f, 2f, 0x80000000.toInt())
-            })
+            }, LinearLayout.LayoutParams(centered))
             clockBox.addView(TextClock(this).apply {
                 format24Hour = "d MMMM EEEE"; format12Hour = "d MMMM EEEE"
                 textLocale = Locale("tr", "TR")
+                gravity = Gravity.CENTER
                 textSize = 16f
                 setTextColor(0xE6FFFFFF.toInt())
                 setShadowLayer(8f, 0f, 1f, 0x80000000.toInt())
-            })
+            }, LinearLayout.LayoutParams(centered))
             root.addView(clockBox, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP))
         }
 
@@ -174,7 +184,7 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
             PhotoCache.load(this, word.id)?.bitmap?.let { photo = it }
             val bmp = runCatching {
                 WallpaperRenderer.render(word, photo, "", w, h, position, prefs.showTranslation,
-                    Progress.countdownText(prefs))
+                    Progress.countdownText(prefs), prefs.cardOpacity)
             }.getOrNull()
             runOnUiThread {
                 if (isDestroyed || bmp == null) { busy = false; return@runOnUiThread }
@@ -266,7 +276,21 @@ class LockCardActivity : Activity(), TextToSpeech.OnInitListener {
     @Deprecated("Deprecated in Java")
     override fun onBackPressed() { close() }
 
+    /** Parmak izi / yüz / şifreyle kilit açılınca kartı kapat, doğrudan ana ekran gelsin. */
+    private fun listenForUnlock() {
+        val r = object : BroadcastReceiver() {
+            override fun onReceive(c: Context, i: Intent) {
+                if (!isFinishing) close()
+            }
+        }
+        val filter = IntentFilter(Intent.ACTION_USER_PRESENT)
+        if (Build.VERSION.SDK_INT >= 33) registerReceiver(r, filter, Context.RECEIVER_EXPORTED)
+        else registerReceiver(r, filter)
+        unlockReceiver = r
+    }
+
     override fun onDestroy() {
+        unlockReceiver?.let { runCatching { unregisterReceiver(it) } }
         tts?.shutdown()
         super.onDestroy()
     }

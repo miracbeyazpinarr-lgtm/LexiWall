@@ -136,6 +136,11 @@ class Prefs(context: Context) {
         set(v) = sp.edit().putInt("quizBest", v).apply()
 
     /** Sesli okuma hızı (1.0 = normal). Varsayılan biraz yavaş, öğrenmeye uygun. */
+    /** Kartın saydamlığı: 100 = tamamen buzlu/koyu, düşük değer = fotoğraf içinden görünür. */
+    var cardOpacity: Int
+        get() = sp.getInt("cardOpacity", 50)
+        set(v) = sp.edit().putInt("cardOpacity", v).apply()
+
     var speechRate: Float
         get() = sp.getFloat("speechRate", 0.75f)
         set(v) = sp.edit().putFloat("speechRate", v).apply()

@@ -116,7 +116,7 @@ object WallpaperUpdater {
         }
 
         val bmp = WallpaperRenderer.render(word, photo, credit, w, h, prefs.position, prefs.showTranslation,
-            Progress.countdownText(prefs))
+            Progress.countdownText(prefs), prefs.cardOpacity)
         val wm = WallpaperManager.getInstance(context)
         // Birçok üretici (Samsung, Xiaomi vb.) birleşik bayrağı (SYSTEM|LOCK) yalnızca ana ekrana
         // uygular; bu yüzden ana ve kilit ekranını ayrı ayrı ayarlıyoruz.

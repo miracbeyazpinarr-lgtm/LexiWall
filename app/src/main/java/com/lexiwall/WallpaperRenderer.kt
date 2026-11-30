@@ -44,12 +44,16 @@ object WallpaperRenderer {
         position: Int,
         showTranslation: Boolean,
         cornerText: String? = null,
+        cardOpacity: Int = 60,
     ): Bitmap {
         val w = width
         val h = height
         val out = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(out)
         val theme = styleFor(word.category)
+        val opacity = cardOpacity.coerceIn(0, 100)
+        // Kart saydamlaştıkça yazılar fotoğraf üstünde okunur kalsın diye gölge ekle.
+        val textShadow = if (photo != null && opacity < 70) (70 - opacity) / 70f else 0f
 
         // ---- Arka plan ----
         if (photo != null) {
@@ -93,35 +97,40 @@ object WallpaperRenderer {
             ws *= 0.95f
             wordPaint.textSize = ws
         }
+        val shadowR = w * 0.012f
+        fun TextPaint.shade(): TextPaint = apply {
+            if (textShadow > 0f) setShadowLayer(shadowR, 0f, shadowR / 3f, ((0xE6 * textShadow).toInt() shl 24))
+        }
+        wordPaint.shade()
         val wordLayout = layout(word.word, wordPaint, contentW, 0.95f)
 
         val ipaPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             typeface = sans; textSize = w * 0.039f; color = 0xCCFFFFFF.toInt()
-        }
+        }.shade()
         val ipaText = listOf(word.ipa.takeIf { it.isNotBlank() }, word.pos.takeIf { it.isNotBlank() })
             .filterNotNull().joinToString("   ·   ")
         val ipaLayout = layout(ipaText, ipaPaint, contentW)
 
         val trPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             typeface = Typeface.create("sans-serif", Typeface.BOLD); textSize = w * 0.056f; color = Color.WHITE
-        }
+        }.shade()
         val trLayout = layout(word.tr, trPaint, contentW, 1.05f)
 
         val synPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             typeface = sansMedium; textSize = w * 0.036f; color = theme.accent
-        }
+        }.shade()
         val synLayout = if (word.synonyms.isEmpty()) null
         else layout("≈  " + word.synonyms.joinToString("  ·  "), synPaint, contentW, 1.1f)
 
         val exPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             typeface = serifItalic; textSize = w * 0.04f; color = 0xEEFFFFFF.toInt()
-        }
+        }.shade()
         val exLayout = if (word.example.isBlank()) null
         else layout(highlight("“" + word.example + "”", word.word, theme.accent), exPaint, contentW, 1.18f)
 
         val exTrPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
             typeface = sans; textSize = w * 0.033f; color = 0xB3FFFFFF.toInt()
-        }
+        }.shade()
         val exTrLayout = if (!showTranslation || word.exampleTr.isBlank()) null
         else layout(word.exampleTr, exTrPaint, contentW, 1.15f)
 
@@ -147,8 +156,8 @@ object WallpaperRenderer {
         // ---- Buzlu cam kart ----
         // Buzlu cam için gölgesiz arka planın kopyası
         val backdrop = out.copy(Bitmap.Config.ARGB_8888, false)
-        drawShadow(canvas, card, radius, w)
-        drawFrostedCard(canvas, backdrop, card, radius)
+        if (opacity >= 25) drawShadow(canvas, card, radius, w)
+        drawFrostedCard(canvas, backdrop, card, radius, opacity)
         backdrop.recycle()
         drawGlassBorder(canvas, card, radius, w)
 
@@ -295,7 +304,7 @@ object WallpaperRenderer {
         canvas.drawRoundRect(RectF(card).apply { offset(0f, w * 0.008f) }, radius, radius, near)
     }
 
-    private fun drawFrostedCard(canvas: Canvas, base: Bitmap, card: RectF, radius: Float) {
+    private fun drawFrostedCard(canvas: Canvas, base: Bitmap, card: RectF, radius: Float, opacity: Int) {
         val r = Rect(card.left.toInt(), card.top.toInt(), card.right.toInt(), card.bottom.toInt())
         r.intersect(0, 0, base.width, base.height)
         val path = Path().apply { addRoundRect(card, radius, radius, Path.Direction.CW) }
@@ -315,11 +324,13 @@ object WallpaperRenderer {
             }
             canvas.save()
             canvas.clipPath(path)
-            canvas.drawBitmap(cur, null, r, Paint(Paint.FILTER_BITMAP_FLAG))
+            // Saydamlık düştükçe bulanıklık azalır, fotoğraf kartın içinden görünür.
+            val blurAlpha = (255 * opacity / 60).coerceIn(0, 255)
+            canvas.drawBitmap(cur, null, r, Paint(Paint.FILTER_BITMAP_FLAG).apply { alpha = blurAlpha })
             canvas.restore()
             region.recycle(); small.forEach { it.recycle() }
         }
-        val tint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0x99101522.toInt() }
+        val tint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = (((0xCC * opacity / 100) shl 24) or 0x101522) }
         canvas.drawRoundRect(card, radius, radius, tint)
         // Cam parlaklığı: üstten aşağı hafif beyaz ışık
         val sheen = Paint(Paint.ANTI_ALIAS_FLAG).apply {
