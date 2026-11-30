@@ -57,12 +57,14 @@ object WallpaperUpdater {
 
         val bmp = WallpaperRenderer.render(word, photo, credit, w, h, prefs.position, prefs.showTranslation)
         val wm = WallpaperManager.getInstance(context)
-        val flags = when (prefs.target) {
-            1 -> WallpaperManager.FLAG_SYSTEM
-            2 -> WallpaperManager.FLAG_LOCK
-            else -> WallpaperManager.FLAG_SYSTEM or WallpaperManager.FLAG_LOCK
+        // Birçok üretici (Samsung, Xiaomi vb.) birleşik bayrağı (SYSTEM|LOCK) yalnızca ana ekrana
+        // uygular; bu yüzden ana ve kilit ekranını ayrı ayrı ayarlıyoruz.
+        if (prefs.target == 0 || prefs.target == 1) {
+            wm.setBitmap(bmp, null, true, WallpaperManager.FLAG_SYSTEM)
         }
-        wm.setBitmap(bmp, null, true, flags)
+        if (prefs.target == 0 || prefs.target == 2) {
+            wm.setBitmap(bmp, null, true, WallpaperManager.FLAG_LOCK)
+        }
 
         val preview = Bitmap.createScaledBitmap(bmp, w / 2, h / 2, true)
         save(preview, previewFile(context), 88)
